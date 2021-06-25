@@ -10,9 +10,9 @@
 
 **Core:**
 
-- [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
+- [x] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
 - [x] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy
-- [ ] [Case planning](https://github.com/oasis-engine/playground/milestones) @zhuxudong
+- [ ] [Playground planning](https://github.com/oasis-engine/playground/milestones) @zhuxudong
 - [ ] [Document planning](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
 - [ ] [Official website planning](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
 - [ ] [Article planning](https://yuque.antfin-inc.com/oasis3d/qgxpw6) @GuoLei1990

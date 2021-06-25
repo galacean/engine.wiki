@@ -37,23 +37,23 @@
 
 **Core:**
 
-- [ ] [引擎开发验收](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
-- [ ] 设计
-- [ ] 编码
-- [ ] 审核
-- [ ] [编辑器开发验收](https://github.com/oasis-engine/editor/milestones) @czizzy
-- [ ] 单测验收 @gz65555
-- [ ] [案例开发验收](https://github.com/oasis-engine/playground/milestones) @zhuxudong
-- [ ] [文档开发验收](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
-- [ ] [官网开发验收](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
-- [ ] 文章验收 @singlecoder
-- [ ] 博客验收 PM
+- [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
+   - [ ] Design
+   - [ ] Coding
+   - [ ] Review PR
+- [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
+- [ ] Unit test acceptance @gz65555
+- [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong
+- [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
+- [ ] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
+- [ ] Article acceptance @singlecoder
+- [ ] Blog acceptance PM
 
 **Second party library:**
 
-- [ ] [Spine 开发验收](https://github.com/oasis-engine/engine-spine) @johanzhu
-- [ ] [Lottie 开发验收](https://github.com/oasis-engine/engine-lottie) @eyworldwide
-- [ ] [Mars 开发验收](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
+- [ ] [Spine development acceptance](https://github.com/oasis-engine/engine-spine) @johanzhu
+- [ ] [Lottie development acceptance](https://github.com/oasis-engine/engine-lottie) @eyworldwide
+- [ ] [Mars development acceptance](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 
 **​**
 

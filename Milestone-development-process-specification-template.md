@@ -120,24 +120,20 @@ Release Mars alpha npm package @singlecoder
 > elease the stable version of the npm package and prepare the official version of the content. Prepare the final release content.
 
 Release Engine stable version package @GuoLei1990
-
-    - [ ] NPM
-    - [ ] CDN
+- [ ] NPM
+- [ ] CDN
 
 Release Spine stable version package @johanzhu
-
-    - [ ] NPM
-    - [ ] CDN
+- [ ] NPM
+- [ ] CDN
 
 Release Lottie stable version package @eyworldwide
-
-    - [ ] NPM
-    - [ ] CDN
+- [ ] NPM
+- [ ] CDN
 
 Release Mars stable version package @singlecoder
-
-    - [ ] NPM
-    - [ ] CDN
+- [ ] NPM
+- [ ] CDN
 
 - [ ] Prepare Editor stable version @czizzy
 - [ ] repare the stable version of the official website @eyworldwide

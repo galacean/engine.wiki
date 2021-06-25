@@ -92,25 +92,25 @@ Release Mars alpha npm package @singlecoder
 ### Pre-release regression testing
 > Regression testing and inspection of the milestone functions and content of the pre-release version. Please fix it in time after finding the BUG.
 
-**Editor：** 
+**Editor:** 
 
 - [ ] Function check @czizzy
 - [ ] ser flow check @czizzy
 
-**二方库：**
+**Second party library:**
 
 - [ ] Mars function check @singlecoder
 - [ ] Spine function chec @johanzhu
 - [ ] Lottie function chec @eyworldwide
 
-**官网：**
+**Official website:**
 
 - [ ] Official website function check @eyworldwide
 - [ ] PlayGround** **Case check @zhuxudong
 - [ ] ocuments and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong
 
-**工具：** 
+**Tool:** 
 
 - [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
 
@@ -171,7 +171,7 @@ Release Mars stable version package @singlecoder
 
 
 
-### 正式发布
+### Officially released
 
 - [ ] Publish logs @GuoLei1990
 - [ ] Open the official version of the editor @czizzy

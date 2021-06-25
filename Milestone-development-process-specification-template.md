@@ -106,7 +106,7 @@ Release Mars alpha npm package @singlecoder
 **Official website:**
 
 - [ ] Official website function check @eyworldwide
-- [ ] PlayGround** **Case check @zhuxudong
+- [ ] PlayGround case check @zhuxudong
 - [ ] ocuments and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong
 
@@ -157,7 +157,7 @@ Release Mars stable version package @singlecoder
 **Official website:**
 
 - [ ] Official website itself function check @eyworldwide
-- [ ] PlayGround** **Case check @zhuxudong
+- [ ] PlayGround case check @zhuxudong
 - [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong
 

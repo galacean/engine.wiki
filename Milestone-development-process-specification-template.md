@@ -8,7 +8,7 @@
 ## CheckList
 > Planning milestone content, please check ✅ after the person in charge of each module has completed the planning。
 
-**Core:**​
+**Core:**
 
 - [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
 - [ ] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy

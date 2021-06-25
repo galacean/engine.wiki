@@ -70,8 +70,8 @@
 
 Release Engine alpha version npm package @GuoLei1990
 
-    - [ ] NPM
-    - [ ] CDN
+- [ ] NPM
+- [ ] CDN
 
 Release Spine alpha npm package @johanzhu
 

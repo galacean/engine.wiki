@@ -11,7 +11,7 @@
 
 **核心:   **​
 
-- [ ] [引擎规划](https://github.com/oasis-engine/engine/milestones) @GuoLei
+- [ ] [引擎规划](https://github.com/oasis-engine/engine/milestones) @ GuoLei
 - [ ] [编辑器规划](https://github.com/oasis-engine/editor/milestones) 子鱼
 - [ ] [案例规划](https://github.com/oasis-engine/playground/milestones) 慎思
 - [ ] [文档规划](https://github.com/oasis-engine/oasis-engine.github.io/milestones) 阿霑

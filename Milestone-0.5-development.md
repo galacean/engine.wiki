@@ -11,7 +11,7 @@
 **Core:**
 
 - [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
-- [*] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy
+- [ ] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] [Case planning](https://github.com/oasis-engine/playground/milestones) @zhuxudong
 - [ ] [Document planning](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
 - [ ] [Official website planning](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide

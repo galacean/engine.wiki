@@ -1,185 +1,186 @@
-> 里程碑整体时间共 8 周，分为规划、开发、发布三大阶段，PM 对整体节奏和流程进行把控，模块负责人对细节内容进行把控。
+> The total time of the milestone is 8 weeks, divided into three stages: planning, development, and release. PM controls the overall rhythm and process, and the person in charge of the module controls the details.
 
 ![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363002-cb130aa6-8c3d-4e70-9121-266ee5fd4739.png#clientId=uf5f03b8d-bff6-4&from=paste&height=82&id=u6212e496&margin=%5Bobject%20Object%5D&name=image.png&originHeight=164&originWidth=1580&originalType=binary&ratio=2&size=59121&status=done&style=none&taskId=ue30904af-cbc3-4843-b3ad-c63c07e8de0&width=790)
 
 
-# 规划
-> 做事无规划，盲人骑瞎马！各模块负责人务必认真做出详细清晰的开发规划！
+# Planning
 
 ## CheckList
-> 规划里程碑内容，各模块负责人规划完成后请打 ✅ 。
+> Planning milestone content, please check ✅ after the person in charge of each module has completed the planning。
 
-**核心:   **​
+**Core:**​
 
-- [ ] [引擎规划](https://github.com/oasis-engine/engine/milestones) @ GuoLei1990
-- [ ] [编辑器规划](https://github.com/oasis-engine/editor/milestones) 子鱼
-- [ ] [案例规划](https://github.com/oasis-engine/playground/milestones) 慎思
-- [ ] [文档规划](https://github.com/oasis-engine/oasis-engine.github.io/milestones) 阿霑
-- [ ] [官网规划](https://github.com/oasis-engine/oasis-engine.github.io/issues) 烧鹅
-- [ ] [文章规划](https://yuque.antfin-inc.com/oasis3d/qgxpw6) 尘沫
+- [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
+- [ ] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy
+- [ ] [Case planning](https://github.com/oasis-engine/playground/milestones) @zhuxudong
+- [ ] [Document planning](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
+- [ ] [Official website planning](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
+- [ ] [Article planning](https://yuque.antfin-inc.com/oasis3d/qgxpw6) @GuoLei1990
 
-**二方库:**
+**Second party library:**
 
-- [ ] [Spine 规划](https://github.com/oasis-engine/engine-spine) 木鳐
-- [ ] [Lottie 规划](https://github.com/oasis-engine/engine-lottie) 烧鹅
-- [ ] [Mars 规划](https://code.alipay.com/zbr80259/Oasis-Mars) 诚空
-
-
+- [ ] [Spine planning](https://github.com/oasis-engine/engine-spine) @johanzhu
+- [ ] [Lottie planning](https://github.com/oasis-engine/engine-lottie) @eyworldwide
+- [ ] [Mars planning](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 
 
 
-# 开发
-> - 由于里程碑开发内容工作量或开发同学的精力分配问题导致的不确定性，请及时和 PM 沟通反馈。
-> - 里程碑的各内容开发存在并行和串行问题，具体时间线可参考下图，注意节奏把控。
+
+
+# Development
+> - Due to the uncertainty caused by the workload of the milestone development content or the energy allocation of the development students, please communicate with the PM in time for feedback.
+> - There are parallel and serial problems in the development of each content of the milestone. For the specific timeline, please refer to the figure below. Pay attention to the rhythm and control.
 
 ![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363914-7353662b-d02c-40be-aacc-e384ebc9112f.png#clientId=u2a71d659-456a-4&from=paste&height=610&id=ua5d012ab&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1220&originWidth=2226&originalType=binary&ratio=2&size=553578&status=done&style=none&taskId=u8f00b237-e069-4f0c-8c67-deebde5c3cb&width=1113)
 ## CheckList
-> 开发里程碑内容，各模块负责人验收完成后请打 ✅ 。
+> Development milestone content, please check ✅ after the acceptance of each module leader.
 
-**核心：**
+**Core:**
 
-- [ ] [引擎开发验收](https://github.com/oasis-engine/engine/milestones) 尘沫
+- [ ] [引擎开发验收](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
 - [ ] 设计
 - [ ] 编码
 - [ ] 审核
-- [ ] [编辑器开发验收](https://github.com/oasis-engine/editor/milestones) 子鱼
-- [ ] 单测验收 月木
-- [ ] [案例开发验收](https://github.com/oasis-engine/playground/milestones) 慎思
-- [ ] [文档开发验收](https://github.com/oasis-engine/oasis-engine.github.io/milestones) 阿霑
-- [ ] [官网开发验收](https://github.com/oasis-engine/oasis-engine.github.io/issues) 烧鹅
-- [ ] 文章验收 诚空
+- [ ] [编辑器开发验收](https://github.com/oasis-engine/editor/milestones) @czizzy
+- [ ] 单测验收 @gz65555
+- [ ] [案例开发验收](https://github.com/oasis-engine/playground/milestones) @zhuxudong
+- [ ] [文档开发验收](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
+- [ ] [官网开发验收](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
+- [ ] 文章验收 @singlecoder
 - [ ] 博客验收 PM
 
-**二方库：**
+**Second party library:**
 
-- [ ] [Spine 开发验收](https://github.com/oasis-engine/engine-spine) 木鳐
-- [ ] [Lottie 开发验收](https://github.com/oasis-engine/engine-lottie) 烧鹅
-- [ ] [Mars 开发验收](https://code.alipay.com/zbr80259/Oasis-Mars) 诚空
+- [ ] [Spine 开发验收](https://github.com/oasis-engine/engine-spine) @johanzhu
+- [ ] [Lottie 开发验收](https://github.com/oasis-engine/engine-lottie) @eyworldwide
+- [ ] [Mars 开发验收](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 
 **​**
 
-# 发布
-> 发布环节请大家仔细检查，切勿粗心因小失大！作为对外的公开产品，务必维护好 Oasis 的口碑！
+# Release
+> Please carefully check the release link, and don't be careless and lose big！
 
 ![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363217-76c15984-158e-4dfe-b6f2-0081e73a69a3.png#clientId=u2a71d659-456a-4&from=paste&height=76&id=u9d1f570e&margin=%5Bobject%20Object%5D&name=image.png&originHeight=152&originWidth=1638&originalType=binary&ratio=2&size=142629&status=done&style=none&taskId=ufbc12c3e-e4a0-4801-8ac9-aea18e21b69&width=819)
 ## 
 ## CheckList
-> 发布里程碑，各发布负责人完成后请打 ✅ 。
+> Release milestones, please check ✅ after each release person in charge completes.
 
-### 预发版准备 
-> 发布预发版 npm 包和准备预发版内容。开发期通常采用 link 本地的方式调试，发布 alpha 版的 npm 包后可使用真实的 npm 工作流进行测试。
+### Release pre-release version 
+> Publish pre-release npm packages and prepare pre-release content. During the development phase, link local debugging is usually used. After the alpha version of the npm package is released, the real npm workflow can be used for testing.
 
-发布 Engine alpha 版 npm 包 尘沫
+Release Engine alpha version npm package @GuoLei1990
 
-- [ ] NPM
-- [ ] CDN
+    - [ ] NPM
+    - [ ] CDN
 
-发布 Spine alpha 版 npm 包 木鳐
+Release Spine alpha npm package @johanzhu
 
-- [ ] NPM
-- [ ] CDN
+    - [ ] NPM
+    - [ ] CDN
 
-发布 Lottie alpha 版 npm 包 烧鹅
+Release the Lottie alpha npm package @eyworldwide
 
-- [ ] NPM
-- [ ] CDN
+    - [ ] NPM
+    - [ ] CDN
 
-发布 Mars alpha 版 npm 包 诚空
+Release Mars alpha npm package @singlecoder
 
-- [ ] NPM
-- [ ] CDN
-- [ ] 发布 Editor alpha 版本准备 子鱼
-- [ ] 官网 alpha 版准备 烧鹅
+    - [ ] NPM
+    - [ ] CDN
 
-
-
-### 预发版回归
-> 对预发版的里程碑功能和内容进行回归测试和检查。发现 BUG 后请及时修复。
-
-**编辑器：** 
-
-- [ ] 功能检查 子鱼
-- [ ] 用户流程检查 子鱼
-
-**二方库：**
-
-- [ ] Mars 功能检查 诚空
-- [ ] Spine 功能检查 木鳐
-- [ ] Lottie 功能检查 烧鹅
-
-**官网：**
-
-- [ ] 官网功能检查 烧鹅
-- [ ] PlayGround** **案例检查 慎思
-- [ ] 文档以及文档中的案例检查  阿霑
-- [ ] GLTF Viewer 慎思
-
-**工具：** 
-
-- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) 月木​
+- [ ] Prepare the Editor alpha version @czizzy
+- [ ] Prepare the official website alpha version @eyworldwide
 
 
 
-### 正式版准备
-> 发布正式版 npm 包和准备正式版内容。准备最终发布内容。
+### Pre-release regression testing
+> Regression testing and inspection of the milestone functions and content of the pre-release version. Please fix it in time after finding the BUG.
 
-发布 Engine 正式版包 尘沫
+**Editor：** 
 
-- [ ] NPM
-- [ ] CDN
-
-发布 Spine 正式版包 木鳐
-
-- [ ] NPM
-- [ ] CDN
-
-发布 Lottie 正式版包 烧鹅
-
-- [ ] NPM
-- [ ] CDN
-
-发布 Mars 正式版包 诚空
-
-- [ ] NPM
-- [ ] CDN
-- [ ] 准备 Editor 正式版 子鱼
-- [ ] 准备官网正式版 烧鹅
-
-
-
-### 正式版回归
-> 对正式版的里程碑功能和内容进行回归测试和检查。确保引擎正常发布的最后一道工序。
-
-**编辑器：** 
-
-- [ ] 功能检查 子鱼
-- [ ] 用户流程检查 子鱼
+- [ ] Function check @czizzy
+- [ ] ser flow check @czizzy
 
 **二方库：**
 
-- [ ] Mars 功能检查 诚空
-- [ ] Spine 功能检查 木鳐
-- [ ] Lottie 功能检查 烧鹅
+- [ ] Mars function check @singlecoder
+- [ ] Spine function chec @johanzhu
+- [ ] Lottie function chec @eyworldwide
 
 **官网：**
 
-- [ ] 官网本身功能检查 烧鹅
-- [ ] PlayGround** **案例检查 慎思
-- [ ] 文档以及文档中的案例检查  阿霑
-- [ ] GLTF Viewer 慎思
+- [ ] Official website function check @eyworldwide
+- [ ] PlayGround** **Case check @zhuxudong
+- [ ] ocuments and case checks in documents  @cptbtptpbcptdtptp
+- [ ] GLTF Viewer @zhuxudong
 
 **工具：** 
 
-- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) 月木​
+- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
+
+
+
+### Release stable version
+> elease the stable version of the npm package and prepare the official version of the content. Prepare the final release content.
+
+Release Engine stable version package @GuoLei1990
+
+    - [ ] NPM
+    - [ ] CDN
+
+Release Spine stable version package @johanzhu
+
+    - [ ] NPM
+    - [ ] CDN
+
+Release Lottie stable version package @eyworldwide
+
+    - [ ] NPM
+    - [ ] CDN
+
+Release Mars stable version package @singlecoder
+
+    - [ ] NPM
+    - [ ] CDN
+
+- [ ] Prepare Editor stable version @czizzy
+- [ ] repare the stable version of the official website @eyworldwide
+
+
+
+### Stable version regression test
+> Regression test and check on the milestone functions and content of the official version. The last process to ensure the normal release of the engine.
+
+**Editor:** 
+
+- [ ] Function check @czizzy
+- [ ] User flow check @czizzy
+
+**econd party library:**
+
+- [ ] Mars function check @singlecoder
+- [ ] Spine function check @johanzhu
+- [ ] Lottie function check @eyworldwide
+
+**Official website:**
+
+- [ ] Official website itself function check @eyworldwide
+- [ ] PlayGround** **Case check @zhuxudong
+- [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
+- [ ] GLTF Viewer @zhuxudong
+
+**Tool:** 
+
+- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
 
 
 
 ### 正式发布
 
-- [ ] 在 Github 公开日志  尘沫
-- [ ] 公开正式版编辑器 子鱼
-- [ ] 公开正式版官网 烧鹅
-- [ ] 博客发布-知乎 诚空
-- [ ] 博客发布-掘金 诚空
-- [ ] 博客发布-微信 诚空
-- [ ] 博客发布-ATA 诚空
+- [ ] Publish logs @GuoLei1990
+- [ ] Open the official version of the editor @czizzy
+- [ ] Open official website @eyworldwide
+- [ ] Blog publish-Zhihu @singlecoder
+- [ ] Blog publish-Nuggets @singlecoder
+- [ ] Blog publish-WeChat @singlecoder
+- [ ] Blog publish-ATA @singlecoder

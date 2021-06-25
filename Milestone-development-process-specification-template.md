@@ -1,6 +1,6 @@
 > 里程碑整体时间共 8 周，分为规划、开发、发布三大阶段，PM 对整体节奏和流程进行把控，模块负责人对细节内容进行把控。
 
-![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/13456322/1623749668025-1b54c6f7-c91c-469e-b664-017eecc7f1eb.png#clientId=uf5f03b8d-bff6-4&from=paste&height=82&id=u6212e496&margin=%5Bobject%20Object%5D&name=image.png&originHeight=164&originWidth=1580&originalType=binary&ratio=2&size=64190&status=done&style=none&taskId=uff57e7b7-e17f-47ee-b61f-e6e73ada48b&width=790)
+![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363002-cb130aa6-8c3d-4e70-9121-266ee5fd4739.png#clientId=uf5f03b8d-bff6-4&from=paste&height=82&id=u6212e496&margin=%5Bobject%20Object%5D&name=image.png&originHeight=164&originWidth=1580&originalType=binary&ratio=2&size=59121&status=done&style=none&taskId=ue30904af-cbc3-4843-b3ad-c63c07e8de0&width=790)
 
 
 # 规划
@@ -32,7 +32,7 @@
 > - 由于里程碑开发内容工作量或开发同学的精力分配问题导致的不确定性，请及时和 PM 沟通反馈。
 > - 里程碑的各内容开发存在并行和串行问题，具体时间线可参考下图，注意节奏把控。
 
-![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/13456322/1623757404145-41d83ee1-af29-4fbf-8410-53ad113a14b2.png#clientId=u2a71d659-456a-4&from=paste&height=610&id=ua5d012ab&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1220&originWidth=2226&originalType=binary&ratio=2&size=575524&status=done&style=none&taskId=uac4c6d67-e082-46d7-9dec-166e042f073&width=1113)
+![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363914-7353662b-d02c-40be-aacc-e384ebc9112f.png#clientId=u2a71d659-456a-4&from=paste&height=610&id=ua5d012ab&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1220&originWidth=2226&originalType=binary&ratio=2&size=553578&status=done&style=none&taskId=u8f00b237-e069-4f0c-8c67-deebde5c3cb&width=1113)
 ## CheckList
 > 开发里程碑内容，各模块负责人验收完成后请打 ✅ 。
 
@@ -61,7 +61,7 @@
 # 发布
 > 发布环节请大家仔细检查，切勿粗心因小失大！作为对外的公开产品，务必维护好 Oasis 的口碑！
 
-![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/13456322/1623766522942-0c2f61b0-8bea-4839-9251-30f96a28a04b.png#clientId=u2a71d659-456a-4&from=paste&height=76&id=u9d1f570e&margin=%5Bobject%20Object%5D&name=image.png&originHeight=152&originWidth=1638&originalType=binary&ratio=2&size=143308&status=done&style=none&taskId=uf9bb68f6-d9db-437c-8923-d2a19eb3dbc&width=819)
+![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363217-76c15984-158e-4dfe-b6f2-0081e73a69a3.png#clientId=u2a71d659-456a-4&from=paste&height=76&id=u9d1f570e&margin=%5Bobject%20Object%5D&name=image.png&originHeight=152&originWidth=1638&originalType=binary&ratio=2&size=142629&status=done&style=none&taskId=ufbc12c3e-e4a0-4801-8ac9-aea18e21b69&width=819)
 ## 
 ## CheckList
 > 发布里程碑，各发布负责人完成后请打 ✅ 。

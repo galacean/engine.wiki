@@ -94,8 +94,9 @@ Release Mars alpha npm package @singlecoder
 
 **Editor:** 
 
-- [ ] Function check @czizzy
-- [ ] ser flow check @czizzy
+- [ ] User flow check @czizzy
+- [ ] Features check @czizzy
+- [ ] API tips check @czizzy
 
 **Second party library:**
 
@@ -145,8 +146,9 @@ Release Mars stable version package @singlecoder
 
 **Editor:** 
 
-- [ ] Function check @czizzy
 - [ ] User flow check @czizzy
+- [ ] Features check @czizzy
+- [ ] API tips check @czizzy
 
 **econd party library:**
 

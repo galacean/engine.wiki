@@ -1,5 +1,7 @@
 > The total time of the milestone is 8 weeks, divided into three stages: planning, development, and release. PM controls the overall rhythm and process, and the person in charge of the module controls the details.
 
+- Engine：https://github.com/oasis-engine/engine/milestone/3
+- Editor：https://github.com/oasis-engine/editor/milestone/2
 
 # Planning 6.21 - 6.25
 

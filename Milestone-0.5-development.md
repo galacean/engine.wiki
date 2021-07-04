@@ -29,7 +29,7 @@
 > - Due to the uncertainty caused by the workload of the milestone development content or the energy allocation of the development students, please communicate with the PM in time for feedback.
 > - There are parallel and serial problems in the development of each content of the milestone. For the specific timeline, please refer to the figure below. Pay attention to the rhythm and control.
 
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363914-7353662b-d02c-40be-aacc-e384ebc9112f.png#clientId=u2a71d659-456a-4&from=paste&height=610&id=ua5d012ab&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1220&originWidth=2226&originalType=binary&ratio=2&size=553578&status=done&style=none&taskId=u8f00b237-e069-4f0c-8c67-deebde5c3cb&width=1113)
+![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*3p9JQqamoxEAAAAAAAAAAAAAARQnAQ)
 ## CheckList
 > Development milestone content, please check ✅ after the acceptance of each module leader.
 
@@ -58,7 +58,7 @@
 # Release 8.16 - 8.20
 > Please carefully check the release link, and don't be careless and lose big！
 
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/1358074/1624592363217-76c15984-158e-4dfe-b6f2-0081e73a69a3.png#clientId=u2a71d659-456a-4&from=paste&height=76&id=u9d1f570e&margin=%5Bobject%20Object%5D&name=image.png&originHeight=152&originWidth=1638&originalType=binary&ratio=2&size=142629&status=done&style=none&taskId=ufbc12c3e-e4a0-4801-8ac9-aea18e21b69&width=819)
+![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*qbVHQYK4DzYAAAAAAAAAAAAAARQnAQ)
 ## 
 ## CheckList
 > Release milestones, please check ✅ after each release person in charge completes.

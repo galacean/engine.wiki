@@ -35,8 +35,10 @@
 
 **Core:**
 
-- [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
+- [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestone/3) @GuoLei1990
    - [x] Design
+     * PBR design
+     * BlendShape design
    - [ ] Coding
    - [ ] Review PR
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy

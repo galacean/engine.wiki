@@ -56,7 +56,7 @@
    - [ ] Review and merge PR
      - [ ] BlendShape
      - [x] Basic Animator
-     - [ ] Animator Event
+     - [x] Animator Event
      - [ ] Atlas
      - [ ] MouseEvent
      - [ ] Physics trigger

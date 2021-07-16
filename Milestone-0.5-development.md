@@ -37,10 +37,27 @@
 
 - [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestone/3) @GuoLei1990
    - [x] Design
-     * PBR design
-     * BlendShape design
+     - [x] BlendShape
+     - [x] Atlas
+     - [x] MouseEvent
+     - [ ] Physics trigger
+     - [x] PBR
    - [ ] Coding
-   - [ ] Review PR
+     - [x] BlendShape
+     - [x] Basic Animator
+     - [x] Animator Event
+     - [x] Atlas
+     - [ ] MouseEvent
+     - [ ] Physics trigger
+     - [x] PBR
+   - [ ] Review and merge PR
+     - [ ] BlendShape
+     - [x] Basic Animator
+     - [ ] Animator Event
+     - [ ] Atlas
+     - [ ] MouseEvent
+     - [ ] Physics trigger
+     - [x] PBR
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong

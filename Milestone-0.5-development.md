@@ -45,7 +45,7 @@
 - [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
 - [ ] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
 - [ ] Article acceptance @singlecoder
-- [ ] Blog acceptance PM
+- [ ] Blog acceptance @PM
 
 **Second party library:**
 

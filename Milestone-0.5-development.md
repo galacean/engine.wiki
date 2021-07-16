@@ -52,6 +52,7 @@
      - [ ] PBR
      - [ ] Background of texture mode 
      - [ ] Infinite projection matrix for sky
+     - [x] Sprite frame Animation
    - [ ] Review and merge PR
      - [ ] BlendShape
      - [x] Basic Animator
@@ -62,6 +63,7 @@
      - [ ] PBR
      - [ ] Background of texture mode
      - [ ] Infinite projection matrix for sky
+     - [ ] Sprite frame Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong

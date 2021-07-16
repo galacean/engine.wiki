@@ -40,7 +40,7 @@
 - [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
    - [ ] Design
    - [ ] Coding
-   - [ ] Review PR
+   - [ ] Review and merge PR
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555
 - [ ] [Playground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong

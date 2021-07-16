@@ -50,6 +50,8 @@
      - [ ] MouseEvent
      - [ ] Physics trigger
      - [ ] PBR
+     - [ ] Background of texture mode 
+     - [ ] Infinite projection matrix for sky
    - [ ] Review and merge PR
      - [ ] BlendShape
      - [x] Basic Animator
@@ -58,6 +60,8 @@
      - [ ] MouseEvent
      - [ ] Physics trigger
      - [ ] PBR
+     - [ ] Background of texture mode
+     - [ ] Infinite projection matrix for sky
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong

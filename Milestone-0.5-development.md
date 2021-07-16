@@ -49,7 +49,7 @@
      - [x] Atlas
      - [ ] MouseEvent
      - [ ] Physics trigger
-     - [x] PBR
+     - [ ] PBR
    - [ ] Review and merge PR
      - [ ] BlendShape
      - [x] Basic Animator
@@ -57,7 +57,7 @@
      - [ ] Atlas
      - [ ] MouseEvent
      - [ ] Physics trigger
-     - [x] PBR
+     - [ ] PBR
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong

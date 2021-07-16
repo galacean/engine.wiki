@@ -36,7 +36,7 @@
 **Core:**
 
 - [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
-   - [ ] Design
+   - [x] Design
    - [ ] Coding
    - [ ] Review PR
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy

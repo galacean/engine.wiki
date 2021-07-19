@@ -39,8 +39,8 @@
    - [x] Design
      - [x] BlendShape
      - [x] Atlas
-     - [ ] MouseEvent
-     - [ ] Physics trigger
+     - [x] MouseEvent
+     - [x] Physics trigger
      - [x] PBR
    - [ ] Coding
      - [x] BlendShape

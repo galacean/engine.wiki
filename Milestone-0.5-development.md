@@ -54,7 +54,7 @@
      - [ ] Infinite projection matrix for sky
      - [x] Sprite frame Animation
    - [ ] Review and merge PR
-     - [ ] BlendShape
+     - [x] BlendShape
      - [x] Basic Animator
      - [x] Animator Event
      - [ ] Atlas

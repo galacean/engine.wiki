@@ -47,8 +47,8 @@
      - [x] Basic Animator
      - [x] Animator Event
      - [x] Atlas
-     - [ ] MouseEvent
-     - [ ] Physics trigger
+     - [x] MouseEvent
+     - [x] Physics trigger
      - [ ] PBR
      - [ ] Background of texture mode 
      - [ ] Infinite projection matrix for sky
@@ -59,7 +59,7 @@
      - [x] Animator Event
      - [ ] Atlas
      - [ ] MouseEvent
-     - [ ] Physics trigger
+     - [x] Physics trigger
      - [ ] PBR
      - [ ] Background of texture mode
      - [ ] Infinite projection matrix for sky

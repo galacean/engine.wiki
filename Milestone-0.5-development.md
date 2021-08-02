@@ -58,7 +58,7 @@
      - [x] BlendShape
      - [x] Basic Animator
      - [x] Animator Event
-     - [ ] Atlas
+     - [x] Atlas
      - [ ] MouseEvent
      - [x] Physics trigger
      - [ ] PBR

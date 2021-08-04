@@ -51,7 +51,6 @@
      - [x] Physics trigger
      - [x] PBR
      - [ ] Background of texture mode 
-     - [x] Sprite frame Animation
      - [x] Spine Animation
    - [ ] Review and merge PR
      - [x] BlendShape
@@ -62,7 +61,6 @@
      - [x] Physics trigger
      - [x] PBR
      - [ ] Background of texture mode
-     - [ ] Sprite frame Animation
      - [ ] Spine Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555

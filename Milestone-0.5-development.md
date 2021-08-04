@@ -49,9 +49,8 @@
      - [x] Atlas
      - [ ] MouseEvent
      - [x] Physics trigger
-     - [ ] PBR
+     - [x] PBR
      - [ ] Background of texture mode 
-     - [ ] Infinite projection matrix for sky
      - [x] Sprite frame Animation
      - [x] Spine Animation
    - [ ] Review and merge PR
@@ -61,9 +60,8 @@
      - [x] Atlas
      - [ ] MouseEvent
      - [x] Physics trigger
-     - [ ] PBR
+     - [x] PBR
      - [ ] Background of texture mode
-     - [ ] Infinite projection matrix for sky
      - [ ] Sprite frame Animation
      - [ ] Spine Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy

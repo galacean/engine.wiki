@@ -47,7 +47,7 @@
      - [x] Basic Animator
      - [x] Animator Event
      - [x] Atlas
-     ~~- [ ] MouseEvent~~
+     - [ ] ~~MouseEvent~~
      - [x] Physics trigger
      - [x] PBR
      - [ ] Background of texture mode 
@@ -58,7 +58,7 @@
      - [x] Basic Animator
      - [x] Animator Event
      - [x] Atlas
-     ~~- [ ] MouseEvent~~
+     - [ ] ~~MouseEvent~~
      - [x] Physics trigger
      - [x] PBR
      - [ ] Background of texture mode

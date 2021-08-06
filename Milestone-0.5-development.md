@@ -50,6 +50,7 @@
      - [ ] ~~MouseEvent~~
      - [x] Physics trigger
      - [x] PBR
+     - [x] PBR Spherical harmonic
      - [ ] Background of texture mode 
      - [x] Spine Animation
    - [ ] Review and merge PR
@@ -60,6 +61,7 @@
      - [ ] ~~MouseEvent~~
      - [x] Physics trigger
      - [x] PBR
+     - [x] PBR Spherical harmonic
      - [ ] Background of texture mode
      - [ ] Spine Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy

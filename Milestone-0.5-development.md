@@ -51,7 +51,7 @@
      - [x] Physics trigger
      - [x] PBR
      - [x] PBR Spherical harmonic
-     - [ ] Background of texture mode 
+     - [x] Background of texture mode 
      - [x] Spine Animation
    - [ ] Review and merge PR
      - [x] BlendShape

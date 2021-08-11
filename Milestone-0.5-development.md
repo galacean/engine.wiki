@@ -63,7 +63,7 @@
      - [x] PBR
      - [x] PBR Spherical harmonic
      - [ ] Background of texture mode
-     - [ ] Spine Animation
+     - [x] Spine Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong

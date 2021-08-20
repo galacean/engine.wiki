@@ -35,7 +35,7 @@
 
 **Core:**
 
-- [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestone/3) @GuoLei1990
+- [x] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestone/3) @GuoLei1990
    - [x] Design
      - [x] BlendShape
      - [x] Atlas

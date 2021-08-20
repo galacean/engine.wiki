@@ -42,7 +42,7 @@
      - [x] MouseEvent
      - [x] Physics trigger
      - [x] PBR
-   - [ ] Coding
+   - [x] Coding
      - [x] BlendShape
      - [x] Basic Animator
      - [x] Animator Event
@@ -53,7 +53,7 @@
      - [x] PBR Spherical harmonic
      - [x] Background of texture mode 
      - [x] Spine Animation
-   - [ ] Review and merge PR
+   - [x] Review and merge PR
      - [x] BlendShape
      - [x] Basic Animator
      - [x] Animator Event
@@ -62,7 +62,7 @@
      - [x] Physics trigger
      - [x] PBR
      - [x] PBR Spherical harmonic
-     - [ ] Background of texture mode
+     - [x] Background of texture mode
      - [x] Spine Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] Unit test acceptance @gz65555

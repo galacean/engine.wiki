@@ -92,7 +92,7 @@
 > Publish pre-release npm packages and prepare pre-release content. During the development phase, link local debugging is usually used. After the alpha version of the npm package is released, the real npm workflow can be used for testing.
 
 Release Engine alpha version npm package @GuoLei1990
-- [ ] NPM
+- [x] NPM
 - [ ] CDN
 
 Release Spine alpha npm package @johanzhu

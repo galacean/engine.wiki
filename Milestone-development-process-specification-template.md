@@ -174,8 +174,8 @@ Release Mars stable version package @singlecoder
 ### Officially released
 
 - [ ] Publish logs @GuoLei1990
-- [ ] Open the official version of the editor @czizzy
-- [ ] Open official website @eyworldwide
+- [ ] Online the official version of the editor @czizzy
+- [ ] Online official website @eyworldwide
 - [ ] Blog publish-Zhihu @singlecoder
 - [ ] Blog publish-Nuggets @singlecoder
 - [ ] Blog publish-WeChat @singlecoder

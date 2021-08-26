@@ -98,7 +98,7 @@ Release Mars alpha npm package @singlecoder
 
 - [ ] User flow check @czizzy
 - [ ] Features check @czizzy
-- [ ] API tips check @gz65555
+- [ ] Script API tips check @gz65555
 
 **Second party library:**
 

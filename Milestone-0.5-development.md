@@ -93,19 +93,15 @@
 
 Release Engine alpha version npm package @GuoLei1990
 - [x] NPM
-- [ ] CDN
 
 Release Spine alpha npm package @johanzhu
 - [x] NPM
-- [ ] CDN
 
 Release the Lottie alpha npm package @eyworldwide
 - [x] NPM
-- [ ] CDN
 
 Release Mars alpha npm package @singlecoder
 - [x] NPM
-- [ ] CDN
 
 - [ ] Prepare the Editor alpha version @czizzy
 - [ ] Prepare the official website alpha version @eyworldwide

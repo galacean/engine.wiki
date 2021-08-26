@@ -87,7 +87,7 @@ Release Mars alpha npm package @singlecoder
 - [ ] NPM
 
 - [ ] Prepare the Editor alpha version @czizzy
-- [ ] Prepare the official website pre-release version @eyworldwide
+- [ ] Prepare the pre-release official website locally @eyworldwide
 
 
 

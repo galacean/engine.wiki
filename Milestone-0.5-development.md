@@ -69,14 +69,14 @@
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong
 - [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
 - [ ] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
-- [ ] Article acceptance @singlecoder
+- [ ] Article acceptance @PM
 - [ ] Blog acceptance @PM
 
 **Second party library:**
 
 - [ ] [Spine development acceptance](https://github.com/oasis-engine/engine-spine) @johanzhu
 - [ ] [Lottie development acceptance](https://github.com/oasis-engine/engine-lottie) @eyworldwide
-- [ ] [Mars development acceptance](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
+- [x] [Mars development acceptance](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 
 **​**
 
@@ -119,7 +119,7 @@ Release Mars alpha npm package @singlecoder
 
 **Second party library:**
 
-- [ ] Mars function check @singlecoder
+- [x] Mars function check @singlecoder
 - [ ] Spine function check @johanzhu
 - [ ] Lottie function check @eyworldwide
 

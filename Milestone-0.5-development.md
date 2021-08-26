@@ -65,7 +65,7 @@
      - [x] Background of texture mode
      - [x] Spine Animation
 - [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
-- [ ] Unit test acceptance @gz65555
+- [x] Unit test acceptance @gz65555
 - [ ] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong
 - [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
 - [ ] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
@@ -115,7 +115,7 @@ Release Mars alpha npm package @singlecoder
 
 - [ ] User flow check @czizzy
 - [ ] Features check @czizzy
-- [ ] Script API tips check @gz65555
+- [x] Script API tips check @gz65555
 
 **Second party library:**
 

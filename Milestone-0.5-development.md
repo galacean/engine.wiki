@@ -111,6 +111,10 @@ Release Mars alpha npm package @singlecoder
 ### Pre-release regression testing
 > Regression testing and inspection of the milestone functions and content of the pre-release version. Please fix it in time after finding the BUG.
 
+**Engine:** 
+
+- [x] Performance check @GuoLei1990
+
 **Editor:** 
 
 - [ ] User flow check @czizzy

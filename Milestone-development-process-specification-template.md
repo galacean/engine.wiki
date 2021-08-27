@@ -100,7 +100,7 @@ Release Mars alpha npm package @singlecoder
 - [ ] Features check @czizzy
 - [ ] Script API tips check @gz65555
 
-**Second party library:**
+**Editor‘s second party library:**
 
 - [ ] Mars function check @singlecoder
 - [ ] Spine function chec @johanzhu
@@ -152,7 +152,7 @@ Release Mars stable version package @singlecoder
 - [ ] Features check @czizzy
 - [ ] Script API tips check @gz65555
 
-**econd party library:**
+**Editor‘s second party library:**
 
 - [ ] Mars function check @singlecoder
 - [ ] Spine function check @johanzhu

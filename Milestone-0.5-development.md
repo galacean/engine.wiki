@@ -117,7 +117,7 @@ Release Mars alpha npm package @singlecoder
 - [ ] Features check @czizzy
 - [x] Script API tips check @gz65555
 
-**Second party library:**
+**Second party library(inculde editor):**
 
 - [x] Mars function check @singlecoder
 - [ ] Spine function check @johanzhu
@@ -169,7 +169,7 @@ Release Mars stable version package @singlecoder
 - [ ] Features check @czizzy
 - [ ] Script API tips check @gz65555
 
-**econd party library:**
+**Second party library(inculde editor):**
 
 - [ ] Mars function check @singlecoder
 - [ ] Spine function check @johanzhu

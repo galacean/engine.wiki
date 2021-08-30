@@ -74,7 +74,7 @@
 
 **Second party library:**
 
-- [ ] [Spine development acceptance](https://github.com/oasis-engine/engine-spine) @johanzhu
+- [x] [Spine development acceptance](https://github.com/oasis-engine/engine-spine) @johanzhu
 - [x] [Lottie development acceptance](https://github.com/oasis-engine/engine-lottie) @eyworldwide
 - [x] [Mars development acceptance](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 
@@ -124,7 +124,7 @@ Release Mars alpha npm package @singlecoder
 **Editor‘s second party library:**
 
 - [x] Mars function check @singlecoder
-- [ ] Spine function check @johanzhu
+- [] Spine function check @johanzhu
 - [ ] Lottie function check @eyworldwide
 
 **Official website:**

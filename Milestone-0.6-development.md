@@ -158,7 +158,7 @@ Release Mars stable version package @singlecoder
 
 **Official website:**
 
-- [ ] Official website itself function check @eyworldwide
+- [ ] Official website function check @eyworldwide
 - [ ] PlayGround case check @zhuxudong
 - [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong

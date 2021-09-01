@@ -5,7 +5,7 @@
 **PM:** @yangfengzzz
 
 - Engine：https://github.com/oasis-engine/engine/milestone/4
-- Editor：
+- Editor：https://github.com/oasis-engine/editor/milestone/3
 
 # Planning
 > Planning milestone content, please check ✅ after the person in charge of each module has completed the planning.

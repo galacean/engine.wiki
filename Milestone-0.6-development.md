@@ -105,8 +105,8 @@ Release Mars alpha npm package @singlecoder
 **Editor‘s second party library:**
 
 - [ ] Mars function check @singlecoder
-- [ ] Spine function chec @johanzhu
-- [ ] Lottie function chec @eyworldwide
+- [ ] Spine function check @johanzhu
+- [ ] Lottie function check @eyworldwide
 
 **Official website:**
 

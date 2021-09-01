@@ -137,7 +137,7 @@ Release Mars stable version package @singlecoder
 - [ ] CDN
 
 - [ ] Prepare Editor stable version @czizzy
-- [ ] repare the stable version of the official website @eyworldwide
+- [ ] Prepare the stable version of the official website @eyworldwide
 
 
 

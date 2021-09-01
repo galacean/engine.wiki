@@ -117,10 +117,6 @@ Release Mars alpha npm package @singlecoder
 - [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong
 
-**Tool:** 
-
-- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
-
 
 
 ### Release stable version

@@ -177,7 +177,7 @@ Release Mars stable version package @singlecoder
 
 - [ ] Mars function check @singlecoder
 - [ ] Spine function check @johanzhu
-- [ ] Lottie function check @eyworldwide
+- [x] Lottie function check @eyworldwide
 
 **Official website:**
 

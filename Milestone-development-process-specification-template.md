@@ -4,8 +4,6 @@
 
 
 # Planning
-
-## CheckList
 > Planning milestone content, please check ✅ after the person in charge of each module has completed the planning.
 
 **Core:**

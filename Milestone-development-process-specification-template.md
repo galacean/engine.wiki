@@ -30,7 +30,6 @@
 > - There are parallel and serial problems in the development of each content of the milestone. For the specific timeline, please refer to the figure below. Pay attention to the rhythm and control.
 
 ![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*3p9JQqamoxEAAAAAAAAAAAAAARQnAQ)
-## CheckList
 > Development milestone content, please check ✅ after the acceptance of each module leader.
 
 **Core:**
@@ -66,7 +65,6 @@
 
 ![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*qbVHQYK4DzYAAAAAAAAAAAAAARQnAQ)
 ## 
-## CheckList
 > Release milestones, please check ✅ after each release person in charge completes.
 
 ### Release pre-release version 

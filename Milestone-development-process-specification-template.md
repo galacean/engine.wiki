@@ -61,8 +61,6 @@
 **​**
 
 # Release
-> Please carefully check the release link, and don't be careless and lose big！
-
 ![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*qbVHQYK4DzYAAAAAAAAAAAAAARQnAQ)
 ## 
 > Release milestones, please check ✅ after each release person in charge completes.

@@ -68,7 +68,7 @@
 - [x] Unit test acceptance @gz65555
 - [x] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong
 - [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
-- [ ] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
+- [x] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
 - [ ] Article acceptance @PM
 - [ ] Blog acceptance @PM
 

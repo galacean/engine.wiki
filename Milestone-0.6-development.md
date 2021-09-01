@@ -85,7 +85,6 @@ Release Mars alpha npm package @singlecoder
 - [ ] NPM
 
 - [ ] Prepare the Editor alpha version @czizzy
-- [ ] Prepare the pre-release official website locally @eyworldwide
 
 
 
@@ -110,7 +109,7 @@ Release Mars alpha npm package @singlecoder
 
 **Official website:**
 
-- [ ] Official website function check @eyworldwide
+- [ ] Official website function check in dev branch @eyworldwide
 - [ ] PlayGround case check @zhuxudong
 - [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong
@@ -137,7 +136,6 @@ Release Mars stable version package @singlecoder
 - [ ] CDN
 
 - [ ] Prepare Editor stable version @czizzy
-- [ ] Prepare the stable version of the official website locally @eyworldwide
 
 
 
@@ -158,7 +156,7 @@ Release Mars stable version package @singlecoder
 
 **Official website:**
 
-- [ ] Official website function check @eyworldwide
+- [ ] Official website function check in dev branch @eyworldwide
 - [ ] PlayGround case check @zhuxudong
 - [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
 - [ ] GLTF Viewer @zhuxudong

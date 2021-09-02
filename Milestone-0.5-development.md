@@ -143,8 +143,8 @@ Release Mars alpha npm package @singlecoder
 > elease the stable version of the npm package and prepare the official version of the content. Prepare the final release content.
 
 Release Engine stable version package @GuoLei1990
-- [ ] NPM
-- [ ] CDN
+- [x] NPM
+- [x] CDN
 
 Release Spine stable version package @johanzhu
 - [ ] NPM
@@ -195,7 +195,7 @@ Release Mars stable version package @singlecoder
 
 ### Officially released
 
-- [ ] Publish logs @GuoLei1990
+- [x] Publish logs @GuoLei1990
 - [ ] Online the official version of the editor @czizzy
 - [ ] Online official website @eyworldwide
 - [ ] Blog publish-Zhihu @singlecoder

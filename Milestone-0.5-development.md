@@ -64,13 +64,13 @@
      - [x] PBR Spherical harmonic
      - [x] Background of texture mode
      - [x] Spine Animation
-- [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
+- [x] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [x] Unit test acceptance @gz65555
 - [x] [Pyground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong
-- [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
+- [x] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
 - [x] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
-- [ ] Article acceptance @PM
-- [ ] Blog acceptance @PM
+- [x] Article acceptance @PM
+- [x] Blog acceptance @PM
 
 **Second party library:**
 
@@ -147,19 +147,19 @@ Release Engine stable version package @GuoLei1990
 - [x] CDN
 
 Release Spine stable version package @johanzhu
-- [ ] NPM
-- [ ] CDN
+- [x] NPM
+- [x] CDN
 
 Release Lottie stable version package @eyworldwide
-- [ ] NPM
-- [ ] CDN
+- [x] NPM
+- [x] CDN
 
 Release Mars stable version package @singlecoder
-- [ ] NPM
-- [ ] CDN
+- [x] NPM
+- [x] CDN
 
-- [ ] Prepare Editor stable version @czizzy
-- [ ] repare the stable version of the official website @eyworldwide
+- [x] Prepare Editor stable version @czizzy
+- [x] repare the stable version of the official website @eyworldwide
 
 
 
@@ -170,35 +170,35 @@ Release Mars stable version package @singlecoder
 
 **Editor:** 
 
-- [ ] User flow check @czizzy
-- [ ] Features check @czizzy
-- [ ] Script API tips check @gz65555
+- [x] User flow check @czizzy
+- [x] Features check @czizzy
+- [x] Script API tips check @gz65555
 
 **Editor‘s second party library:**
 
-- [ ] Mars function check @singlecoder
-- [ ] Spine function check @johanzhu
+- [x] Mars function check @singlecoder
+- [x] Spine function check @johanzhu
 - [x] Lottie function check @eyworldwide
 
 **Official website:**
 
-- [ ] Official website itself function check @eyworldwide
-- [ ] PlayGround case check @zhuxudong
-- [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
-- [ ] GLTF Viewer @zhuxudong
+- [x] Official website itself function check @eyworldwide
+- [x] PlayGround case check @zhuxudong
+- [x] Documents and case checks in documents  @cptbtptpbcptdtptp
+- [x] GLTF Viewer @zhuxudong
 
 **Tool:** 
 
-- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
+- [x] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
 
 
 
 ### Officially released
 
 - [x] Publish logs @GuoLei1990
-- [ ] Online the official version of the editor @czizzy
+- [x] Online the official version of the editor @czizzy
 - [ ] Online official website @eyworldwide
-- [ ] Blog publish-Zhihu @singlecoder
-- [ ] Blog publish-Nuggets @singlecoder
-- [ ] Blog publish-WeChat @singlecoder
-- [ ] Blog publish-ATA @singlecoder
+- [x] Blog publish-Zhihu @singlecoder
+- [x] Blog publish-Nuggets @singlecoder
+- [x] Blog publish-WeChat @singlecoder
+- [x] Blog publish-ATA @singlecoder

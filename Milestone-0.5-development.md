@@ -103,7 +103,7 @@ Release the Lottie alpha npm package @eyworldwide
 Release Mars alpha npm package @singlecoder
 - [x] NPM
 
-- [ ] Prepare the Editor alpha version @czizzy
+- [x] Prepare the Editor alpha version @czizzy
 - [x] Prepare the pre-release official website locally @eyworldwide
 
 
@@ -117,22 +117,22 @@ Release Mars alpha npm package @singlecoder
 
 **Editor:** 
 
-- [ ] User flow check @czizzy
-- [ ] Features check @czizzy
+- [x] User flow check @czizzy
+- [x] Features check @czizzy
 - [x] Script API tips check @gz65555
 
 **Editor‘s second party library:**
 
 - [x] Mars function check @singlecoder
-- [] Spine function check @johanzhu
-- [ ] Lottie function check @eyworldwide
+- [x] Spine function check @johanzhu
+- [x] Lottie function check @eyworldwide
 
 **Official website:**
 
-- [ ] Official website function check @eyworldwide
-- [ ] PlayGround case check @zhuxudong
-- [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
-- [ ] GLTF Viewer @zhuxudong
+- [x] Official website function check @eyworldwide
+- [x] PlayGround case check @zhuxudong
+- [x] Documents and case checks in documents  @cptbtptpbcptdtptp
+- [x] GLTF Viewer @zhuxudong
 
 
 

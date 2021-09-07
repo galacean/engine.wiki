@@ -13,9 +13,9 @@
 **Core:**
 
 - [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
-   - [ ] [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482)  Assignees: @luzhuang  Reviews: @GuoLei1990 , @singlecoder , @cptbtptpbcptdtptp
-   - [ ] [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481)  Assignees: @zhuxudong Reviewers: @GuoLei1990 , @gz65555 , @yangfengzzz
-   - [ ] [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295)  Assignees: @zhuxudong  Reviewers：@GuoLei1990 , @yangfengzzz , @gz65555
+   - [ ] [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482)  Assignees: @luzhuang  Reviews: @GuoLei1990 @singlecoder @cptbtptpbcptdtptp
+   - [ ] [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481)  Assignees: @zhuxudong  Reviewers: @GuoLei1990 @gz65555 @yangfengzzz
+   - [ ] [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295)  Assignees: @zhuxudong  Reviewers: @GuoLei1990 @yangfengzzz @gz65555
    - [ ] ......
    - [ ] ......
    - [ ] ......

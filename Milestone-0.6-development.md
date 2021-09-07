@@ -12,7 +12,7 @@
 
 **Core:**
 
-- [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
+- [x] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
    - [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482)  
    - [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481)  
    - [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295)  

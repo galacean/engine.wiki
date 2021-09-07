@@ -14,18 +14,18 @@
 
 - [ ] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
    - [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482)  
-   - [ ] [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481)  
-   - [ ] [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295)  
-   - [ ] [Physical raycast](https://github.com/oasis-engine/engine/issues/386)  
-   - [ ] [Physical trigger](https://github.com/oasis-engine/engine/issues/33)   
-   - [ ] [Script function for physical response](https://github.com/oasis-engine/engine/issues/378) 
-   - [ ] [Component dependency to manager the relation between them](https://github.com/oasis-engine/engine/issues/479)
-   - [ ] [Asynchronous initialization of Engine](https://github.com/oasis-engine/engine/issues/411)
-   - [ ] [Add `InputManager`](https://github.com/oasis-engine/engine/issues/394)
-   - [ ] [Text](https://github.com/oasis-engine/engine/issues/189) 
-   - [ ] [add createCapsule in PrimitiveMesh ](https://github.com/oasis-engine/engine/issues/444)
-   - [ ] [The default rotation value of plane primitive mesh](https://github.com/oasis-engine/engine/issues/412) 
-   - [ ] [sprite clone is invalid](https://github.com/oasis-engine/engine/issues/486) 
+   - [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481)  
+   - [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295)  
+   - [Physical raycast](https://github.com/oasis-engine/engine/issues/386)  
+   - [Physical trigger](https://github.com/oasis-engine/engine/issues/33)   
+   - [Script function for physical response](https://github.com/oasis-engine/engine/issues/378) 
+   - [Component dependency to manager the relation between them](https://github.com/oasis-engine/engine/issues/479)
+   - [Asynchronous initialization of Engine](https://github.com/oasis-engine/engine/issues/411)
+   - [Add `InputManager`](https://github.com/oasis-engine/engine/issues/394)
+   - [Text](https://github.com/oasis-engine/engine/issues/189) 
+   - [add createCapsule in PrimitiveMesh ](https://github.com/oasis-engine/engine/issues/444)
+   - [The default rotation value of plane primitive mesh](https://github.com/oasis-engine/engine/issues/412) 
+   - [sprite clone is invalid](https://github.com/oasis-engine/engine/issues/486) 
 - [ ] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy
 - [ ] [Playground planning](https://github.com/oasis-engine/playground/milestones) @zhuxudong
 - [ ] [Document planning](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp

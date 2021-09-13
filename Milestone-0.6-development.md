@@ -8,7 +8,7 @@
 - Editor issues: https://github.com/oasis-engine/editor/milestone/3
 - Spine issues: https://github.com/oasis-engine/engine-spine/milestone/3
 
-# Planning 9.07-9.14
+# Planning 9.07 - 9.14
 > Planning milestone content, please check ✅ after the person in charge of each module has completed the planning.
 
 **Core:**

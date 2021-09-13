@@ -21,7 +21,7 @@
    - [Physical trigger](https://github.com/oasis-engine/engine/issues/33)   
    - [Script function for physical response](https://github.com/oasis-engine/engine/issues/378) 
    - [Component dependency to manager the relation between them](https://github.com/oasis-engine/engine/issues/479)
-   - [Asynchronous initialization of Engine](https://github.com/oasis-engine/engine/issues/411)
+   - ~~[Asynchronous initialization of Engine](https://github.com/oasis-engine/engine/issues/411)~~
    - [Add `InputManager`](https://github.com/oasis-engine/engine/issues/394)
    - [Text](https://github.com/oasis-engine/engine/issues/189) 
    - [add createCapsule in PrimitiveMesh ](https://github.com/oasis-engine/engine/issues/444)

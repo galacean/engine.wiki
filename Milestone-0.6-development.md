@@ -33,7 +33,7 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 
 
 
-## Release 10.3-11.10
+## Release 11.3-11.10
 
 | Products                                                     | Alpha version | Alpha  test                                                  | Stable version | Stable test                                                  | Officially released                  |
 | ------------------------------------------------------------ | ------------- | ------------------------------------------------------------ | -------------- | ------------------------------------------------------------ | ------------------------------------ |

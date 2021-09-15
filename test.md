@@ -3,7 +3,7 @@
 **PM:** @yangfengzzz
 
 - [ ] **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990
-- [ ] **[Editor](https://github.com/oasis-engine/editor/milestones) **@czizzy
+- [ ] **[Editor](https://github.com/oasis-engine/editor/milestones)**@czizzy
 - [ ] **[Playground](https://github.com/oasis-engine/playground/milestones)** @zhuxudong
 - [ ] **[Document](https://github.com/oasis-engine/oasis-engine.github.io/milestone/2)** @cptbtptpbcptdtptp
 - [ ] **[Unit test](https://github.com/oasis-engine/engine/issues/507)**  acceptance @gz65555

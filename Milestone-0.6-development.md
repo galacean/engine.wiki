@@ -36,7 +36,7 @@
 **Second party library:**
 
 - [ ] [Spine planning](https://github.com/oasis-engine/engine-spine) @johanzhu
-- [ ] [Lottie planning](https://github.com/oasis-engine/engine-lottie) @eyworldwide
+- [x] [Lottie planning](https://github.com/oasis-engine/engine-lottie/milestone/3) @eyworldwide
 - [ ] [Mars planning](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 
 

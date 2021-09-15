@@ -28,7 +28,7 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 | **[Playground](https://github.com/oasis-engine/playground/milestone/3)** @zhuxudong |                                                              | -                       |                             |                       |
 | **[Document](https://github.com/oasis-engine/editor/milestones)** @cptbtptpbcptdtptp |                                                              | -                       |                             |                       |
 | **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide |                                                              | -                       |                             |                       |
-| **[Article](https://github.com/oasis-engine/engine-lottie/milestone/3)** @GuoLei1990 | ✅                                                            | -                       | -                           | -                     |
+| **[Article](https://github.com/oasis-engine/engine-lottie/milestone/3)** @GuoLei1990 |                                                             | -                       | -                           | -                     |
 
 
 

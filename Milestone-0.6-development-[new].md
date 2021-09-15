@@ -4,7 +4,7 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 
 **PM:** @yangfengzzz
 
-## Development 9.07-11.3
+## Development
 
 | Products                                                     | Planning                                                     | Design<br />9.07 - 9.14 | development<br />9.15-10.19 | PR&CR<br />10.19-11.3 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ----------------------- | --------------------------- | --------------------- |
@@ -24,6 +24,7 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 | **[Spine](https://github.com/oasis-engine/engine-spine/milestone/3)**  @johanzhu |                                                              |                         |                             |                       |
 | **[Lottie](https://github.com/oasis-engine/engine-lottie/milestone/3)** @eyworldwide |                                                              |                         |                             |                       |
 | **[Mars](https://code.alipay.com/zbr80259/Oasis-Mars)** @singlecoder |                                                              |                         |                             |                       |
+| **[Unit test](https://github.com/oasis-engine/engine/issues/507)** @gz65555 | ✅                                                            |                         |                             |                       |
 | **[Playground](https://github.com/oasis-engine/playground/milestone/3)** @zhuxudong |                                                              | -                       |                             |                       |
 | **[Document](https://github.com/oasis-engine/editor/milestones)** @cptbtptpbcptdtptp |                                                              | -                       |                             |                       |
 | **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide |                                                              | -                       |                             |                       |

@@ -26,15 +26,15 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 
 ## Release
 
-| Products                                                     | Alpha version | Stable version | Officially released                                          |
-| ------------------------------------------------------------ | ------------- | -------------- | ------------------------------------------------------------ |
-| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               |                | - [ ] Publish logs                                           |
-| **Spine** @johanzhu                                          |               |                |                                                              |
-| **Lottie**  @eyworldwide                                     |               |                |                                                              |
-| **Mars** @singlecoder                                        |               |                |                                                              |
-| **Editor** @czizzy                                           |               |                |                                                              |
-| **Documents** @cptbtptpbcptdtptp                             |               |                |                                                              |
-| **PlayGround** @zhuxudong                                    |               |                |                                                              |
-| **GLTF Viewer** @zhuxudong                                   |               |                |                                                              |
-| **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 |               |                |                                                              |
-| **Blogs** @singlecoder                                       |               |                | - [ ] Zhihu<br />- [ ] Juejin<br />- [ ] WeChat<br />- [ ] ATA |
+| Products                                                     | Alpha version | Stable version | Officially released                            |
+| ------------------------------------------------------------ | ------------- | -------------- | ---------------------------------------------- |
+| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               |                | ✅ Publish logs                                 |
+| **Spine** @johanzhu                                          |               |                |                                                |
+| **Lottie**  @eyworldwide                                     |               |                |                                                |
+| **Mars** @singlecoder                                        |               |                |                                                |
+| **Editor** @czizzy                                           |               |                |                                                |
+| **Documents** @cptbtptpbcptdtptp                             |               |                |                                                |
+| **PlayGround** @zhuxudong                                    |               |                |                                                |
+| **GLTF Viewer** @zhuxudong                                   |               |                |                                                |
+| **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 |               |                |                                                |
+| **Blogs** @singlecoder                                       |               |                | ✅ Zhihu<br />✅ Juejin<br />✅ WeChat<br />✅ ATA |

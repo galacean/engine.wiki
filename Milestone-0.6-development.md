@@ -1,191 +1,50 @@
-> The total time of the milestone is 8 weeks, divided into three stages: planning, development, and release. PM controls the overall rhythm and process, and the person in charge of the module controls the details.
+Welcome to v0.6 development! Please read the [milestone development process specification](https://github.com/oasis-engine/engine/wiki/Milestone-development-process-specification-template) before you update this wiki.
 
-![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*_7F1Q5avNQAAAAAAAAAAAAAAARQnAQ)
+🔲:Todo  ✅:Done
 
 **PM:** @yangfengzzz
 
-- Engine issues: https://github.com/oasis-engine/engine/milestone/4
-- Editor issues: https://github.com/oasis-engine/editor/milestone/3
+## Development
 
-# Planning 9.07 - 9.14
-> Planning milestone content, please check ✅ after the person in charge of each module has completed the planning.
-
-**Core:**
-
-- [x] [Engine planning](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
-   - [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482)  
-   - [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481)  
-   - [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295)  
-   - [Physical raycast](https://github.com/oasis-engine/engine/issues/386)  
-   - [Physical trigger](https://github.com/oasis-engine/engine/issues/33)   
-   - [Script function for physical response](https://github.com/oasis-engine/engine/issues/378) 
-   - [Component dependency to manager the relation between them](https://github.com/oasis-engine/engine/issues/479)
-   - ~~[Asynchronous initialization of Engine](https://github.com/oasis-engine/engine/issues/411)~~
-   - [Add `InputManager`](https://github.com/oasis-engine/engine/issues/394)
-   - [Text](https://github.com/oasis-engine/engine/issues/189) 
-   - [add createCapsule in PrimitiveMesh ](https://github.com/oasis-engine/engine/issues/444)
-   - [The default rotation value of plane primitive mesh](https://github.com/oasis-engine/engine/issues/412) 
-   - [sprite clone is invalid](https://github.com/oasis-engine/engine/issues/486) 
-- [ ] [Editor planning](https://github.com/oasis-engine/editor/milestones) @czizzy
-- [ ] [Playground planning](https://github.com/oasis-engine/playground/milestones) @zhuxudong
-- [ ] [Document planning](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
-- [ ] [Official website planning](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
-- [ ] [Article planning](https://yuque.antfin-inc.com/oasis3d/qgxpw6) @GuoLei1990
-
-**Second party library:**
-
-- [ ] [Spine planning](https://github.com/oasis-engine/engine-spine/milestone/3) @johanzhu
-- [x] [Lottie planning](https://github.com/oasis-engine/engine-lottie/milestone/3) @eyworldwide
-- [ ] [Mars planning](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
+| Products                                                     | Planning                                                     | Design<br />9.07 - 9.14 | development<br />9.15-10.19 | PR&CR<br />10.19-11.3 |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ----------------------- | --------------------------- | --------------------- |
+| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 | [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482) |                         |                             |                       |
+|                                                              | [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481) |                         |                             |                       |
+|                                                              | [Support HDR Texture](https://github.com/oasis-engine/engine/issues/295) |                         |                             |                       |
+|                                                              | [Physical raycast](https://github.com/oasis-engine/engine/issues/386) |                         |                             |                       |
+|                                                              | [Physical trigger](https://github.com/oasis-engine/engine/issues/33) | ✅                       |                             |                       |
+|                                                              | [Script function for physical response](https://github.com/oasis-engine/engine/issues/378) |                         |                             |                       |
+|                                                              | [Component dependency to manager the relation between them](https://github.com/oasis-engine/engine/issues/479) |                         |                             |                       |
+|                                                              | [Add `InputManager`](https://github.com/oasis-engine/engine/issues/394) | ✅                       |                             |                       |
+|                                                              | [Text](https://github.com/oasis-engine/engine/issues/189)    |                         |                             |                       |
+|                                                              | [add createCapsule in PrimitiveMesh ](https://github.com/oasis-engine/engine/issues/444) |                         |                             |                       |
+|                                                              | [The default rotation value of plane primitive mesh](https://github.com/oasis-engine/engine/issues/412) |                         |                             |                       |
+|                                                              | [sprite clone is invalid](https://github.com/oasis-engine/engine/issues/486) |                         |                             |                       |
+| **[Editor](https://github.com/oasis-engine/editor/milestones)** @czizzy |                                                              |                         |                             |                       |
+| **[Spine](https://github.com/oasis-engine/engine-spine/milestone/3)**  @johanzhu |                                                              |                         |                             |                       |
+| **[Lottie](https://github.com/oasis-engine/engine-lottie/milestone/3)** @eyworldwide |                                                              |                         |                             |                       |
+| **[Mars](https://code.alipay.com/zbr80259/Oasis-Mars)** @singlecoder |                                                              |                         |                             |                       |
+| **[Unit test](https://github.com/oasis-engine/engine/issues/507)** @gz65555 | ✅                                                            |                         |                             |                       |
+| **[Playground](https://github.com/oasis-engine/playground/milestone/3)** @zhuxudong |                                                              | -                       |                             |                       |
+| **[Document](https://github.com/oasis-engine/editor/milestones)** @cptbtptpbcptdtptp |                                                              | -                       |                             |                       |
+| **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide |                                                              | -                       |                             |                       |
+| **[Article](https://github.com/oasis-engine/engine-lottie/milestone/3)** @GuoLei1990 | ✅                                                            | -                       | -                           | -                     |
 
 
 
 
+## Release 10.3-11.10
 
-# Development
-> - Due to the uncertainty caused by the workload of the milestone development content or the energy allocation of the development students, please communicate with the PM in time for feedback.
-> - There are parallel and serial problems in the development of each content of the milestone. For the specific timeline, please refer to the figure below. Pay attention to the rhythm and control.
-
-![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*3p9JQqamoxEAAAAAAAAAAAAAARQnAQ)
-> Development milestone content, please check ✅ after the acceptance of each module leader.
-
-**Core:**
-
-- [ ] [Engine development and acceptance](https://github.com/oasis-engine/engine/milestones) @GuoLei1990
-   - [ ] Design
-      - [ ] ......
-      - [ ] ......
-   - [ ] Coding
-      - [ ] ......
-      - [ ] ......
-   - [ ] Review and merge PR
-      - [ ] ......
-      - [ ] ......
-- [ ] [Editor development and acceptance](https://github.com/oasis-engine/editor/milestones) @czizzy
-- [ ] [Unit test](https://github.com/oasis-engine/engine/issues/507) acceptance @gz65555
-- [ ] [Playground development and acceptance](https://github.com/oasis-engine/playground/milestones) @zhuxudong
-- [ ] [Document development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/milestones) @cptbtptpbcptdtptp
-- [ ] [Official website development and acceptance](https://github.com/oasis-engine/oasis-engine.github.io/issues) @eyworldwide
-- [ ] Article acceptance @singlecoder
-- [ ] Blog acceptance @PM
-
-**Second party library:**
-
-- [ ] [Spine development acceptance](https://github.com/oasis-engine/engine-spine) @johanzhu
-- [ ] [Lottie development acceptance](https://github.com/oasis-engine/engine-lottie) @eyworldwide
-- [ ] [Mars development acceptance](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
-
-**​**
-
-# Release
-![image.png](https://gw.alipayobjects.com/mdn/rms_7c464e/afts/img/A*qbVHQYK4DzYAAAAAAAAAAAAAARQnAQ)
-## 
-> Release milestones, please check ✅ after each release person in charge completes.
-
-### Release pre-release version 
-> Publish pre-release npm packages and prepare pre-release content. During the development phase, link local debugging is usually used. After the alpha version of the npm package is released, the real npm workflow can be used for testing.
-
-Release Engine alpha version npm package @GuoLei1990
-- [ ] NPM
-
-Release Spine alpha npm package @johanzhu
-- [ ] NPM
-
-Release the Lottie alpha npm package @eyworldwide
-- [ ] NPM
-
-Release Mars alpha npm package @singlecoder
-- [ ] NPM
-
-- [ ] Prepare the Editor alpha version @czizzy
-
-
-
-### Pre-release regression testing
-> Regression testing and inspection of the milestone functions and content of the pre-release version. Please fix it in time after finding the BUG.
-
-**Engine:** 
-
-- [ ] Performance check @GuoLei1990
-
-**Editor:** 
-
-- [ ] User flow check @czizzy
-- [ ] Features check @czizzy
-- [ ] Script API tips check @gz65555
-
-**Editor‘s second party library:**
-
-- [ ] Mars function check @singlecoder
-- [ ] Spine function check @johanzhu
-- [ ] Lottie function check @eyworldwide
-
-**Official website:**
-
-- [ ] Official website function check in dev branch @eyworldwide
-- [ ] PlayGround case check @zhuxudong
-- [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
-- [ ] GLTF Viewer @zhuxudong
-
-
-
-### Release stable version
-> elease the stable version of the npm package and prepare the official version of the content. Prepare the final release content.
-
-Release Engine stable version package @GuoLei1990
-- [ ] NPM
-- [ ] CDN
-
-Release Spine stable version package @johanzhu
-- [ ] NPM
-- [ ] CDN
-
-Release Lottie stable version package @eyworldwide
-- [ ] NPM
-- [ ] CDN
-
-Release Mars stable version package @singlecoder
-- [ ] NPM
-- [ ] CDN
-
-- [ ] Prepare Editor stable version @czizzy
-
-
-
-### Stable version regression test
-> Regression test and check on the milestone functions and content of the official version. The last process to ensure the normal release of the engine.
-
-**Editor:** 
-
-- [ ] User flow check @czizzy
-- [ ] Features check @czizzy
-- [ ] Script API tips check @gz65555
-
-**Editor‘s second party library:**
-
-- [ ] Mars function check @singlecoder
-- [ ] Spine function check @johanzhu
-- [ ] Lottie function check @eyworldwide
-
-**Official website:**
-
-- [ ] Official website function check in dev branch @eyworldwide
-- [ ] PlayGround case check @zhuxudong
-- [ ] Documents and case checks in documents  @cptbtptpbcptdtptp
-- [ ] GLTF Viewer @zhuxudong
-
-**Tool:** 
-
-- [ ] [create-oasis-app](https://github.com/oasis-engine/create-oasis-app) @gz65555​
-
-
-
-### Officially released
-
-- [ ] Publish logs @GuoLei1990
-- [ ] Online the official version of the editor @czizzy
-- [ ] Online official website @eyworldwide
-- [ ] Blog publish-Zhihu @singlecoder
-- [ ] Blog publish-Nuggets @singlecoder
-- [ ] Blog publish-WeChat @singlecoder
-- [ ] Blog publish-ATA @singlecoder
+| Products                                                     | Alpha version | Alpha  test                                                  | Stable version | Stable test                                                  | Officially released                  |
+| ------------------------------------------------------------ | ------------- | ------------------------------------------------------------ | -------------- | ------------------------------------------------------------ | ------------------------------------ |
+| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               | 🔲Performance                                                 |                |                                                              | 🔲Publish logs                        |
+| **Spine** @johanzhu                                          |               |                                                              |                |                                                              | -                                    |
+| **Lottie**  @eyworldwide                                     |               |                                                              |                |                                                              | -                                    |
+| **Mars** @singlecoder                                        |               |                                                              |                |                                                              | -                                    |
+| **Editor** @czizzy                                           |               | 🔲User flow check @czizzy<br>🔲Features check @czizzy<br>🔲Script API tips check @gz65555<br>🔲Mars function check @singlecoder<br>🔲Spine function check @johanzhu<br>🔲Lottie function check @eyworldwide |                | 🔲User flow check @czizzy<br/>🔲Features check @czizzy<br/>🔲Script API tips check @gz65555<br/>🔲Mars function check @singlecoder<br/>🔲Spine function check @johanzhu<br/>🔲Lottie function check @eyworldwide |                                      |
+| **Documents** @cptbtptpbcptdtptp                             | -             |                                                              | -              |                                                              |                                      |
+| **Playground** @zhuxudong                                    | -             |                                                              | -              |                                                              |                                      |
+| **GLTF Viewer** @zhuxudong                                   | -             |                                                              | -              |                                                              |                                      |
+| **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | -             |                                                              | -              |                                                              |                                      |
+| **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -             | -                                                            | -              |                                                              | -                                    |
+| **Blogs** @singlecoder                                       | -             | -                                                            | -              |                                                              | 🔲Zhihu<br>🔲Juejin<br>🔲WeChat<br>🔲ATA |

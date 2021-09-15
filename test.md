@@ -1,14 +1,6 @@
-> Welcome to v0.6 development! 
-> Please read the [milestone development process specification](https://github.com/oasis-engine/engine/wiki/Milestone-development-process-specification-template) before you update this wiki.
+Welcome to v0.6 development! Please read the [milestone development process specification](https://github.com/oasis-engine/engine/wiki/Milestone-development-process-specification-template) before you update this wiki.
 
 **PM:** @yangfengzzz
-
-- [ ] **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990
-- [ ] **[Editor](https://github.com/oasis-engine/editor/milestones)**@czizzy
-- [ ] **[Playground](https://github.com/oasis-engine/playground/milestones)** @zhuxudong
-- [ ] **[Document](https://github.com/oasis-engine/oasis-engine.github.io/milestone/2)** @cptbtptpbcptdtptp
-- [ ] **[Unit test](https://github.com/oasis-engine/engine/issues/507)**  acceptance @gz65555
-- [ ] **[Articles](https://yuque.antfin-inc.com/oasis3d/qgxpw6)** @singlecoder
 
 ## Development
 

@@ -6,7 +6,6 @@
 
 - Engine issues: https://github.com/oasis-engine/engine/milestone/4
 - Editor issues: https://github.com/oasis-engine/editor/milestone/3
-- Spine issues: https://github.com/oasis-engine/engine-spine/milestone/3
 
 # Planning 9.07 - 9.14
 > Planning milestone content, please check ✅ after the person in charge of each module has completed the planning.
@@ -35,7 +34,7 @@
 
 **Second party library:**
 
-- [ ] [Spine planning](https://github.com/oasis-engine/engine-spine) @johanzhu
+- [ ] [Spine planning](https://github.com/oasis-engine/engine-spine/milestone/3) @johanzhu
 - [x] [Lottie planning](https://github.com/oasis-engine/engine-lottie/milestone/3) @eyworldwide
 - [ ] [Mars planning](https://code.alipay.com/zbr80259/Oasis-Mars) @singlecoder
 

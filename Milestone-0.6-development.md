@@ -56,17 +56,3 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 | **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | -             |                                                              | -              |                                                              |                                           |
 | **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -             | -                                                            | -              |                                                              | -                                         |
 | **Blogs** @singlecoder                                       | -             | -                                                            | -              | -                                                            | ⬜️ Zhihu<br>⬜️ Juejin<br> ⬜️ WeChat<br>⬜️ ATA |
-
-|      |      |      |      |      |      |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |
-|      |      |      |      |      |      |

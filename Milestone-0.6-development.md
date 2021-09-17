@@ -14,10 +14,10 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 |      |                                                              | [Physical raycast](https://github.com/oasis-engine/engine/issues/386) |                         |                             |                       |
 |      |                                                              | [Physical trigger](https://github.com/oasis-engine/engine/issues/33) | ✅                       |                             |                       |
 |      |                                                              | [Script function for physical response](https://github.com/oasis-engine/engine/issues/378) |                         |                             |                       |
-|      |                                                              | [Component dependency to manager the relation between them](https://github.com/oasis-engine/engine/issues/479) |                         |                             |                       |
 |      |                                                              | [Add `InputManager`](https://github.com/oasis-engine/engine/issues/394) | ✅                       |                             |                       |
 |      |                                                              | [Asset file](https://github.com/oasis-engine/engine/issues/512) |                         |                             |                       |
-|      |                                                              | [Text](https://github.com/oasis-engine/engine/issues/189)    |                         |                             |                       |
+|      |                                                              | [Text](https://github.com/oasis-engine/engine/issues/495)    |                         |                             |                       |
+|      |                                                              | [support more uv channel and color](https://github.com/oasis-engine/engine/issues/495) | -                       |                             |                       |
 |      |                                                              | [add createCapsule in PrimitiveMesh ](https://github.com/oasis-engine/engine/issues/444) | -                       |                             |                       |
 |      |                                                              | [The default rotation value of plane primitive mesh](https://github.com/oasis-engine/engine/issues/412) | -                       |                             |                       |
 |      |                                                              | [sprite clone is invalid](https://github.com/oasis-engine/engine/issues/486) | -                       |                             |                       |
@@ -29,7 +29,7 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 |      |                                                              | [Editor To Yuyan Version 1](https://github.com/oasis-engine/editor/issues/108) |                         |                             |                       |
 |      |                                                              | [Gizmo improvement ](https://github.com/oasis-engine/editor/issues/111) |                         |                             |                       |
 |      |                                                              | [opt OrbitControl and OrthoControl](https://github.com/oasis-engine/editor/issues/101) |                         |                             |                       |
-|      | Second library                                                         | **[Spine](https://github.com/oasis-engine/engine-spine/milestone/3)**  @johanzhu |                         |                             |                       |
+|      | Second library                                               | **[Spine](https://github.com/oasis-engine/engine-spine/milestone/3)**  @johanzhu |                         |                             |                       |
 |      |                                                              | **[Lottie](https://github.com/oasis-engine/engine-lottie/milestone/3)** @eyworldwide |                         |                             |                       |
 |      |                                                              | **[Mars](https://code.alipay.com/zbr80259/Oasis-Mars)** @singlecoder |                         |                             |                       |
 |      | Others                                                       | **[Unit test](https://github.com/oasis-engine/engine/issues/507)** @gz65555 |                         |                             |                       |
@@ -56,3 +56,17 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 | **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | -             |                                                              | -              |                                                              |                                           |
 | **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -             | -                                                            | -              |                                                              | -                                         |
 | **Blogs** @singlecoder                                       | -             | -                                                            | -              | -                                                            | ⬜️ Zhihu<br>⬜️ Juejin<br> ⬜️ WeChat<br>⬜️ ATA |
+
+|      |      |      |      |      |      |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |
+|      |      |      |      |      |      |

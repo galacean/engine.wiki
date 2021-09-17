@@ -6,7 +6,7 @@ Welcome to v0.6 development! Please read the [milestone development process spec
 
 ## Development xx.xx-xx.xx
 
-| Products                                                     | Planning                                                     | Design<br />xx.xx - xx.xx | development<br />xx.xx-xx.xx | PR&CR<br />xx.xx-xx.xx |
+| Products                                                     | Planning                                                     | Design<br />xx.xx - xx.xx | development<br />xx.xx-xx.xx | CR<br />xx.xx-xx.xx |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------- | ---------------------------- | ---------------------- |
 | **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 | [AnimatorStateScript](https://github.com/oasis-engine/engine/issues/482) |                           |                              |                        |
 |                                                              | [Split PBRMaterial and PBRSpecular Shader](https://github.com/oasis-engine/engine/issues/481) |                           |                              |                        |

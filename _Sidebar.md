@@ -5,3 +5,6 @@
 * [[Milestone development process specification template(New)]]
 
 **Architecture design**
+* [[Physical system design]]
+* [[Input system design]]
+

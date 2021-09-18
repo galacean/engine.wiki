@@ -354,6 +354,6 @@ export interface IPhysicsMaterial {
 
 ## Design Source Code
 https://github.com/GuoLei1990/engine/tree/design/physics<br>
-**User API Design:** `packages/core/src/physics`
-**Physics engine interface Design:** `packages/design/src/physics`
+**User API Design:** `packages/core/src/physics`<br>
+**Physics engine interface Design:** `packages/design/src/physics`<br>
 **Physics engine implement sample:** `packages/physics-physX` and `packages/physics-lite` 

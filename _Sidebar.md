@@ -1,5 +1,7 @@
 **Development**
 * [[Milestone 0.5 development]]
 * [[Milestone 0.6 development]]
+* [[Milestone development process specification template]]
+* [[Milestone development process specification template(New)]]
 
 **Architecture design**

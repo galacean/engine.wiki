@@ -1,9 +1,9 @@
 Whether to unify single-point Touch and Mouse events needs to be discussed. From the point of view of ease of use for developers, I think we need to unify！
 Before we only consider mouse, but now we should consider mobile device(touch). So the call back named onMouseXX() is not good, I think use onPointerXX() instead onMouseXX() or onTouchXX() is better for modern design.
 
-20211001162703的副本.jpg
 
 ## API Design
+
 
 **UML:**
 ![image](https://user-images.githubusercontent.com/4967545/133251651-94b741e7-0bb0-4d1c-bbc4-a9400f53299e.png)

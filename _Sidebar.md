@@ -7,4 +7,5 @@
 **Architecture design**
 * [[Physical system design]]
 * [[Input system design]]
+* [[Texture system design]]
 

@@ -1,6 +1,6 @@
 ## Oasis 在 GitHub 全流程开源管理
 
-Oasis Engine 是 MIT 协议的开源互动引擎，我们**拒绝 KPI 开源、按揭开源、一次性开源**，围绕着 GitHub 构建全流程开源管理模式。或许你已经看过了我们的仓库，我们的代码。**但包括 Oasis 的规划，里程碑，优先级，架构设计在内的信息，你知道如何在我们的 GitHub 项目下获取吗？**或许当你了解了这些信息，会对 Oasis 有更多期待，更重要的是对未来业务上可以使用的引擎技术有所预期。
+Oasis Engine 是 MIT 协议的开源互动引擎，我们 **拒绝 KPI 开源、按揭开源、一次性开源**，围绕着 GitHub 构建全流程开源管理模式。或许你已经看过了我们的仓库，我们的代码。**但包括 Oasis 的规划，里程碑，优先级，架构设计在内的信息，你知道如何在我们的 GitHub 项目下获取吗？** 或许当你了解了这些信息，会对 Oasis 有更多期待，更重要的是对未来业务上可以使用的引擎技术有所预期。
 
 
 ### 子项目（Projects）
@@ -13,7 +13,7 @@ Oasis Engine 是 MIT 协议的开源互动引擎，我们**拒绝 KPI 开源、�
 
 ### 里程碑规划（Milestones）
 
-上面的子项目往往对应着每一个子功能的开发进度，那么一个里程碑我们会做什么样的功能呢？在上述列表中我们可以看到 0.6 里程碑的标号，但对 0.6 里程碑还缺少一个整体的认识，所以我们其实还需要一个**横向整合**的工具，将上述子项目的**纵向规划**整合起来。
+上面的子项目往往对应着每一个子功能的开发进度，那么一个里程碑我们会做什么样的功能呢？在上述列表中我们可以看到 0.6 里程碑的标号，但对 0.6 里程碑还缺少一个整体的认识，所以我们其实还需要一个 **横向整合** 的工具，将上述子项目的 **纵向规划** 整合起来。
 ​
 
 在每一个里程碑初期，我们都会进行里程碑规划，首先我们会看一下Issue：
@@ -22,7 +22,7 @@ Oasis Engine 是 MIT 协议的开源互动引擎，我们**拒绝 KPI 开源、�
 ![截屏2021-10-25 下午4.07.55.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/24156654/1635149281920-a7d324eb-04f1-4d60-89e9-5ebef7b7e931.png#clientId=u64551cf9-a9cf-4&from=drop&id=ubf23d16b&margin=%5Bobject%20Object%5D&name=%E6%88%AA%E5%B1%8F2021-10-25%20%E4%B8%8B%E5%8D%884.07.55.png&originHeight=1092&originWidth=2542&originalType=binary&ratio=1&size=224654&status=done&style=none&taskId=u6a281a95-5b01-44c5-b18c-06875e4f1d7)
 此时你可以一目了然地知道当前 Engine 这个仓库对 0.6 里程碑的实现进度。进入后就可以看到非常具体的里程碑研发列表：
 ![截屏2021-10-25 下午4.09.14.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/24156654/1635149361156-94a3ab05-f1aa-4fc7-af14-01f7ae5ddd66.png#clientId=u64551cf9-a9cf-4&from=drop&id=u18192ab8&margin=%5Bobject%20Object%5D&name=%E6%88%AA%E5%B1%8F2021-10-25%20%E4%B8%8B%E5%8D%884.09.14.png&originHeight=1396&originWidth=2528&originalType=binary&ratio=1&size=354923&status=done&style=none&taskId=uf339c611-108f-4fc9-aed5-3d180bb57cf)
-这里就需要特别指出，Oasis 使用**三标签管理机制**，分为：功能领域（对应Project）+分类（指向功能的什么问题）+优先级，图中可以看到的都是当前里程碑中最为优先的特性，会首先实现出来，后续的低优先级特性我们会放到有时间的时候做，或者下个里程碑再来完成。通过这一 GitHub 集成的工具，很容易就进入到各个 Issue 和 PR 页面查看并参与讨论。
+这里就需要特别指出，Oasis 使用 **三标签管理机制**，分为：功能领域（对应Project）+分类（指向功能的什么问题）+优先级，图中可以看到的都是当前里程碑中最为优先的特性，会首先实现出来，后续的低优先级特性我们会放到有时间的时候做，或者下个里程碑再来完成。通过这一 GitHub 集成的工具，很容易就进入到各个 Issue 和 PR 页面查看并参与讨论。
 ​
 
 ### 知识库（Wiki）
@@ -44,7 +44,7 @@ Oasis Engine 是 MIT 协议的开源互动引擎，我们**拒绝 KPI 开源、�
 Oasis 的分支管理主要是三个部分：
 
 1. 过去：0.XXX 分支：表示已经过去里程碑发布的代码，基本不会做修改。
-1. 现在：main 分支表示最新发布的引擎的代码，也是我们当前业务中正在使用的代码。例如上个月刚发布Oasis 0.5，我们目前正在开发里程碑 0.6 的功能。**修复的 bug **会合并到 main 分支上，增强上个里程碑代码的健壮性。
+1. 现在：main 分支表示最新发布的引擎的代码，也是我们当前业务中正在使用的代码。例如上个月刚发布Oasis 0.5，我们目前正在开发里程碑 0.6 的功能。**修复的 bug** 会合并到 main 分支上，增强上个里程碑代码的健壮性。
 1. 将来：dev/XXX 分支：表示当前正在开发的里程碑代码，所以，**最新最新的特性**，你可以在这里看到！
 
 
@@ -96,24 +96,24 @@ Oasis 致力围绕开源构建自己的工作方式，除了上述偏向于静�
 
 #### 开发环境（Setting up）
 
-**环境要求：**安装 12 版本及更新的 Node.js ([nodejs.org](https://nodejs.org/en/))。可以通过 `node -v`确认已安装的版本。
-**FORK：**找到目标子项目，将其 Fork 到自己的 github 上
+**环境要求：** 安装 12 版本及更新的 Node.js ([nodejs.org](https://nodejs.org/en/))。可以通过 `node -v`确认已安装的版本。
+**FORK：** 找到目标子项目，将其 Fork 到自己的 github 上
 ![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/27956709/1635388709844-344229f3-5c76-4fc1-956e-f4264f910568.png#clientId=u06ff55db-a3ad-4&from=paste&height=106&id=ub1b09cb3&margin=%5Bobject%20Object%5D&name=image.png&originHeight=212&originWidth=1136&originalType=binary&ratio=1&size=67848&status=done&style=none&taskId=u5c171633-ad6a-40da-a30b-cf289e0f9f9&width=568)
-**本地运行：**clone 已经 fork 到自己仓库的 repository 到本地，运行`npm run bootstrap` 安装依赖
+**本地运行：** clone 已经 fork 到自己仓库的 repository 到本地，运行`npm run bootstrap` 安装依赖
 ​
 
 #### 贡献代码（Making a change）
 
-**确认分支**：应该 checkout 哪个分支呢？根据上述分支管理，如果是修复 bug，使用 main 分支；如果是添加feature，使用最新 dev/XX 分支。
-**新建分支**：在正确的分支之下`git checkout -b <your branch name>` 
-**贡献代码：**在自己的分支下为所欲为之前，请查看[**开发规范**](https://www.yuque.com/oasis-engine/sy0e69/rogp7x)
+**确认分支** ：应该 checkout 哪个分支呢？根据上述分支管理，如果是修复 bug，使用 main 分支；如果是添加feature，使用最新 dev/XX 分支。
+**新建分支** ：在正确的分支之下`git checkout -b <your branch name>` 
+**贡献代码：** 在自己的分支下为所欲为之前，请查看[**开发规范**](https://www.yuque.com/oasis-engine/sy0e69/rogp7x)
 **​**
 
 #### 测试一下（Test your change）
 
 别急！在正式提交之前先测试一下吧！你可以选择
-**playground：**使用功能脚手架（[Playground](https://github.com/oasis-engine/oasis-engine.github.io/tree/main/playground)）
-**单测：**写单测，运行`npm run test` 执行测试用例验证结果
+**playground：** 使用功能脚手架（[Playground](https://github.com/oasis-engine/oasis-engine.github.io/tree/main/playground)）
+**单测：** 写单测，运行`npm run test` 执行测试用例验证结果
 ​
 
 #### 提交PR（Submitting a Pull Request）
@@ -124,7 +124,7 @@ Oasis 致力围绕开源构建自己的工作方式，除了上述偏向于静�
 feat(compiler): add 'comments' option
 ```
 
-**提交PR：**在 commit 并且将其 push 到自己仓库的 fork 之后，打开对应的 oasis 项目会有这样的提示
+**提交PR：** 在 commit 并且将其 push 到自己仓库的 fork 之后，打开对应的 oasis 项目会有这样的提示
 ![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/27956709/1635411221066-ec8245c6-c8d6-4a13-bf54-06df2d96a139.png#clientId=ub8dbea69-c464-4&from=paste&height=376&id=u94d4f30a&margin=%5Bobject%20Object%5D&name=image.png&originHeight=752&originWidth=1824&originalType=binary&ratio=1&size=136435&status=done&style=none&taskId=ubc4edb18-5142-4932-8c3e-571e09d5369&width=912)
 点击进入，保证自己在正确的 branch 上，依次填写正文内容后，就可以提交 PR 了！
 ![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2021/png/27956709/1635412611982-5a9ae48e-1d92-4c02-9821-6d99cde817b1.png#clientId=ub8dbea69-c464-4&from=paste&height=802&id=u4d4174cc&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1604&originWidth=1814&originalType=binary&ratio=1&size=330394&status=done&style=none&taskId=ue52018bd-2807-40e5-b36f-bdc15dd6c5e&width=907)
@@ -138,7 +138,7 @@ git commit --all --fixup HEAD
 git push
 ```
 
-或者你收到的意见中包括**修改 commit message**，那么你可以：
+或者你收到的意见中包括 **修改 commit message**，那么你可以：
 
 ```
 git checkout my-fix-branch 
@@ -149,7 +149,7 @@ git push --force-with-lease /
 _*如果你需要修改更早提交的 commit message，了解一下 _`_git rebase_`
 _​_
 
-经历了几轮讨论之后，你的 PR **被合并**了！这个时候可以安全的删除自己的分支，和上游仓库保持一致。
+经历了几轮讨论之后，你的 PR **被合并** 了！这个时候可以安全的删除自己的分支，和上游仓库保持一致。
 
 ```
 git push origin --delete my-fix-branch

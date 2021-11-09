@@ -10,3 +10,4 @@
 * [[Texture system design]]
 
 **中文指引**
+* [[如何与我们共建 Oasis 开源互动引擎]]

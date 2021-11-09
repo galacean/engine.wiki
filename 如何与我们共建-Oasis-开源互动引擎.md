@@ -164,7 +164,7 @@ git pull --ff upstream master
 ### 总结
 
 通过上述步骤，你已经了解了 oasis 开发者工作流程。其中有几个点需要强调：
-1.FORK：我们强烈推荐通过 fork 到本地仓库的方式提 PR
-2.测试：所有引擎代码都需要经过测试
-3.规范：你可能发现针对 commit message 和代码格式，我们都有统一的规范要求。如果有疑问可以查阅我们引擎仓库中的[代码规范](https://github.com/oasis-engine/engine/tree/main/.github)
+1. FORK：我们强烈推荐通过 fork 到本地仓库的方式提 PR
+2. 测试：所有引擎代码都需要经过测试
+3. 规范：你可能发现针对 commit message 和代码格式，我们都有统一的规范要求。如果有疑问可以查阅我们引擎仓库中的[代码规范](https://github.com/oasis-engine/engine/tree/main/.github)
 ​

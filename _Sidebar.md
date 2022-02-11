@@ -4,7 +4,7 @@
 * [[Milestone 0.6 development]]
 * [[Milestone 0.7 development]]
 * [[Milestone development process specification template]]
-* [[Milestone development process specification template(New)]]
+* [[Milestone development process specification template]]
 
 **Architecture design**
 * [[Physical system design]]

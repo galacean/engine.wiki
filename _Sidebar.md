@@ -1,4 +1,4 @@
-**Development**
+**Project Management**
 * [[Roadmap]]
 * [[Milestone 0.5 development]]
 * [[Milestone 0.6 development]]

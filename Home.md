@@ -2,4 +2,4 @@ Welcome to the Oasis Wiki. These pages are primarily intended for those who wish
 
 Please refer to the sidebar (on the right) for details on Project Management, xx, yy.
 
-If you are looking for more information on using VS Code, please visit our the Oasis portal!
+If you are looking for more information on using Oasis, please visit our the [Oasis portal](https://oasisengine.com/)!

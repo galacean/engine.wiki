@@ -108,7 +108,7 @@ For 2022, we will particularly focus on the following themes:
 
 ### Transform
 
-- [ ] Improve usability of Transform API, avoid setting the corresponding properties after modifying properties such as position
+- [ ] Improve usability of Transform API,reduce the cost of modifying properties such as `position`
 
 ## Milestone
 

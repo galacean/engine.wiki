@@ -100,7 +100,7 @@ For 2022, we will particularly focus on the following themes:
 
 ### Engine
 
-- [ ] Simplify the initialization APIs of the Engine to enhance the usability
+- [ ] Simplify the initialization APIs of the Engine
 
 ### Texture
 

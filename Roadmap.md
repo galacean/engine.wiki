@@ -108,7 +108,7 @@ For 2022, we will particularly focus on the following themes:
 
 ### Transform
 
-- [ ] Improve usability of Transform API,reduce the cost of modifying properties such as `position`
+- [ ] Improve usability of Transform API. Reduce the cost of modifying properties such as `position`
 
 ## Milestone
 
@@ -123,4 +123,4 @@ This year's roadmap will be executed as four milestones, of which each includes 
 
 These are the focus of the Oasis team in the next 12 months. We will continue to adapt our plans based on feedback and findings, and we will provide more details in each of our milestones. 
 
-Our next roadmap will be developed around 12 months from now. Feel free to communicate with us and let us know what you think! If you are interested in the Oasis team, welcome to join us.
+Our next roadmap will be developed around 12 months from now. Feel free to communicate with us and let us know what you think! If you are interested in the Oasis team, welcome to join us!

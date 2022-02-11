@@ -1,5 +1,5 @@
 
-As 2021 is coming to an end, now is the time to look towards the future. It's our tradition to make at least 12-month-long product planning at the beginning of each year. We establish [projects](https://github.com/orgs/oasis-engine/projects) we want to work on and execute this roadmap as several milestones. We develop it based on practical development issues, industry demands, and of course feedback from developers like you. As always, we'd love to hear from you in [issues](https://github.com/oasis-engine/engine/issues), in face-to-face discussion, and the developer community.
+As 2021 is coming to an end, now is the time to look towards the future. It's our tradition to make at least 12-month-long product planning at the beginning of each year. We establish [projects](https://github.com/orgs/oasis-engine/projects) we want to work on and execute this roadmap as several milestones. We develop it based on findings over the development, industry demands, and of course feedback from developers like you. As always, we'd love to hear from you in [issues](https://github.com/oasis-engine/engine/issues), in face-to-face discussion, and the developer DingTalk group.
 
 ### Design Values
 

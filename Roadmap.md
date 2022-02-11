@@ -96,7 +96,7 @@ For 2022, we will particularly focus on the following themes:
 
 ### Input
 
-- [ ] Enable keyboard interaction to respond to keyboard events
+- [ ] Support keyboard interaction
 
 ### Engine
 

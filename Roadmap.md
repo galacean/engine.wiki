@@ -112,8 +112,8 @@ In 2022 we are focusing on the following core goals:
 ## Milestone
 
 We disassembled the overall plan into four milestone iterations in stages. The milestones not only contain more detailed content, but also more small functions and bug fixes. For details, see:
-**Milestone 0.7：**[https://github.com/oasis-engine/engine/milestone/6](https://github.com/oasis-engine/engine/milestone/6)**
 
+**Milestone 0.7：**[https://github.com/oasis-engine/engine/milestone/6](https://github.com/oasis-engine/engine/milestone/6)**
 **Milestone 0.8：**[https://github.com/oasis-engine/engine/milestone/7](https://github.com/oasis-engine/engine/milestone/7)**
 
 **Milestone 0.9：**[https://github.com/oasis-engine/engine/milestone/8](https://github.com/oasis-engine/engine/milestone/8)**

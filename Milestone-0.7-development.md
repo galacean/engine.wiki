@@ -5,10 +5,9 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 | legend | |
 |--|--|
 | 🐞 | Bug |
-| 🚩 | Important Issue |
+| 🚩 | Important Feature |
 
 ## Engine
-
 
 
 ## Editor
@@ -19,6 +18,7 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] 🐞 the editor create engine and parse the scheme twice: https://github.com/oasis-engine/editor/issues/240
 - [ ] 🐞 删除节点报错: https://github.com/oasis-engine/editor/issues/255
 - [ ] 🐞 Material properties are lost after version upgrade: https://github.com/oasis-engine/editor/issues/246
+- [ ] 🐞 [Spine] Add multiple spine component of same asset: https://github.com/oasis-engine/editor/issues/251
 
 ### Server
 - [ ] Server architecture evolution: https://github.com/oasis-engine/editor/issues/146
@@ -34,26 +34,40 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] Asset References: https://github.com/oasis-engine/editor/issues/138
 - [ ] Dragging Asset: https://github.com/oasis-engine/editor/issues/135
 - [ ] Files Tree Node: https://github.com/oasis-engine/editor/issues/136
+- [ ] Refactor material assets to files: https://github.com/oasis-engine/editor/issues/110
+- [ ] 🚩 Asset Plugin Refactor: https://github.com/oasis-engine/editor/issues/261
+- [ ] 🚩 Refactor asset persistence to file storing: https://github.com/oasis-engine/editor/issues/39
 - [ ] 🐞 Size of glTF is not the real size of model file: https://github.com/oasis-engine/editor/issues/38
 - [ ] 🐞 The number of textures and maps has doubled after uploading the model: https://github.com/oasis-engine/editor/issues/30
 - [ ] 🐞 Delete resource bug: https://github.com/oasis-engine/editor/issues/187
 - [ ] 🐞 Gltf refresh in preview: https://github.com/oasis-engine/editor/issues/60
 - [ ] 🐞 A resource set is parsed into multiple simple resources after loading: https://github.com/oasis-engine/editor/issues/203
+- [ ] 🐞 Webp may fail to load: https://github.com/oasis-engine/editor/issues/12
+- [ ] 🐞 SpriteRenderer cannot add sprite from secondary folder: https://github.com/oasis-engine/editor/issues/180
 
 ### Scene editing
 - [ ] 🚩 Add playground for newbies: https://github.com/oasis-engine/editor/issues/230
+- [ ] 🚩 Provide a selector for 2D/3D mode: https://github.com/oasis-engine/editor/issues/253
 - [ ] Support camera set culling mask in editor: https://github.com/oasis-engine/editor/issues/208
 - [ ] 🐞 Gizmo scale bug: https://github.com/oasis-engine/editor/issues/74
 - [ ] 🐞 gizmo virtual plane is too large: https://github.com/oasis-engine/editor/issues/152
 
 
 ### Inspector
+- [ ] 🚩 Inspector form engine adapter: https://github.com/oasis-engine/editor/issues/167
 - [ ] 🐞 Difficulty in editing script name and class name in script: https://github.com/oasis-engine/editor/issues/224
+
 
 ### Code editor
 - [ ] 🐞 Code editor import more than one oasis-engine: https://github.com/oasis-engine/editor/issues/172
 - [ ] 🐞 editor style error: https://github.com/oasis-engine/editor/milestone/4
 - [ ] 🐞 Script interface save: https://github.com/oasis-engine/editor/issues/70
+- [ ] 🐞 SpineComponent is undefined in preview page: https://github.com/oasis-engine/editor/issues/166
+
+### Engine adapter
+- [ ] CollisionDetection should put to editor: https://github.com/oasis-engine/editor/issues/244
+- [ ] Atlas whether to support the same name Sprite: https://github.com/oasis-engine/editor/issues/196
+- [ ] Animation Editor: slice a whole animation clip to several clips: https://github.com/oasis-engine/editor/issues/33
 
 ### Settings
 - [ ] The input of version upgrade should be a selector: https://github.com/oasis-engine/editor/issues/143

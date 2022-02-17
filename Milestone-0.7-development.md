@@ -19,12 +19,11 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] Add callback after adding resources: https://github.com/oasis-engine/editor/issues/197
 - [ ] Inspector form engine adapter: https://github.com/oasis-engine/editor/issues/167
 - [ ] Abstract asset edit process: https://github.com/oasis-engine/editor/issues/169
-- [ ] 
 
 ### Asset
 - [ ] Refactor schema: https://github.com/oasis-engine/editor/issues/91
 - [ ] Asset References: https://github.com/oasis-engine/editor/issues/138
-
+- [ ] Dragging Asset: https://github.com/oasis-engine/editor/issues/135
 
 ### Bugs
 - [ ] Size of glTF is not the real size of model file: https://github.com/oasis-engine/editor/issues/38

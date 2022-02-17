@@ -2,6 +2,11 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 **PM**: @JujieX
 
+| legend | |
+|--|--|
+| 🐞 | Bug |
+| 🚩 | Important Issue |
+
 ## Engine
 
 
@@ -9,9 +14,9 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 ## Editor
 
 ### Front end
-- [ ] monorepo: https://github.com/oasis-engine/editor/issues/210
+- [ ] 🚩 monorepo: https://github.com/oasis-engine/editor/issues/210
 - [ ] Add statistics: https://github.com/oasis-engine/editor/issues/146
-- [ ] the editor create engine and parse the scheme twice: https://github.com/oasis-engine/editor/issues/240
+- [ ] 🐞 the editor create engine and parse the scheme twice: https://github.com/oasis-engine/editor/issues/240
 - [ ] 🐞 删除节点报错: https://github.com/oasis-engine/editor/issues/255
 - [ ] 🐞 Material properties are lost after version upgrade: https://github.com/oasis-engine/editor/issues/246
 
@@ -35,11 +40,16 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] 🐞 Gltf refresh in preview: https://github.com/oasis-engine/editor/issues/60
 - [ ] 🐞 A resource set is parsed into multiple simple resources after loading: https://github.com/oasis-engine/editor/issues/203
 
+### Scene editing
+- [ ] 🚩 Add playground for newbies: https://github.com/oasis-engine/editor/issues/230
+- [ ] Support camera set culling mask in editor: https://github.com/oasis-engine/editor/issues/208
+
+
 ### Inspector
 - [ ] 🐞 Difficulty in editing script name and class name in script: https://github.com/oasis-engine/editor/issues/224
 
-
 ### Code editor
+- [ ] 🐞 Code editor import more than one oasis-engine: https://github.com/oasis-engine/editor/issues/172
 - [ ] 🐞 editor style error: https://github.com/oasis-engine/editor/milestone/4
 - [ ] 🐞 Script interface save: https://github.com/oasis-engine/editor/issues/70
 

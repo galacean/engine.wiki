@@ -18,6 +18,13 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 ### Plugin
 - [ ] Add callback after adding resources: https://github.com/oasis-engine/editor/issues/197
 - [ ] Inspector form engine adapter: https://github.com/oasis-engine/editor/issues/167
+- [ ] Abstract asset edit process: https://github.com/oasis-engine/editor/issues/169
+- [ ] 
+
+### Asset
+- [ ] Refactor schema: https://github.com/oasis-engine/editor/issues/91
+- [ ] Asset References: https://github.com/oasis-engine/editor/issues/138
+
 
 ### Bugs
 - [ ] Size of glTF is not the real size of model file: https://github.com/oasis-engine/editor/issues/38
@@ -25,6 +32,7 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] 删除节点报错: https://github.com/oasis-engine/editor/issues/255
 - [ ] Material properties are lost after version upgrade: https://github.com/oasis-engine/editor/issues/246
 - [ ] The number of textures and maps has doubled after uploading the model: https://github.com/oasis-engine/editor/issues/30
+- [ ] Delete resource bug: https://github.com/oasis-engine/editor/issues/187
 
 
 ## Development xx.xx-xx.xx

@@ -43,6 +43,8 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 ### Scene editing
 - [ ] 🚩 Add playground for newbies: https://github.com/oasis-engine/editor/issues/230
 - [ ] Support camera set culling mask in editor: https://github.com/oasis-engine/editor/issues/208
+- [ ] 🐞 Gizmo scale bug: https://github.com/oasis-engine/editor/issues/74
+- [ ] 🐞 gizmo virtual plane is too large: https://github.com/oasis-engine/editor/issues/152
 
 
 ### Inspector

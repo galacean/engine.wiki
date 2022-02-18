@@ -4,25 +4,32 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 | legend | |
 |--|--|
-| 🐞 | Bug |
 | 🚩 | Important Feature |
+| 🐞 | Bug |
+| 🔍 | Survey |
 
 ## Engine
 
 
 ## Editor
 
-### Front end
+### Front end engineering
 - [ ] 🚩 monorepo: https://github.com/oasis-engine/editor/issues/210
 - [ ] Add statistics: https://github.com/oasis-engine/editor/issues/146
-- [ ] 🐞 the editor create engine and parse the scheme twice: https://github.com/oasis-engine/editor/issues/240
-- [ ] 🐞 删除节点报错: https://github.com/oasis-engine/editor/issues/255
-- [ ] 🐞 Material properties are lost after version upgrade: https://github.com/oasis-engine/editor/issues/246
-- [ ] 🐞 [Spine] Add multiple spine component of same asset: https://github.com/oasis-engine/editor/issues/251
+- [ ] 🔍 Find a front end framework to replace Bigfish
 
 ### Server
-- [ ] Server architecture evolution: https://github.com/oasis-engine/editor/issues/146
+- [ ] 🔍 Server architecture evolution: https://github.com/oasis-engine/editor/issues/146
 - [ ] editor monitor: https://github.com/oasis-engine/editor/issues/154
+
+### Design
+- [ ] Create a new design system of user interface
+- [ ] Redesign the interfaces of workflow
+  - [ ] Redesign the home page of editor
+  - [ ] Redesign the menu items
+     - [ ] The input of version upgrade should be a selector: https://github.com/oasis-engine/editor/issues/143
+  - [ ] Redesign the setting dialog
+  - [ ] Redesign the build flow and user interface
 
 ### Plugin
 - [ ] Add callback after adding resources: https://github.com/oasis-engine/editor/issues/197
@@ -68,9 +75,11 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] CollisionDetection should put to editor: https://github.com/oasis-engine/editor/issues/244
 - [ ] Atlas whether to support the same name Sprite: https://github.com/oasis-engine/editor/issues/196
 - [ ] Animation Editor: slice a whole animation clip to several clips: https://github.com/oasis-engine/editor/issues/33
+- [ ] 🐞 the editor create engine and parse the scheme twice: https://github.com/oasis-engine/editor/issues/240
+- [ ] 🐞 删除节点报错: https://github.com/oasis-engine/editor/issues/255
+- [ ] 🐞 Material properties are lost after version upgrade: https://github.com/oasis-engine/editor/issues/246
+- [ ] 🐞 [Spine] Add multiple spine component of same asset: https://github.com/oasis-engine/editor/issues/251
 
-### Settings
-- [ ] The input of version upgrade should be a selector: https://github.com/oasis-engine/editor/issues/143
 
 
 

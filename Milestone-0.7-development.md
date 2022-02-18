@@ -23,7 +23,7 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] editor monitor: https://github.com/oasis-engine/editor/issues/154
 
 ### Design @JujieX @MrKou47 @eyworldwide
-- [ ] Create a new design system of user interface
+- [ ] 🔍 Create a new design system of user interface
 - [ ] 🚩 Redesign the interfaces of workflow
   - [ ]  Redesign the home page of editor
      - [ ] Add playground for newbies: https://github.com/oasis-engine/editor/issues/230

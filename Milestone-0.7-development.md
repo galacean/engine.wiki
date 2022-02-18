@@ -2,12 +2,6 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 **PM**: @JujieX
 
-| legend | |
-|--|--|
-| 🚩 | Important Feature |
-| 🐞 | Bug |
-| 🔍 | Survey |
-
 ## Engine
 
 ## Editor

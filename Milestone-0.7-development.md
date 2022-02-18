@@ -24,8 +24,10 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 ### Design
 - [ ] Create a new design system of user interface
-- [ ] Redesign the interfaces of workflow
-  - [ ] Redesign the home page of editor
+- [ ] 🚩 Redesign the interfaces of workflow
+  - [ ]  Redesign the home page of editor
+     - [ ] Add playground for newbies: https://github.com/oasis-engine/editor/issues/230
+     - [ ] Provide a selector for 2D/3D mode: https://github.com/oasis-engine/editor/issues/253
   - [ ] Redesign the menu items
      - [ ] The input of version upgrade should be a selector: https://github.com/oasis-engine/editor/issues/143
   - [ ] Redesign the setting dialog
@@ -53,8 +55,6 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] 🐞 SpriteRenderer cannot add sprite from secondary folder: https://github.com/oasis-engine/editor/issues/180
 
 ### Scene editing
-- [ ] 🚩 Add playground for newbies: https://github.com/oasis-engine/editor/issues/230
-- [ ] 🚩 Provide a selector for 2D/3D mode: https://github.com/oasis-engine/editor/issues/253
 - [ ] Support camera set culling mask in editor: https://github.com/oasis-engine/editor/issues/208
 - [ ] 🐞 Gizmo scale bug: https://github.com/oasis-engine/editor/issues/74
 - [ ] 🐞 gizmo virtual plane is too large: https://github.com/oasis-engine/editor/issues/152

@@ -35,8 +35,11 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 ### Plugin @czizzy
 - [ ] Add callback after adding resources: https://github.com/oasis-engine/editor/issues/197
-- [ ] Inspector form engine adapter: https://github.com/oasis-engine/editor/issues/167
 - [ ] Abstract asset edit process: https://github.com/oasis-engine/editor/issues/169
+
+### Inspector @johanzhu
+- [ ] 🐞 Difficulty in editing script name and class name in script: https://github.com/oasis-engine/editor/issues/224
+- [ ] 🔍 Inspector form engine adapter: https://github.com/oasis-engine/editor/issues/167
 
 ### Asset @gz65555
 - [ ] 🚩 Asset Plugin Refactor: https://github.com/oasis-engine/editor/issues/261
@@ -58,10 +61,6 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 - [ ] Support camera set culling mask in editor: https://github.com/oasis-engine/editor/issues/208
 - [ ] 🐞 Gizmo scale bug: https://github.com/oasis-engine/editor/issues/74
 - [ ] 🐞 gizmo virtual plane is too large: https://github.com/oasis-engine/editor/issues/152
-
-### Inspector @johanzhu
-- [ ] 🐞 Difficulty in editing script name and class name in script: https://github.com/oasis-engine/editor/issues/224
-- [ ] 🔍 Inspector form engine adapter: https://github.com/oasis-engine/editor/issues/167
 
 ### Code editor @eyworldwide
 - [ ] 🐞 Code editor import more than one oasis-engine: https://github.com/oasis-engine/editor/issues/172

@@ -6,21 +6,21 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
 ## Development 2022.xx.xx-2022.xx.xx
 ### Iteration Plan
-  **[Engine]()** @GuoLei1990
+  - **[Engine]()** @GuoLei1990
 
-  **[Editor]()** @eyworldwide
+  - **[Editor]()** @eyworldwide
 
-  **[Spine]()** @johanzhu
+  - **[Spine]()** @johanzhu
 
-  **[Unit test]()** @gz65555
+  - **[Unit test]()** @gz65555
 
-  **[Playground]()** @zhuxudong
+  - **[Playground]()** @zhuxudong
 
-  **[Document]()** @cptbtptpbcptdtptp
+  - **[Document]()** @cptbtptpbcptdtptp
 
-  **[Official website]()** @eyworldwide
+  - **[Official website]()** @eyworldwide
 
-  **Article** @GuoLei1990
+  - **Article** @GuoLei1990
 
   
 

@@ -6,21 +6,21 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 ## Development 2022.03.01-2022.04.30
   ### Iteration Plan
-  **[Engine](https://github.com/oasis-engine/engine/issues/666)** @GuoLei1990
+  - **[Engine](https://github.com/oasis-engine/engine/issues/666)** @GuoLei1990
 
-  **[Editor](https://github.com/oasis-engine/editor/issues/265)** @eyworldwide
+  - **[Editor](https://github.com/oasis-engine/editor/issues/265)** @eyworldwide
 
-  **Spine** @johanzhu
+  - **Spine** @johanzhu
 
-  **Unit test** @gz65555
+  - **Unit test** @gz65555
 
-  **Playground** @zhuxudong
+  - **Playground** @zhuxudong
 
-  **Document** @cptbtptpbcptdtptp
+  - **Document** @cptbtptpbcptdtptp
 
-  **Official website** @eyworldwide
+  - **Official website** @eyworldwide
 
-  **Article** @GuoLei1990
+  - **Article** @GuoLei1990
 
   
 

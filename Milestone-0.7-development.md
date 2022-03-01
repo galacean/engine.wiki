@@ -6,35 +6,35 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   ## Development 2022.03.01-2022.05.15
 
-  **Engine**
+  **Engine** @GuoLei1990
 
   [Iteration Plan]()
 
-  **Editor**
+  **Editor** @eyworldwide
 
   [Iteration Plan](https://github.com/oasis-engine/editor/issues/265)
 
-  **Spine**
+  **Spine** @johanzhu
 
   [Iteration Plan]()
 
-  **Unit test**
+  **Unit test** @gz65555
 
   [Iteration Plan]()
 
-  **Playground**
+  **Playground** @zhuxudong
 
   [Iteration Plan]()
 
-  **Document**
+  **Document** @cptbtptpbcptdtptp
 
   [Iteration Plan]()
 
-  **Official website**
+  **Official website** @eyworldwide
 
   [Iteration Plan]()
 
-  **Article**
+  **Article** @GuoLei1990
 
   
 

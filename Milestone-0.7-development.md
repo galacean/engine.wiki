@@ -8,7 +8,7 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   **Engine** @GuoLei1990
 
-  [Iteration Plan]()
+  [Iteration Plan](https://github.com/oasis-engine/engine/issues/666)
 
   **Editor** @eyworldwide
 

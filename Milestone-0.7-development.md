@@ -1,4 +1,4 @@
-Welcome to v0.7 development! Please read the [milestone development process specification](https://github.com/oasis-engine/engine/wiki/Milestone-development-process-specification-template) before you update this wiki.
+Welcome to v0.x development! Please read the [milestone development process specification](https://github.com/oasis-engine/engine/wiki/Milestone-development-process-specification-template) before you update this wiki.
 
   ⬜️:Todo  ✅:Done
 
@@ -6,33 +6,19 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
 ## Development 2022.03.01-2022.04.30
 
-  **Engine** @GuoLei1990
+  **[Engine](https://github.com/oasis-engine/engine/issues/666)** @GuoLei1990
 
-  [Iteration Plan](https://github.com/oasis-engine/engine/issues/666)
-
-  **Editor** @eyworldwide
-
-  [Iteration Plan](https://github.com/oasis-engine/editor/issues/265)
+  **[Editor](https://github.com/oasis-engine/editor/issues/265)** @eyworldwide
 
   **Spine** @johanzhu
 
-  [Iteration Plan]()
+  **Unit test** @gz65555)
 
-  **Unit test** @gz65555
-
-  [Iteration Plan]()
-
-  **Playground** @zhuxudong
-
-  [Iteration Plan]()
+  **Playground** @zhuxudong)
 
   **Document** @cptbtptpbcptdtptp
 
-  [Iteration Plan]()
-
   **Official website** @eyworldwide
-
-  [Iteration Plan]()
 
   **Article** @GuoLei1990
 

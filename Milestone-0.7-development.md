@@ -12,9 +12,9 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
   **Spine** @johanzhu
 
-  **Unit test** @gz65555)
+  **Unit test** @gz65555
 
-  **Playground** @zhuxudong)
+  **Playground** @zhuxudong
 
   **Document** @cptbtptpbcptdtptp
 

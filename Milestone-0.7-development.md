@@ -4,7 +4,7 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   **PM:** @JujieX
 
-  ## Development 2022.03.01-2022.04.30
+## Development 2022.03.01-2022.04.30
 
   **Engine** @GuoLei1990
 
@@ -41,19 +41,16 @@ Welcome to v0.x development! Please read the [milestone development process spec
   
 
 
-  ## Release xx.xx-xx.xx
+## Release 2022.05.01-2022.05.13
 
-  | Products                                                     | Alpha version | Alpha  test                                                  | Stable version | Stable test                                                  | Officially released                      |
-  | ------------------------------------------------------------ | ------------- | ------------------------------------------------------------ | -------------- | ------------------------------------------------------------ | ---------------------------------------- |
-  | **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               | ⬜️ Performance                                                |                |                                                              | ⬜️ Publish logs                           |
-  | **Spine** @johanzhu                                          |               |                                                              |                |                                                              | -                                        |
-  | **Lottie**  @eyworldwide                                     |               |                                                              |                |                                                              | -                                        |
-  | **Mars** @singlecoder                                        |               |                                                              |                |                                                              | -                                        |
-  | **Editor** @czizzy                                           |               | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Mars function check @singlecoder<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide |                | ⬜️ User flow check @czizzy<br/>⬜️ Features check @czizzy<br/>⬜️ Script API tips check @gz65555<br/>⬜️ Mars function check @singlecoder<br/>⬜️ Spine function check @johanzhu<br/>⬜️ Lottie function check @eyworldwide |                                          |
-  | **Documents** @cptbtptpbcptdtptp                             | -             |                                                              | -              |                                                              |                                          |
-  | **Playground** @zhuxudong                                    | -             |                                                              | -              |                                                              |                                          |
-  | **GLTF Viewer** @zhuxudong                                   | -             |                                                              | -              |                                                              |                                          |
-  | **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | -             |                                                              | -              |                                                              |                                          |
-  | **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -             | -                                                            | -              |                                                              | -                                        |
-  | **Blogs** @singlecoder                                       | -             | -                                                            | -              | -                                                            | ⬜️ Zhihu<br>⬜️ Juejin<br>⬜️ WeChat<br>⬜️ ATA |
-
+| Products                                                     | Alpha version | Alpha  test                                                  | Stable version | Stable test                                                  | Officially released                      |
+| ------------------------------------------------------------ | ------------- | ------------------------------------------------------------ | -------------- | ------------------------------------------------------------ | ---------------------------------------- |
+| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               | ⬜️ Performance                                                |                |                                                              | ⬜️ Publish logs                           |
+| **Spine** @johanzhu                                          |               |                                                              |                |                                                              | -                                        |
+| **Editor** @czizzy                                           |               | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Mars function check @singlecoder<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide |                | ⬜️ User flow check @czizzy<br/>⬜️ Features check @czizzy<br/>⬜️ Script API tips check @gz65555<br/>⬜️ Mars function check @singlecoder<br/>⬜️ Spine function check @johanzhu<br/>⬜️ Lottie function check @eyworldwide |                                          |
+| **Documents** @cptbtptpbcptdtptp                             | -             |                                                              | -              |                                                              |                                          |
+| **Playground** @zhuxudong                                    | -             |                                                              | -              |                                                              |                                          |
+| **GLTF Viewer** @zhuxudong                                   | -             |                                                              | -              |                                                              |                                          |
+| **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | -             |                                                              | -              |                                                              |                                          |
+| **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -             | -                                                            | -              |                                                              | -                                        |
+| **Blogs** @singlecoder                                       | -             | -                                                            | -              | -                                                            | ⬜️ Zhihu<br>⬜️ Juejin<br>⬜️ WeChat<br>⬜️ ATA |

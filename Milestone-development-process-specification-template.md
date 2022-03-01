@@ -2,7 +2,7 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   ⬜️:Todo  ✅:Done
 
-  **PM:** @JujieX
+  **PM:** 
 
 ## Development 2022.xx.xx-2022.xx.xx
 

@@ -27,19 +27,21 @@ class Script
 export class InputManager {
 
    // Whether the button is being held down.
-   getKey(keyCode:string): Boolean {}
+   getKey(key:KeyCode | string): Boolean {}
 
    // Whether the current frame triggers a key press.
-   getKeyDown(keyCode:string): Boolean {}
+   getKeyDown(key:KeyCode | string): Boolean {}
 
    // Whether the current frame triggers a key Up.
-   getKeyUp(keyCode:string): Boolean {}
+   getKeyUp(key:KeyCode | string): Boolean {}
 }
 
 /**
  * Description of key information.
  */
 export class Key {
-  keyCode: string;
+    key: string;
+    code: string;
+    codeNumber: KeyCode;
 }
 ```

@@ -44,4 +44,11 @@ export class Key {
     code: string;
     codeNumber: KeyCode;
 }
+
+/**
+ * The number of the code in the keyboard event.
+ */
+export enum KeyCode {
+     //...
+}
 ```

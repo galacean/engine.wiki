@@ -14,7 +14,7 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
   - **Unit test** @gz65555
 
-  - **Playground** @zhuxudong
+  - **[Playground](https://github.com/oasis-engine/oasis-engine.github.io/issues/347)** @zhuxudong
 
   - **Document** @cptbtptpbcptdtptp
 

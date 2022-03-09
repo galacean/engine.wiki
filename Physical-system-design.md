@@ -1,6 +1,6 @@
 This is the design of physical system.
 
-Author: @GuoLei1990 @yangfengzzz
+Author: [@GuoLei1990](https://github.com/GuoLei1990) [@yangfengzzz](https://github.com/yangfengzzz)
 
 ## Multi-backend subcontracting design of physical system
 ![物理引擎分包设计 001](https://user-images.githubusercontent.com/4967545/132467388-2b53015c-35b1-4544-a0fb-23a75cb0bc26.jpeg)

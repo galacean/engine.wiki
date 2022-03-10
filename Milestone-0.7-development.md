@@ -22,8 +22,8 @@ Welcome to v0.7 development! Please read the [milestone development process spec
 
   - **Article** @GuoLei1990
     - _Basic implementation of the text system_ 
-    - —Oasis InputManager Implementation—
-    - —Oasis IBL Baker—
+    - _Oasis InputManager Implementation_
+    - _Oasis IBL Baker_
 
   
 

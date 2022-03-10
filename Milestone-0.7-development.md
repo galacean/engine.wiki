@@ -21,7 +21,8 @@ Welcome to v0.7 development! Please read the [milestone development process spec
   - **Official website** @eyworldwide
 
   - **Article** @GuoLei1990
-
+    - _Basic implementation of the text system_
+    -
   
 
   

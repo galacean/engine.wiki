@@ -140,3 +140,24 @@ export declare class TextUtils {
 }
 
 ```
+
+# Shorthand Mapping
+
+horizontalAlignment -> hAlign    
+verticalAlignment -> vAlign    
+horizontalOverflow -> hOverflow    
+verticalOverflow -> vOverflow    
+Left -> L    
+Center -> C    
+Right -> R    
+Top -> T    
+Bottom -> B    
+
+# Newline Rule
+![image](https://user-images.githubusercontent.com/7200304/158128923-756c86a4-a845-4581-a994-b6390b6da866.png)
+
+# Bounds Rule
+![image](https://user-images.githubusercontent.com/7200304/158129574-a2063520-8a24-4e10-bde6-debcc4c10979.png)
+
+# Test
+![image](https://user-images.githubusercontent.com/7200304/158130011-c80e5c9b-1a83-4145-8e6d-d1eda20ef451.png)

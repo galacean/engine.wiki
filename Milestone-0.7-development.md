@@ -21,11 +21,11 @@ Welcome to v0.7 development! Please read the [milestone development process spec
   - **Official website** @eyworldwide
 
   - **[Article](https://github.com/oasis-engine/engine/issues/688)** @GuoLei1990
-   - _Basic implementation of the text system @cptbtptpbcptdtptp_
-   - _Oasis InputManager Implementation @singlecoder_
-   - _Oasis IBL Baker @zhuxudong_
-   - _Oasis Physics Third Bomb - Implementation of Physics Colliders @yangfengzzz_
-   - _PBR - clearcoat implementation @zhuxudong_
+    - _Basic implementation of the text system @cptbtptpbcptdtptp_
+    - _Oasis InputManager Implementation @singlecoder_
+    - _Oasis IBL Baker @zhuxudong_
+    - _Oasis Physics Third Bomb - Implementation of Physics Colliders @yangfengzzz_
+    - _PBR - clearcoat implementation @zhuxudong_
 
 
 ## Release 2022.05.01-2022.05.13

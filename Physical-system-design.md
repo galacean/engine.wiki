@@ -94,6 +94,7 @@ There are three types of interfaces:
 3. onCollisionXXX: Called by physics engine collider.
 
 **PhysicsManager:**
+
 PhysicsManager is to save the object of the physics backend, so that the update function of the physics engine can be
 called according to the update frequency. In addition, this class also packages all physics scripts into function
 objects, so that the physics engine calls them when triggering related triggers and collider events.

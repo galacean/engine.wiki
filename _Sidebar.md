@@ -9,7 +9,9 @@
 **Architecture design**
 
 - [Physical system design](https://github.com/oasis-engine/engine/wiki/Physical-system-design)
-- [Input system design](https://github.com/oasis-engine/engine/wiki/Input-system-design)
+- [Input system design]
+   -[Pointer](https://github.com/oasis-engine/engine/wiki/Input-system-design)
+   -[KeyBoard](https://github.com/oasis-engine/engine/wiki/Keyboard-system-design)
 - [Texture system design](https://github.com/oasis-engine/engine/wiki/Texture-system-design)
 
 **中文指引**

@@ -10,7 +10,7 @@
 
 - [Physical system design](https://github.com/oasis-engine/engine/wiki/Physical-system-design)
 - [**InputSystem**-Pointer](https://github.com/oasis-engine/engine/wiki/Input-system-design)
-- [**InputSystem**-KeyBoard](https://github.com/oasis-engine/engine/wiki/Keyboard-system-design)
+- [**InputSystem**-KeyBoard](https://github.com/oasis-engine/engine/wiki/Keyboard-Input-design)
 - [Texture system design](https://github.com/oasis-engine/engine/wiki/Texture-system-design)
 
 **中文指引**

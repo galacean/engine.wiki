@@ -4,51 +4,39 @@ When implementing the input system, we made compatibility for all inputs, this k
 
 # API Design
 ```ts
-class Script
-{
-    .......
-   
-    /**
-     * Called when the keyboard is pressed.
-     */
-    onKeyDown(key:KeyEvent): void {}
-  
-    /**
-     * Called when the keyboard is up.
-     */
-    onKeyUp(key:KeyEvent): void {}
-   
-   ......
-}
 
 /**
  * Input Manager.
  */
 export class InputManager {
 
-   // Whether the button is being held down.
-   getKey(key:KeyCode | string): Boolean {}
+   /**
+   * Whether the key is being held down, if there is no parameter, return whether any key is being held down.
+   * @param key - The keys of the keyboard
+   * @returns Whether the key is being held down.
+   */
+   isKeyHeldDown(key?: Keys): boolean {}
+  
+   /**
+   * Whether the key starts to be pressed down during the current frame, if there is no parameter, return whether any key starts to be pressed down during the current frame.
+   * @param key - The keys of the keyboard
+   * @returns Whether the key starts to be pressed down during the current frame.
+   */
+   isKeyDown(key?: Keys): boolean {}
 
-   // Whether the current frame triggers a key press.
-   getKeyDown(key:KeyCode | string): Boolean {}
-
-   // Whether the current frame triggers a key Up.
-   getKeyUp(key:KeyCode | string): Boolean {}
+   /**
+   * Whether the key is released during the current frame, if there is no parameter, return whether any key released during the current frame.
+   * @param key - The keys of the keyboard
+   * @returns Whether the key is released during the current frame.
+   */
+   isKeyUp(key?: Keys): boolean {}
 }
 
 /**
- * Description of key information.
+ * The keys of the keyboard.
+ * Keep up with W3C standards.(https://www.w3.org/TR/2017/CR-uievents-code-20170601/)
  */
-export class Key {
-    key: string;
-    code: string;
-    codeNumber: KeyCode;
-}
-
-/**
- * The number of the code in the keyboard event.
- */
-export enum KeyCode {
+export enum Keys {
      //...
 }
 ```

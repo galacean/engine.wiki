@@ -1,7 +1,7 @@
 **Project Management**
 
-- [Migration Guide](https://github.com/oasis-engine/engine/wiki/Migration-Guide)
 - [Roadmap](https://github.com/oasis-engine/engine/wiki/Roadmap)
+- [Migration Guide](https://github.com/oasis-engine/engine/wiki/Migration-Guide)
 - [Milestone 0.5 development](https://github.com/oasis-engine/engine/wiki/Milestone-0.5-development)
 - [Milestone 0.6 development](https://github.com/oasis-engine/engine/wiki/Milestone-0.6-development)
 - [Milestone 0.7 development](https://github.com/oasis-engine/engine/wiki/Milestone-0.7-development)

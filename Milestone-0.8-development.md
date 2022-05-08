@@ -5,7 +5,9 @@ Welcome to v0.x development! Please read the [milestone development process spec
   **PM:** @singlecoder
 
 ## Development 2022.xx.xx-2022.xx.xx
+
 ### Iteration Plan
+
   - **[Engine/Engine Toolkit](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990
 
   - **[Editor]()** @eyworldwide
@@ -29,8 +31,7 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
 | Products                                                     | Alpha version | Alpha  test                                                  | Stable version | Stable test                                                  | Officially released                      |
 | ------------------------------------------------------------ | ------------- | ------------------------------------------------------------ | -------------- | ------------------------------------------------------------ | ---------------------------------------- |
-| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               | ⬜️ Performance                                                |                |                                                              | ⬜️ Publish logs                           |
-| **Spine** @johanzhu                                          |               |                                                              |                |                                                              | -                                        |
+| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               | ⬜️ Performance                                                |                |                                                              | ⬜️ Publish log                            |
 | **Editor** @eyworldwide                                      |               | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Mars function check @singlecoder<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide |                | ⬜️ User flow check @czizzy<br/>⬜️ Features check @czizzy<br/>⬜️ Script API tips check @gz65555<br/>⬜️ Mars function check @singlecoder<br/>⬜️ Spine function check @johanzhu<br/>⬜️ Lottie function check @eyworldwide |                                          |
 | **Documents** @cptbtptpbcptdtptp                             | -             |                                                              | -              |                                                              |                                          |
 | **Playground** @zhuxudong                                    | -             |                                                              | -              |                                                              |                                          |

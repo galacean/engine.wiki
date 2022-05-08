@@ -1,4 +1,4 @@
-Welcome to v0.8 development! Please read the [milestone development process specification](https://github.com/oasis-engine/engine/wiki/Milestone-development-process-specification-template) before you update this wiki.
+Welcome to v0.8 development!
 
   ⬜️:Todo  ✅:Done
 

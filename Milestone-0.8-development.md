@@ -4,7 +4,7 @@ Welcome to v0.8 development!🍺
 
   **PM:** @Singlecoder
 
-## Development 2022.05.09-2022.07.09
+## Development 2022.05.09-2022.07.08
 
 ### Iteration Plan
 

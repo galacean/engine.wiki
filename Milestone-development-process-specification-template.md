@@ -10,12 +10,12 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   - **[Engine]()** @GuoLei1990
   - **Engine Tookit** @GuoLei1990
-  - Editor @eyworldwide
-  - Unit test @gz65555
-  - Playground @zhuxudong
-  - Document @cptbtptpbcptdtptp
-  - Official website @eyworldwide
-  - Article @GuoLei1990
+  - **Editor** @eyworldwide
+  - **Unit Test** @gz65555
+  - **Playground** @zhuxudong
+  - **Document** @cptbtptpbcptdtptp
+  - **Official Website** @eyworldwide
+  - **Article** @GuoLei1990
 
   
 

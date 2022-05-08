@@ -1,4 +1,4 @@
-Welcome to v0.8 development!
+Welcome to v0.8 development!🍺
 
   ⬜️:Todo  ✅:Done
 

@@ -2,25 +2,19 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   ⬜️:Todo  ✅:Done
 
-  **PM:** @singlecoder
+  **PM:** 
 
 ## Development 2022.xx.xx-2022.xx.xx
 
 ### Iteration Plan
 
-  - **[Engine/Engine Toolkit](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990
-
-  - **[Editor]()** @eyworldwide
-
-  - **[Unit test]()** @gz65555
-
-  - **[Playground]()** @zhuxudong
-
-  - **[Document]()** @cptbtptpbcptdtptp
-
-  - **[Official website]()** @eyworldwide
-
-  - **[Article](https://github.com/oasis-engine/engine/issues/787)** @GuoLei1990
+  - **[Engine](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990
+  - Editor @eyworldwide
+  - Unit test @gz65555
+  - Playground @zhuxudong
+  - Document @cptbtptpbcptdtptp
+  - Official website @eyworldwide
+  - Article @GuoLei1990
 
   
 
@@ -29,13 +23,13 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
 ## Release 2022.xx.xx-2022.xx.xx
 
-| Products                                                     | Alpha version | Alpha  test                                                  | Stable version | Stable test                                                  | Officially released                      |
-| ------------------------------------------------------------ | ------------- | ------------------------------------------------------------ | -------------- | ------------------------------------------------------------ | ---------------------------------------- |
-| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 |               | ⬜️ Performance                                                |                |                                                              | ⬜️ Publish log                            |
-| **Editor** @eyworldwide                                      |               | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Mars function check @singlecoder<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide |                | ⬜️ User flow check @czizzy<br/>⬜️ Features check @czizzy<br/>⬜️ Script API tips check @gz65555<br/>⬜️ Mars function check @singlecoder<br/>⬜️ Spine function check @johanzhu<br/>⬜️ Lottie function check @eyworldwide |                                          |
-| **Documents** @cptbtptpbcptdtptp                             | -             |                                                              | -              |                                                              |                                          |
-| **Playground** @zhuxudong                                    | -             |                                                              | -              |                                                              |                                          |
-| **GLTF Viewer** @zhuxudong                                   | -             |                                                              | -              |                                                              |                                          |
-| **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | -             |                                                              | -              |                                                              |                                          |
-| **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -             | -                                                            | -              |                                                              | -                                        |
-| **Blogs** @singlecoder                                       | -             | -                                                            | -              | -                                                            | ⬜️ Zhihu<br>⬜️ Juejin<br>⬜️ WeChat<br>⬜️ ATA |
+| Products                                                     | Pre-release Test                                             | released                                                | Regression Test |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------- | --------------- |
+| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 | ⬜️ Performance<br/>⬜️ Unit Test                                | ⬜️ Publish logs                                          | ⬜️ NPM<br/>⬜️ CDN |
+| **Editor** @eyworldwide                                      | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide | ⬜️ Publish logs<br/>......                               | ⬜️ <br/>......   |
+| **Documents** @cptbtptpbcptdtptp                             | ⬜️                                                            | -                                                       | ⬜️               |
+| **Playground** @zhuxudong                                    | ⬜️                                                            | -                                                       | ⬜️               |
+| **GLTF Viewer** @zhuxudong                                   | ⬜️                                                            | -                                                       | ⬜️               |
+| **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | ⬜️                                                            | ⬜️                                                       | ⬜️               |
+| **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -                                                            | -                                                       | ⬜️               |
+| **Blogs** @singlecoder                                       | -                                                            | ⬜️ YuQue<br/>⬜️ WeChat<br/>⬜️ Zhihu<br/>⬜️ Juejin<br/>⬜️ ATA | -               |

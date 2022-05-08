@@ -10,8 +10,6 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   - **[Editor]()** @eyworldwide
 
-  - **[Spine]()** @johanzhu
-
   - **[Unit test]()** @gz65555
 
   - **[Playground]()** @zhuxudong

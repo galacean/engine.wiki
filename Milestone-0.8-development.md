@@ -4,9 +4,9 @@ Welcome to v0.8 development!🍺
 
   **PM:** @Singlecoder
 
-## Development 2022.05.09-2022.07.08
+## Development 2022.05.09-2022.07.01
 
-### Iteration Plan 2022.xx.xx-2022.xx.xx
+### Iteration Plan  2022.05.09-2022.05.22
 
   - **[Engine](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990
   - **[Engine Toolkit](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990

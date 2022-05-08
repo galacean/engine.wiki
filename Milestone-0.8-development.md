@@ -20,7 +20,7 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
   - **[Official website]()** @eyworldwide
 
-  - **Article** @GuoLei1990
+  - **[Article](https://github.com/oasis-engine/engine/issues/787)** @GuoLei1990
 
   
 

@@ -10,7 +10,7 @@ Welcome to v0.8 development!🍺
 
   - **[Engine](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990
   - **[Engine Toolkit](https://github.com/oasis-engine/engine/issues/779)** @GuoLei1990
-  - **Editor** @eyworldwide
+  - **Editor** @eyworldwide @gz65555
   - **Unit test** @gz65555
   - **Playground** @zhuxudong
   - **Document** @cptbtptpbcptdtptp

@@ -33,4 +33,4 @@ Welcome to v0.8 development!🍺
 | **GLTF Viewer** @zhuxudong                                   | ⬜️                                                            | -                                                       | ⬜️               |
 | **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | ⬜️                                                            | ⬜️                                                       | ⬜️               |
 | **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -                                                            | -                                                       | ⬜️               |
-| **Blogs** @singlecoder                                       | -                                                            | ⬜️ YuQue<br/>⬜️ WeChat<br/>⬜️ Zhihu<br/>⬜️ Juejin<br/>⬜️ ATA | -               |
+| **Blogs** @singlecoder                                       | -                                                            | ⬜️ YuQue<br/>⬜️ WeChat<br/>⬜️ ZhiHu<br/>⬜️ JueJin<br/>⬜️ ATA | -               |

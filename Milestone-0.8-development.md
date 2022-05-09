@@ -24,7 +24,7 @@ Welcome to v0.8 development!🍺
 
 ## Release 2022.07.01-2022.07.08
 
-| Products                                                     | Pre-release Test                                             | released                                                | Regression Test |
+| Products                                                     | Pre-release Test                                             | Released                                                | Regression Test |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------- | --------------- |
 | **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 | ⬜️ Performance<br/>⬜️ Unit Test                                | ⬜️ Publish logs                                          | ⬜️ NPM<br/>⬜️ CDN |
 | **Editor** @eyworldwide                                      | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide | ⬜️ Publish logs                               | ⬜️    |

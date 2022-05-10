@@ -1,6 +1,6 @@
 Welcome to v0.8 development!🍺
 
-  ⬜️:Todo  ✅:Done
+  ⬜️ :Todo  ✅ :Done
 
   **PM:** @Singlecoder
 

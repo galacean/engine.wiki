@@ -26,11 +26,11 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
 | Products                                                     | Pre-release Test                                             | Released                                                | Regression Test |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------- | --------------- |
-| **[Engine](https://github.com/oasis-engine/engine/milestone/4)** @GuoLei1990 | ⬜️ Performance<br/>⬜️ Unit Test                                | ⬜️ Publish logs                                          | ⬜️ NPM<br/>⬜️ CDN |
+| **Engine** @GuoLei1990 | ⬜️ Performance<br/>⬜️ Unit Test                                | ⬜️ Publish logs                                          | ⬜️ NPM<br/>⬜️ CDN |
 | **Editor** @eyworldwide                                      | ⬜️ User flow check @czizzy<br>⬜️ Features check @czizzy<br>⬜️ Script API tips check @gz65555<br>⬜️ Spine function check @johanzhu<br>⬜️ Lottie function check @eyworldwide | ⬜️ Publish logs<br/>......                               | ⬜️ <br/>......   |
 | **Documents** @cptbtptpbcptdtptp                             | ⬜️                                                            | -                                                       | ⬜️               |
 | **Playground** @zhuxudong                                    | ⬜️                                                            | -                                                       | ⬜️               |
 | **GLTF Viewer** @zhuxudong                                   | ⬜️                                                            | -                                                       | ⬜️               |
-| **[Official website](https://github.com/oasis-engine/engine-spine/milestone/3)**  @eyworldwide | ⬜️                                                            | ⬜️                                                       | ⬜️               |
+| **Official website**  @eyworldwide | ⬜️                                                            | ⬜️                                                       | ⬜️               |
 | **[create-oasis-app](https://github.com/oasis-engine/create-oasis-app)** @gz65555 | -                                                            | -                                                       | ⬜️               |
 | **Blogs** @singlecoder                                       | -                                                            | ⬜️ YuQue<br/>⬜️ WeChat<br/>⬜️ ZhiHu<br/>⬜️ JueJin<br/>⬜️ ATA | -               |

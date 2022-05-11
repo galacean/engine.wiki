@@ -8,13 +8,13 @@ Welcome to v0.x development! Please read the [milestone development process spec
 
 ### Iteration Plan 2022.xx.xx-2022.xx.xx
 
-  - **[Engine]()** @GuoLei1990
-  - **Engine Tookit** @GuoLei1990
-  - **Editor** @eyworldwide
+  - **[Engine](https://github.com/oasis-engine/engine)** @GuoLei1990
+  - **[Engine Tookit](https://github.com/oasis-engine/engine-toolkit)** @GuoLei1990
+  - **[Editor](https://github.com/oasis-engine/editor)** @eyworldwide
   - **Unit Test** @gz65555
-  - **Playground** @zhuxudong
-  - **Document** @cptbtptpbcptdtptp
-  - **Official Website** @eyworldwide
+  - **[Playground](https://github.com/oasis-engine/oasis-engine.github.io/tree/main/playground)** @zhuxudong
+  - **[Document](https://github.com/oasis-engine/oasis-engine.github.io/tree/main/docs)** @cptbtptpbcptdtptp
+  - **[Official Website](https://github.com/oasis-engine/oasis-engine.github.io)** @eyworldwide
   - **Article** @GuoLei1990
 
   

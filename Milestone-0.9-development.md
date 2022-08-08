@@ -6,7 +6,7 @@ Welcome to v0.9 development! Please read the [milestone development process spec
 
 ## Development 2022.08.15-2022.09.30
 
-### Iteration Plan 2022.xx.xx-2022.xx.xx
+### Iteration Plan 2022.10.10-2022.10.14
 
   - **[Engine](https://github.com/oasis-engine/engine)** @GuoLei1990
   - **[Engine Tookit](https://github.com/oasis-engine/engine-toolkit)** @GuoLei1990

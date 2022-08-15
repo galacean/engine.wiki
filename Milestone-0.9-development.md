@@ -10,7 +10,7 @@ Welcome to v0.9 development!
 
   - **[Engine](https://github.com/oasis-engine/engine/issues/928)** @GuoLei1990
   - **[Engine Tookit](https://github.com/oasis-engine/engine/issues/928)** @GuoLei1990
-  - **Editor** @eyworldwide
+  - **[Editor](https://github.com/oasis-engine/editor/issues/782)** @eyworldwide
   - **[Unit Test](https://github.com/oasis-engine/engine/issues/930)** @gz65555
   - **Playground** @zhuxudong
   - **Document** @cptbtptpbcptdtptp

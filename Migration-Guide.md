@@ -1,3 +1,6 @@
+### 0.8.0 → 0.9.0
+* 
+
 ### 0.7.0 → 0.8.0
 * Sprite region origin should adjust from letf-top to left-bottom https://github.com/oasis-engine/engine/pull/809
 * Math library `cloneTo` has deleted, should use `copyFrom` instead https://github.com/oasis-engine/engine/pull/844

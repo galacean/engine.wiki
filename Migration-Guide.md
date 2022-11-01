@@ -1,5 +1,5 @@
 ### 0.8.0 → 0.9.0
-* 
+* `InputManager` support get multi `pointer` detailed data ability, `InputManager.pointerMovingDelta` can use `InputManager.pointers[x].deltaPosition` instead, `InputManager.pointerPosition` use `InputManager.pointers[x].position` instead  https://github.com/ant-galaxy/oasis-engine/pull/1005
 
 ### 0.7.0 → 0.8.0
 * Sprite region origin should adjust from letf-top to left-bottom https://github.com/oasis-engine/engine/pull/809

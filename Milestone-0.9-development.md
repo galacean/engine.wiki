@@ -4,25 +4,20 @@ Welcome to v0.9 development!
 
   **PM:** @errnull
 
-## Development 2022.08.15-2022.09.30
+## Development
 
-### Iteration Plan 2022.08.15-2022.08.26
+### Iteration Plan
 
-  - **[Engine](https://github.com/oasis-engine/engine/issues/928)** @GuoLei1990
-  - **[Engine Tookit](https://github.com/oasis-engine/engine/issues/928)** @GuoLei1990
-  - **[Editor](https://github.com/oasis-engine/editor/issues/782)** @eyworldwide
-  - **[Unit Test](https://github.com/oasis-engine/engine/issues/930)** @gz65555
-  - **[Playground](https://github.com/oasis-engine/oasis-engine.github.io/issues/474)** @zhuxudong
-  - **Document** @cptbtptpbcptdtptp
-  - **Official Website** @eyworldwide
-  - **[Article](https://github.com/oasis-engine/engine/issues/929)** @GuoLei1990
-
-  
-
-  
+  - **[Engine/Tookit](https://github.com/oasis-engine/engine/issues/928)** @GuoLei1990 
+  - **[Editor](https://github.com/oasis-engine/editor/issues/782)** @eyworldwide 
+  - **[<del>Unit Test</del>](https://github.com/oasis-engine/engine/issues/930)** @gz65555
+  - **[Playground](https://github.com/oasis-engine/oasis-engine.github.io/issues/474)** @zhuxudong 
+  - **Document** @cptbtptpbcptdtptp 
+  - **Official Website** @eyworldwide 
+  - **[Article](https://github.com/oasis-engine/engine/issues/929)** @GuoLei1990 
 
 
-## Release 2022.10.10-2022.10.14
+## Release 2022.10.31-2022.11.4
 
 | Products                                                     | Pre-release Test                                             | Released                                                     | Regression Test |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | --------------- |

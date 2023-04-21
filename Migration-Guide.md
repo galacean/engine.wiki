@@ -34,28 +34,44 @@
 
 * The initialization of the engine is adjusted to be asynchronous:
 
-  * Canvas parameter  adjustment: `new WebGLEngine("canvas")` ->`WebGLEngine.create({ canvas: "canvas"})`
-  * WebGL graphic device parameter adjustment: `new WebGLEngine("canvas",{alpha:true})` ->`WebGLEngine.create({ canvas: "canvas"}, graphicDeviceOptions:{alpha:true}})`
+  * Canvas and WebGL graphic device parameter adjustment, before:
+
+    ```ts
+    new WebGLEngine("canvas",{alpha:true})
+    ```
+
+    Now:
+
+    ```ts
+    WebGLEngine.create({ canvas: "canvas"}, graphicDeviceOptions:{alpha:true}})
+    ```
+
+    
+
   * PhyscX backend does not require a separate initialization，before:
 
-  ```ts
-  PhysXPhysics.initialize().then(() => {
-    const engine = new WebGLEngine("canvas");
-    engine.physicsManager.initialize(PhysXPhysics);
-    ......
-  }
-  ```
-
-  now:
-
-  ```ts
-  WebGLEngine.create({ canvas: "canvas", physics: new PhysXPhysics()}).then(
-    (engine) => {
-    ......
+    ```ts
+    PhysXPhysics.initialize().then(() => {
+      const engine = new WebGLEngine("canvas");
+      engine.physicsManager.initialize(PhysXPhysics);
+      ......
     }
-  ```
+    ```
+
+    Now:
+
+    ```ts
+    WebGLEngine.create({ canvas: "canvas", physics: new PhysXPhysics()}).then(
+      (engine) => {
+      ......
+      }
+    ```
+
+  
 
 * SkyBoxMaterial `textureCubeMap` -> `texture` 
+
+  
 
 * Built-in shader variables and macro changes:
 

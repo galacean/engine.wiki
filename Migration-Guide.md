@@ -1,6 +1,6 @@
 ### 0.9.0 → 1.0.0
 
-* Transform direction-related API adjusted from method to property:
+* `Transform` direction-related API adjusted from method to property:
 
   *  `getWorldForward(forward: Vector3)` -> `get worldForward`
 

@@ -3,7 +3,6 @@
 * The Oasis brand name has been changed to Galacean, and the corresponding `npm` package has also been changed from `oasis-engine`  to `@galacean/engine`. Upgrade steps:
 
   * Change `npm` package from `oasis-engine` to `@galacean/engine`
-
   * Adjust all imports to `@galacean/engine`, for example: `import { Entity } from "@galacean/engine;"`
 
 ### 0.8.0 → 0.9.0 Beta

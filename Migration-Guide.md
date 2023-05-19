@@ -85,6 +85,55 @@
   * ` u_MVMat` -> `renderer_MVMat`
   * ` u_MVPMat` -> `renderer_MVPMat`
   * ` u_normalMat` -> `renderer_NormalMat`
+  * ` u_normalTexture` -> `material_NormalTexture`
+  * ` u_normalIntensity` -> `material_NormalIntensity`
+  * ` u_baseColor` -> `material_BaseColor`
+  * ` u_metal` -> `material_Metal`
+  * ` u_roughness` -> `material_Roughness`
+  * ` u_PBRSpecularColor` -> `material_PBRSpecularColor`
+  * ` u_glossiness` -> `material_Glossiness`
+  * ` u_alphaCutoff` -> `material_AlphaCutoff`
+  * ` u_roughnessMetallicTexture` -> `material_RoughnessMetallicTexture`
+  * ` u_shadowInfo` -> `scene_ShadowInfo`
+  * ` oasis_RendererLayer` -> `renderer_Layer`
+  * ` u_directLightCullingMask` -> `scene_DirectLightCullingMask`
+  * ` u_directLightColor` -> `scene_DirectLightColor`
+  * ` u_directLightDirection` -> `scene_DirectLightDirection`
+  * ` u_pointLightCullingMask` -> `scene_PointLightCullingMask`
+  * ` u_pointLightPosition` -> `scene_PointLightPosition`
+  * ` u_pointLightDistance` -> `scene_PointLightDistance`
+  * ` u_spotLightCullingMask` -> `scene_SpotLightCullingMask`
+  * ` u_spotLightColor` -> `scene_SpotLightColor`
+  * ` u_spotLightPosition` -> `scene_SpotLightPosition`
+  * ` u_spotLightDirection` -> `scene_SpotLightDirection`
+  * ` u_spotLightDistance` -> `scene_SpotLightDistance`
+  * ` u_spotLightAngleCos` -> `scene_SpotLightAngleCos`
+  * ` u_spotLightPenumbraCos` -> `scene_SpotLightPenumbraCos`
+  * ` u_env_specularSampler` -> `scene_EnvSpecularSampler`
+  * ` u_env_sh` -> `scene_EnvSH`
+  * ` u_envMapLight` -> `scene_EnvMapLight`
+  * ` u_occlusionTextureCoord` -> `material_OcclusionTextureCoord`
+  * ` u_occlusionTexture` -> `material_OcclusionTexture`
+  * ` u_occlusionIntensity` -> `material_OcclusionIntensity`
+  * ` u_emissiveColor` -> `material_EmissiveColor`
+  * ` u_emissiveTexture` -> `material_EmissiveTexture`
+  * ` O3_HAS_NORMAL` -> `RENDERER_HAS_NORMAL`
+  * ` O3_HAS_TANGENT` -> `RENDERER_HAS_TANGENT`
+  * ` NORMALTEXTURE` -> `MATERIAL_HAS_NORMALTEXTURE`
+  * ` HAS_CLEARCOATNORMALTEXTURE` -> `MATERIAL_HAS_CLEAR_COAT_NORMAL_TEXTURE`
+  * ` BASETEXTURE` -> `MATERIAL_HAS_BASETEXTURE`
+  * ` ALPHA_CUTOFF` -> `MATERIAL_IS_ALPHA_CUTOFF`
+  * ` ROUGHNESSMETALLICTEXTURE` -> `MATERIAL_HAS_ROUGHNESS_METALLIC_TEXTURE`
+  * ` O3_DIRECT_LIGHT_COUNT` -> `SCENE_DIRECT_LIGHT_COUNT`
+  * ` O3_POINT_LIGHT_COUNT` -> `SCENE_POINT_LIGHT_COUNT`
+  * ` O3_SPOT_LIGHT_COUNT` -> `SCENE_SPOT_LIGHT_COUNT`
+  * ` OASIS_CALCULATE_SHADOWS` -> `SCENE_IS_CALCULATE_SHADOWS`
+  * ` O3_USE_SPECULAR_ENV` -> `SCENE_USE_SPECULAR_ENV`
+  * ` O3_USE_SH` -> `SCENE_USE_SH`
+  * ` O3_USE_SPECULAR_ENV` -> `SCENE_USE_SPECULAR_ENV`
+  * ` OCCLUSIONTEXTURE` -> `MATERIAL_HAS_OCCLUSION_TEXTURE`
+  * ` O3_HAS_UV1` -> `RENDERER_HAS_UV1`
+  * ` EMISSIVETEXTURE` -> `MATERIAL_HAS_EMISSIVETEXTURE`
 
 
 ### 0.9.0 Beta → 0.9.0

@@ -43,7 +43,7 @@
     Now:
 
     ```ts
-    WebGLEngine.create({ canvas: "canvas"}, graphicDeviceOptions:{alpha:true}})
+    WebGLEngine.create({ canvas: "canvas", graphicDeviceOptions:{alpha:true}})
     ```
 
     
@@ -71,7 +71,19 @@
 
 * SkyBoxMaterial `textureCubeMap` -> `texture` 
 
-  
+* SkyBoxMaterial `textureCubeMap` -> `texture` 
+
+* get shader property, before:
+
+    ```ts
+     Shader.getPropertyByName('propertyName');
+    ```
+    Now:
+
+    ```ts
+    ShaderProperty.getByName('propertyName');
+    ```
+
 
 * Built-in shader variables and macro changes:
 

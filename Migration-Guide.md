@@ -2,7 +2,7 @@
 
 * `Transform` direction-related API adjusted from method to property:
 
-  *  `getWorldForward(forward: Vector3)` -> `get worldForward`
+  * `getWorldForward(forward: Vector3)` -> `get worldForward`
 
   * `getWorldRight(right: Vector3)` -> `get worldRight` 
 
@@ -75,60 +75,121 @@
 
 * get shader property, before:
 
-    ```ts
-     Shader.getPropertyByName('propertyName');
-    ```
-    Now:
+  ```ts
+   Shader.getPropertyByName('propertyName');
+  ```
 
-    ```ts
-    ShaderProperty.getByName('propertyName');
-    ```
+  Now:
+
+  ```ts
+  ShaderProperty.getByName('propertyName');
+  ```
 
 
 * Built-in shader variables and macro changes:
 
-  * ` u_viewMat` -> `camera_ViewMat`
-  * ` u_projMat` -> `camera_ProjMat`
-  * ` u_VPMat` -> `camera_VPMat`
-  * ` u_viewInvMat` -> `camera_ViewInvMat`
-  * ` u_cameraPos` -> `camera_Position`
-  * ` u_localMat` -> `renderer_LocalMat`
-  * ` u_modelMat` -> `renderer_ModelMat`
-  * ` u_MVMat` -> `renderer_MVMat`
-  * ` u_MVPMat` -> `renderer_MVPMat`
-  * ` u_normalMat` -> `renderer_NormalMat`
-  * ` u_normalTexture` -> `material_NormalTexture`
-  * ` u_normalIntensity` -> `material_NormalIntensity`
-  * ` u_baseColor` -> `material_BaseColor`
-  * ` u_metal` -> `material_Metal`
-  * ` u_roughness` -> `material_Roughness`
-  * ` u_PBRSpecularColor` -> `material_PBRSpecularColor`
-  * ` u_glossiness` -> `material_Glossiness`
-  * ` u_alphaCutoff` -> `material_AlphaCutoff`
-  * ` u_roughnessMetallicTexture` -> `material_RoughnessMetallicTexture`
-  * ` u_shadowInfo` -> `scene_ShadowInfo`
-  * ` oasis_RendererLayer` -> `renderer_Layer`
-  * ` u_directLightCullingMask` -> `scene_DirectLightCullingMask`
-  * ` u_directLightColor` -> `scene_DirectLightColor`
+  **Shader variables**
+
+
   * ` u_directLightDirection` -> `scene_DirectLightDirection`
+
   * ` u_pointLightCullingMask` -> `scene_PointLightCullingMask`
+
   * ` u_pointLightPosition` -> `scene_PointLightPosition`
+
   * ` u_pointLightDistance` -> `scene_PointLightDistance`
+
   * ` u_spotLightCullingMask` -> `scene_SpotLightCullingMask`
+
   * ` u_spotLightColor` -> `scene_SpotLightColor`
+
   * ` u_spotLightPosition` -> `scene_SpotLightPosition`
+
   * ` u_spotLightDirection` -> `scene_SpotLightDirection`
+
   * ` u_spotLightDistance` -> `scene_SpotLightDistance`
+
   * ` u_spotLightAngleCos` -> `scene_SpotLightAngleCos`
+
   * ` u_spotLightPenumbraCos` -> `scene_SpotLightPenumbraCos`
+
   * ` u_env_specularSampler` -> `scene_EnvSpecularSampler`
+
   * ` u_env_sh` -> `scene_EnvSH`
+
   * ` u_envMapLight` -> `scene_EnvMapLight`
+
+  * ` u_directLightCullingMask` -> `scene_DirectLightCullingMask`
+
+  * ` u_directLightColor` -> `scene_DirectLightColor`
+
+  * ` u_shadowInfo` -> `scene_ShadowInfo`
+
+    
+
+  * ` u_viewMat` -> `camera_ViewMat`
+
+  * ` u_projMat` -> `camera_ProjMat`
+
+  * ` u_VPMat` -> `camera_VPMat`
+
+  * ` u_viewInvMat` -> `camera_ViewInvMat`
+
+  * ` u_cameraPos` -> `camera_Position`
+
+    
+
+  * ` u_localMat` -> `renderer_LocalMat`
+
+  * ` u_modelMat` -> `renderer_ModelMat`
+
+  * ` u_MVMat` -> `renderer_MVMat`
+
+  * ` u_MVPMat` -> `renderer_MVPMat`
+
+  * ` oasis_RendererLayer` -> `renderer_Layer`
+
+  * ` u_normalMat` -> `renderer_NormalMat`
+
+    
+
+  * ` u_normalTexture` -> `material_NormalTexture`
+
+  * ` u_normalIntensity` -> `material_NormalIntensity`
+
+  * ` u_baseColor` -> `material_BaseColor`
+
+  * ` u_baseTexture` -> `material_BaseTexture`
+
+  * ` u_tilingOffset` -> `material_TilingOffset`
+
+  * ` u_metal` -> `material_Metal`
+
+  * ` u_roughness` -> `material_Roughness`
+
+  * ` u_PBRSpecularColor` -> `material_PBRSpecularColor`
+
+  * ` u_glossiness` -> `material_Glossiness`
+
+  * ` u_alphaCutoff` -> `material_AlphaCutoff`
+
+  * ` u_roughnessMetallicTexture` -> `material_RoughnessMetallicTexture`
+
   * ` u_occlusionTextureCoord` -> `material_OcclusionTextureCoord`
+
   * ` u_occlusionTexture` -> `material_OcclusionTexture`
+
   * ` u_occlusionIntensity` -> `material_OcclusionIntensity`
+
   * ` u_emissiveColor` -> `material_EmissiveColor`
+
   * ` u_emissiveTexture` -> `material_EmissiveTexture`
+
+    
+
+  **Macros**
+
+
   * ` O3_HAS_NORMAL` -> `RENDERER_HAS_NORMAL`
   * ` O3_HAS_TANGENT` -> `RENDERER_HAS_TANGENT`
   * ` NORMALTEXTURE` -> `MATERIAL_HAS_NORMALTEXTURE`

@@ -85,6 +85,20 @@
   ShaderProperty.getByName('propertyName');
   ```
 
+* create Shader with shadow's method, before:
+  ```ts
+   Shader.create("custom-shader", vs, fs);
+  ```
+
+  Now:
+  ```ts
+    const forwardPassTags = {
+      pipelineStage: PipelineStage.Forward
+    };
+
+   const shadowCasterPass = Shader.find("pbr").subShaders[0].passes[1];
+   Shader.create("custom-shader",[new ShaderPass(vs, fs, forwardPassTags), shadowCasterPass])
+  ```
 
 * Built-in shader variables and macro changes:
 

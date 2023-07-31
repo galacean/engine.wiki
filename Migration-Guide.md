@@ -217,10 +217,6 @@
 
   * ` O3_USE_SH` -> `SCENE_USE_SH`
 
-  * ` O3_USE_SPECULAR_ENV` -> `SCENE_USE_SPECULAR_ENV`
-
-    
-
 
   * ` O3_HAS_NORMAL` -> `RENDERER_HAS_NORMAL`
 

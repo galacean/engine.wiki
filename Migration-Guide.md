@@ -201,6 +201,14 @@
 
   * ` u_emissiveTexture` -> `material_EmissiveTexture`
 
+  * ` u_clearCoatRoughness` -> `material_ClearCoatRoughness`
+
+  * ` u_clearCoatRoughnessTexture` -> `material_ClearCoatRoughnessTexture`
+
+  * ` u_clearCoatTexture` -> `material_ClearCoatTexture`
+
+  * ` u_clearCoat` -> `material_ClearCoat`
+
     
 
   **Macros**

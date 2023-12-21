@@ -3,7 +3,7 @@ You can refer to e2e/case/animator-play.ts.
 ### 2. Create test cases for your feature in the e2e/tests directory.
 You can refer to e2e/case/animator.cy.ts.
 
-### 3. d Debug your test cases:
+### 3. Debug your test cases:
 #### Launch the Case page:
 
 ```
@@ -20,7 +20,7 @@ Open the Cypress client for debugging.
 Cypress will capture screenshots of your case pages.
 Review the screenshots, store them in the e2e/fixtures/originImage directory if there are no issues, then rerun the test cases. If the test cases pass, the debugging is complete.
 
-### Run the complete e2e tests:
+### 4. Run the complete e2e tests:
 ```
 npm run e2e
 ```

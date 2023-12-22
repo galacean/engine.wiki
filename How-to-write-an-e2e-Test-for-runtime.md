@@ -1,4 +1,4 @@
-### 0. Install git-lfs
+### Note: Install git-lfs
 [git-lfs](https://git-lfs.com/) (Install by official website)
 ### 1. Create a case page in the e2e/case directory.
 You can refer to e2e/case/animator-play.ts.

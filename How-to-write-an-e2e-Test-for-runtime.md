@@ -3,7 +3,7 @@
 ### 1. Create a case page in the e2e/case directory.
 You can refer to e2e/case/animator-play.ts.
 ### 2. Create test cases for your feature in the e2e/tests directory.
-You can refer to e2e/case/animator.cy.ts.
+You can refer to e2e/tests/animator.cy.ts.
 
 ### 3. Debug your test cases:
 #### Launch the Case page:

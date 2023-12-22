@@ -1,4 +1,4 @@
-### Note: Install git-lfs
+### Note: Require install git-lfs
 We use Git LFS to manage baseline images for e2e tests, so it's necessary to install it.
 refer: [git-lfs](https://git-lfs.com/) (Install by official website)
 ### 1. Create a case page in the e2e/case directory.

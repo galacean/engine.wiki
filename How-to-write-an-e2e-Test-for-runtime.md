@@ -15,8 +15,14 @@ npm run e2e:case
 After successfully launching the case page, run:
 
 ```
+git lfs pull
+```
+Pull image from github, then run
+
+```
 npm run e2e:debug
 ```
+
 Open the Cypress client for debugging.
 Cypress will capture screenshots of your case pages.
 Review the screenshots in e2e/downloads folder, store them in the e2e/fixtures/originImage directory if there are no issues, then rerun the test cases. If the test cases pass, the debugging is complete.

@@ -2,9 +2,8 @@
 We use [git-lfs](https://git-lfs.com/) (Install by official website) to manage baseline images for e2e tests, so it's necessary to install it, ignore if already installed.
 ### 1. Create a case page in the e2e/case directory.
 You can refer to e2e/case/animator-play.ts.
-### 2. Create test cases for your feature in the e2e/tests directory.
-You can refer to e2e/tests/animator.cy.ts.
-
+### 2. Configure your e2e test in e2e/config.ts
+The threshold is color difference threshold (from 0 to 1). Less more precise.
 ### 3. Debug your test cases:
 #### Launch the Case page:
 

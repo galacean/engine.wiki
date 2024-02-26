@@ -11,7 +11,6 @@ The threshold is color difference threshold (from 0 to 1). Less more precise.
 npm run e2e:case
 ```
 
-#### Debug the test cases:
 After successfully launching the case page, run:
 
 ```

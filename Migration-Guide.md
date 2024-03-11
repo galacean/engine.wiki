@@ -1,3 +1,9 @@
+### 1.1.0 → 1.2.0
+* The problem of Camera's renderTarget using Y-axis flipping as a texture has been fixed, and the related Shader needs to remove the Y-axis flipping specialization logic
+
+* glTF models containing draco compression are no longer supported, please use Meshopt compression
+
+
 ### 0.9.0 → 1.0.0
 
 * `Transform` direction-related API adjusted from method to property:

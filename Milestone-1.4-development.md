@@ -221,7 +221,7 @@ Welcome to v1.4 development!
 | 《前端编译原理实践 - Galacean ShaderLab》                    | [@睿琪](https://yuque.antfin.com/gaomengqi.gmq)   |                                              |
 | 《前端快速开发 Galacean XR 应用实践》                        | [@阿霑](https://yuque.antfin.com/zhanyingwei.zyw) |                                              |
 | 《Galacean 后处理如何帮助互动业务提升渲染品质》              | [@慎思](https://yuque.antfin.com/shensi.zxd)      |                                              |
-| 《如何使用 Shader 开发令人惊叹的数字人与仿真（国宝）效果》   | [@罐子](https://yuque.antfin.com/guanzi.zy)       |                                              |
+| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》   | [@罐子](https://yuque.antfin.com/guanzi.zy)       |                                              |
 | 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@陆庄](https://yuque.antfin.com/wz84888)         |                                              |
 | 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@诚空](https://yuque.antfin.com/chengkong.zxx)   |                                              |
 | 《如何使用 Galacean 快速开发一个营销特效》                   |                                                   |                                              |

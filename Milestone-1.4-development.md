@@ -150,10 +150,11 @@ Welcome to v1.4 development!
 
 |                                                      | 执行人                                                       | 备注                                       |
 | ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------ |
-| 写实数字人结合 TTSA 案例                             | [@罐子](https://github.com/orgs/galacean/people/hhhhkrx)     |                                            |
-| GUI 模版示例                                         | [@阿霑](https://yuque.antfin.com/zhanyingwei.zyw)            |                                            |
-| Spine 新增功能示例                                   | [@木鳐](https://yuque.antfin.com/zhubei.zb)                  |                                            |
-| 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏 | [@诚空](https://yuque.antfin.com/chengkong.zxx) [@阿霑](https://yuque.antfin.com/zhanyingwei.zyw)[@木鳐](https://yuque.antfin.com/zhubei.zb) | 超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个 |
+| 写实数字人结合 TTSA 案例                             | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                            |
+| GUI 模版示例                                         | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |                                            |
+| Spine 新增功能示例                                   | [@johanzhu](https://github.com/johanzhu)                     |                                            |
+| 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏 | [@singlecoder](https://github.com/singlecoder), [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp), [@johanzhu](https://github.com/johanzhu) | 超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个 |
+| ......                                               |                                                              |                                            |
 |                                                      |                                                              |                                            |
 
 ### 文档
@@ -162,15 +163,17 @@ Welcome to v1.4 development!
 
 负责人：[@阿霑](https://yuque.antfin.com/zhanyingwei.zyw)
 
-|                                                            | 执行人                                                   |
-| ---------------------------------------------------------- | -------------------------------------------------------- |
-| 动画                                                       | [@陆庄](                                                 |
-| 物理                                                       | [@陆庄](                                                 |
-| GUI 文档                                                   | [@诚空](https://yuque.antfin.com/chengkong.zxx) [@阿霑]( |
-| Spine 文档补齐 [@木鳐](https://yuque.antfin.com/zhubei.zb) | [@木鳐](                                                 |
-| 编辑器中 UI 组件批量对齐和分布的使用                       | [@诚空](                                                 |
-| 编辑器中 Rect Tool 的使用                                  | [@阿霑](                                                 |
-|                                                            |                                                          |
+|                                      | 执行人                                                       |
+| ------------------------------------ | ------------------------------------------------------------ |
+| 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
+| 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
+| GUI 文档                             | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
+| Spine 新增功能文档                   | [@johanzhu](https://github.com/johanzhu)                     |
+| 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
+| 编辑器中 Rect Tool 的使用            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
+| .......                              |                                                              |
+|                                      |                                                              |
+|                                      |                                                              |
 
 
 
@@ -221,7 +224,7 @@ Welcome to v1.4 development!
 | 《前端编译原理实践 - Galacean ShaderLab》                    | [@睿琪](https://yuque.antfin.com/gaomengqi.gmq)   |                                              |
 | 《前端快速开发 Galacean XR 应用实践》                        | [@阿霑](https://yuque.antfin.com/zhanyingwei.zyw) |                                              |
 | 《Galacean 后处理如何帮助互动业务提升渲染品质》              | [@慎思](https://yuque.antfin.com/shensi.zxd)      |                                              |
-| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》   | [@罐子](https://yuque.antfin.com/guanzi.zy)       |                                              |
+| 《如何使用 Shader 开发令人惊叹的数字人与仿真（国宝）效果》   | [@罐子](https://yuque.antfin.com/guanzi.zy)       |                                              |
 | 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@陆庄](https://yuque.antfin.com/wz84888)         |                                              |
 | 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@诚空](https://yuque.antfin.com/chengkong.zxx)   |                                              |
 | 《如何使用 Galacean 快速开发一个营销特效》                   |                                                   |                                              |

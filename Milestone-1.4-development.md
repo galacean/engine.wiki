@@ -147,7 +147,7 @@ Welcome to v1.4 development!
 | 写实数字人结合 TTSA 案例                             | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                            |
 | GUI 模版示例                                         | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |                                            |
 | Spine 新增功能示例                                   | [@johanzhu](https://github.com/johanzhu)                     |                                            |
-| 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏 | [@singlecoder](https://github.com/singlecoder), [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp), [@johanzhu](https://github.com/johanzhu) | 超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个 |
+| 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) | 超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个 |
 | 制作物理小游戏模版                                   | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |                                            |
 |                                                      |                                                              |                                            |
 
@@ -232,24 +232,24 @@ Welcome to v1.4 development!
 
 ## 会议交流
 
-| **标题**                      | 编写人                                                       |      |
-| ----------------------------- | ------------------------------------------------------------ | ---- |
-| 《Unreal 开发者大会交流回顾》 | [@johanzhu](https://github.com/johanzhu) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx) |      |
-
-
-
-## 视频
-
-| **标题** | 编写人 |      |
-| -------- | ------ | ---- |
-|          |        |      |
-
-
+| **标题**                      | 编写人                                                       |
+| ----------------------------- | ------------------------------------------------------------ |
+| 《Unreal 开发者大会交流回顾》 | [@johanzhu](https://github.com/johanzhu) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx) |
 
 
 
 ## 技术运营
 
 负责人：[@johanzhu](https://github.com/johanzhu)
+
+### 值班视频
+
+| **标题** | 编写人 |
+| -------- | ------ |
+|          |        |
+
+
+
+### 内容发布
 
 - [ ] ....

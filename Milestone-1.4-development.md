@@ -277,7 +277,7 @@ Welcome to v1.4 development!
 | 12.9 | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)  |  |
 | 12.16 | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
 | 12.23 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |  |
-| 12.23 | [@SwayYan](https://github.com/Sway007)  |  |
+| 12.30 | [@SwayYan](https://github.com/Sway007)  |  |
 
 
 

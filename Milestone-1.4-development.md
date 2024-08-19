@@ -223,7 +223,9 @@ Welcome to v1.4 development!
 
 - [ ] 🔴 ...
 
+## 技术运营
 
+负责人：[@johanzhu](https://github.com/johanzhu)
 
 ## 技术文章
 
@@ -231,15 +233,15 @@ Welcome to v1.4 development!
 
 | **标题**                                                     | **分享人**                                                   | **场子** RichLab、小阔天空、重庆前端交流会等 |
 | :----------------------------------------------------------- | :----------------------------------------------------------- | :------------------------------------------- |
-| 《设计与开发现代化官网》                                     | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |                                              |
-| 《前端编译原理实践 - Galacean ShaderLab》                    | [@SwayYan](https://github.com/Sway007)                       |                                              |
-| 《前端快速开发 Galacean XR 应用实践》                        | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |                                              |
-| 《Galacean 后处理如何帮助互动业务提升渲染品质》              | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |                                              |
-| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》           | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                              |
-| 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@luzhuang](https://github.com/luzhuang)                     |                                              |
-| 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@singlecoder](https://github.com/singlecoder)               |                                              |
-| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画 》        | [@johanzhu](https://github.com/johanzhu)                     |                                              |
-| 《Galacean Web IDE 产品设计与架构》                          | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |                                              |
+| 《设计与开发现代化官网》                                     | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |      RichLab 9.13                                        |
+| 《前端编译原理实践 - Galacean ShaderLab》                    | [@SwayYan](https://github.com/Sway007)                       |     RichLab  10.11                                        |
+| 《前端快速开发 Galacean XR 应用实践》                        | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |                    小阔天空 11月专场                         |
+| 《Galacean 后处理如何帮助互动业务提升渲染品质》              | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |    小阔天空 11月专场                                         |
+| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》           | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |      重庆前端交流会 10月                                        |
+| 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@luzhuang](https://github.com/luzhuang)                     |    小阔天空 11月专场                                           |
+| 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@singlecoder](https://github.com/singlecoder)               |     小阔天空 11月专场                                          |
+| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画 》        | [@johanzhu](https://github.com/johanzhu)                     |    小阔天空 11月专场                                           |
+| 《Galacean Web IDE 产品设计与架构》                          | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |    RichLab 10.25                                          |
 
 
 
@@ -249,11 +251,6 @@ Welcome to v1.4 development!
 | ----------------------------- | ------------------------------------------------------------ |
 | 《Unreal 开发者大会交流回顾》 | [@johanzhu](https://github.com/johanzhu) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx) |
 
-
-
-## 技术运营
-
-负责人：[@johanzhu](https://github.com/johanzhu)
 
 ### 值班视频
 | 发布日期 | 值班人 | 是否完成 |
@@ -278,8 +275,3 @@ Welcome to v1.4 development!
 | 12.16 | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
 | 12.23 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |  |
 | 12.30 | [@SwayYan](https://github.com/Sway007)  |  |
-
-
-
-### 内容发布
-- [ ] 

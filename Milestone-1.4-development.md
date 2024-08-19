@@ -142,9 +142,9 @@ Welcome to v1.4 development!
 
 ### 案例
 
-**负责人**：[@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+负责人：[@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
-|                                                              | 执行人                                                       |
+| 功能                                                         | 执行人                                                       |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 🔴 2D 功能示例 - SpriteRenderer                               | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
 | 🔴 2D 功能示例 - SpriteMask                                   | [@singlecoder](https://github.com/singlecoder)               |
@@ -153,9 +153,10 @@ Welcome to v1.4 development!
 | 🟡 GUI 功能示例 - UIMask                                      | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 Spine 功能示例添加动态换肤                                 | [@johanzhu](https://github.com/johanzhu)                     |
 |                                                              |                                                              |
+| **玩法**                                                     |                                                              |
 | 🔴 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏(超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
 | 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| 🟡 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |
+| 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |
 
 
 

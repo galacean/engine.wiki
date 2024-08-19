@@ -50,9 +50,9 @@ Welcome to v1.4 development!
 - [ ] 🔴 GUI 基建 - 交互系统  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件 - UIImage  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件 - UIText [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [ ] 🟡 UI 组件 - UIMask [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🔴 UI 组件 - UIButton  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件 - UIWidget  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🟡 UI 组件 - UIMask [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
 #### Spine
 
@@ -144,23 +144,24 @@ Welcome to v1.4 development!
 
 负责人：[@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
-| 功能                                                         | 执行人                                                       |
+| 功能                                                 | 执行人                                                       |
+| ---------------------------------------------------- | ------------------------------------------------------------ |
+| 🔴 2D 功能示例 - SpriteRenderer                       | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
+| 🔴 2D 功能示例 - SpriteMask                           | [@singlecoder](https://github.com/singlecoder)               |
+| 🔴 2D 功能示例 - TextRenderer                         | [@singlecoder](https://github.com/singlecoder)               |
+| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
+| 🟡 GUI 功能示例 - UIMask                              | [@singlecoder](https://github.com/singlecoder)               |
+| 🔴 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
+
+
+
+| 玩法                                                         | 执行人                                                       |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 🔴 2D 功能示例 - SpriteRenderer                               | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
-| 🔴 2D 功能示例 - SpriteMask                                   | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 2D 功能示例 - TextRenderer                                 | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText         | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
-| 🟡 GUI 功能示例 - UIMask                                      | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 Spine 功能示例 - 动态换肤                                 | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 Spine 功能示例 - 动画编排                                 | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 Spine 功能示例 - 动画混合                                 | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 Spine 功能示例 - IK                                 | [@johanzhu](https://github.com/johanzhu)                     |
-| 🟡 Spine 功能示例 - 物理                                 | [@johanzhu](https://github.com/johanzhu)                     |
-|                                                              |                                                              |
-| **玩法**                                                     |                                                              |
 | 🔴 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏(超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
 | 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |
+
+
 
 
 

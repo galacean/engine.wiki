@@ -93,19 +93,8 @@ Welcome to v1.4 development!
 ### 粒子
 
 - [ ] 🟡 Limit velocitry Over life [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
 - [ ] 🟡 Mesh 发射器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
-
-
-### 其它
-
-- [ ] 🔴 预览架构升级，使用 esm 和 gravity，提升项目和模板预览效率 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
-- [ ] 🔴 项目权限管理对外 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
-- [ ] 🔴 Input 功能增强和易用性优化（已提 PR） [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-
-- [ ] 🟡 背景音（已提 PR）
 
   
 
@@ -138,7 +127,17 @@ Welcome to v1.4 development!
 - [ ] 🔴 UI 单测方案，目标覆盖率 40% [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 - [ ] 🔴 UI 部分拆出编辑器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 
+### 其它
 
+- [ ] 🔴 预览架构升级，使用 esm 和 gravity，提升项目和模板预览效率 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
+- [ ] 🔴 项目权限管理对外 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
+- [ ] 🔴 Input 功能增强和易用性优化（已提 PR） [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+
+- [ ] 🟡 背景音（已提 PR）
+
+  
 
 ### 案例
 

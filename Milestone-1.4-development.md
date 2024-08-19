@@ -56,10 +56,10 @@ Welcome to v1.4 development!
 
 #### Spine
 
-- [ ] 🔴 完成最终产品化，API、性能（ 30% 以上）、结构优化和代码整洁度 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
+- [ ] 🔴 Runtime 完成最终产品化，API、性能（ 30% 以上）、结构优化和代码整洁度 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 支持预乘模式  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 编辑器上传支持多骨骼对应相同 Atlas  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
-- [ ] 🔴 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
+- [ ] 🟡 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 Benchmark 补充  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 
 
@@ -227,7 +227,7 @@ Welcome to v1.4 development!
 | 《如何使用 Shader 开发令人惊叹的数字人与仿真（国宝）效果》   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                              |
 | 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@luzhuang](https://github.com/luzhuang)                     |                                              |
 | 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@singlecoder](https://github.com/singlecoder)               |                                              |
-| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画 》        | [@johanzhu](https://github.com/johanzhu)                     |                                              |
+| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画》         | [@johanzhu](https://github.com/johanzhu)                     |                                              |
 | 《Galacean Web IDE 产品设计与架构》                          | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |                                              |
 
 
@@ -252,6 +252,6 @@ Welcome to v1.4 development!
 
 
 
-### 内容发布
+### 发布概要
 
 - [ ] ....

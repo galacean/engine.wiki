@@ -157,7 +157,7 @@ Welcome to v1.4 development!
 
 | 玩法                                                         | 执行人                                                       |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 🔴 2D 经典游戏复刻 - 超级玛丽（其中一个关卡） | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
+| 🔴 2D 经典游戏复刻 - 超级 Mario（其中一个关卡） | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
 | 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |
 

@@ -149,8 +149,8 @@ Welcome to v1.4 development!
 | 🔴 2D 功能示例 - SpriteRenderer                               | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
 | 🔴 2D 功能示例 - SpriteMask                                   | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 2D 功能示例 - TextRenderer                                 | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 GUI 功能示例： UIImage、UIButton、UIWidget、UIText         | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
-| 🔴 GUI 功能示例： UIMask                                      | [@singlecoder](https://github.com/singlecoder)               |
+| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText         | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
+| 🟡 GUI 功能示例 - UIMask                                      | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 Spine 功能示例添加动态换肤                                 | [@johanzhu](https://github.com/johanzhu)                     |
 |                                                              |                                                              |
 | 🔴 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏(超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |

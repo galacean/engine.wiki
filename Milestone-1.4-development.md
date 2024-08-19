@@ -196,6 +196,35 @@ Welcome to v1.4 development!
 
 
 
+
+
+## 领域专项
+
+### 数字人
+
+负责人： [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
+
+- [ ] 🔴 打通灵境平台，并做好多版本兼容 [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
+- [ ] 🟡 探索类似 [Unity Muse](https://unity.com/cn/products/muse) 和 [Spline AI](https://spline.design/ai-generate) 的 AIGC 能力  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
+
+
+
+### 小游戏
+
+负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+
+- [ ] 🟡 ...
+
+
+
+### XR
+
+负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+
+- [ ] 🔴 ...
+
+
+
 ## 技术文章
 
 以下内容可在内部发起一轮投票，优先分享同学最有热情的内容，另外根据受众人群也有一些会拿到行业会议分享
@@ -228,9 +257,39 @@ Welcome to v1.4 development!
 
 ### 值班视频
 
-| **标题** | 编写人 |
-| -------- | ------ |
-|          |        |
+- 819
+  - [ ] 尘沫
+- 826
+  - [ ] 烧鹅
+- 902
+  - [ ] 木鳐
+- 909
+  - [ ] 行川
+- 916
+  - [ ] 陆庄
+- 923
+  - [ ] 慎思
+- 930
+  - [ ] 胡松
+- 1007
+  - [ ] 罐子
+- 1014
+  - [ ] 睿祺
+- 1021
+  - [ ] 诚空
+- 1028
+  - [ ] 阿詹
+- 1104
+  - [ ] 尘沫
+- 1111
+  - [ ] 烧鹅
+- 1118
+  - [ ] 木鳐
+- 1125
+  - [ ] 行川
+
+
+
 
 
 

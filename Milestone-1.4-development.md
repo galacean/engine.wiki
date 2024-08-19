@@ -230,7 +230,7 @@ Welcome to v1.4 development!
 | 《前端编译原理实践 - Galacean ShaderLab》                    | [@SwayYan](https://github.com/Sway007)                       |                                              |
 | 《前端快速开发 Galacean XR 应用实践》                        | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |                                              |
 | 《Galacean 后处理如何帮助互动业务提升渲染品质》              | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |                                              |
-| 《如何使用 Shader 开发令人惊叹的数字人与仿真（国宝）效果》   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                              |
+| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》           | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                              |
 | 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@luzhuang](https://github.com/luzhuang)                     |                                              |
 | 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@singlecoder](https://github.com/singlecoder)               |                                              |
 | 《如何使用 Galacean Spine 在前端实现生动的 2D 动画 》        | [@johanzhu](https://github.com/johanzhu)                     |                                              |

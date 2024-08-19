@@ -213,7 +213,7 @@ Welcome to v1.4 development!
 
 负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
-- [ ] 🟡 ...
+- [ ] 🟡 支付宝小游戏兼容性支持 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
 
 

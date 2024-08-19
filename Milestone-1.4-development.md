@@ -161,10 +161,11 @@ Welcome to v1.4 development!
 
 |                                      | 执行人                                                       |
 | ------------------------------------ | ------------------------------------------------------------ |
+| 文档改版（编辑器与脚本）                     | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)                    |
+| 从 XXX 引擎到 Galacean                     | @All                    |
 | 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | GUI 文档                             | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
-| Spine 新增功能文档                   | [@johanzhu](https://github.com/johanzhu)                     |
 | 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
 | 编辑器中 Rect Tool 的使用            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
 

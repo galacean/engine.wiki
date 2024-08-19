@@ -12,7 +12,7 @@ Welcome to v1.4 development!
 
 **关键链路**
 
--  [ ] 🔴 `#include` 的引擎内置 Shader 代码段在编辑器 [可视化](https://github.com/galacean/editor/issues/2665)  [@SwayYan](https://github.com/Sway007)
+-  [ ] 🔴 `#include` 的引擎内置 Shader 代码段在编辑器 [#2665](https://github.com/galacean/editor/issues/2665)  [@SwayYan](https://github.com/Sway007)
 -  [ ] 🔴 ShaderLab 优化解析库优化，包括性能、结构和代码整洁度等 [@SwayYan](https://github.com/Sway007)
 -  [ ] 🔴 引擎所有内置 Shader 迁移到 ShaderLab 版本 [@SwayYan](https://github.com/Sway007)
 
@@ -39,7 +39,9 @@ Welcome to v1.4 development!
 
 ### 2D 小组
 
-- [ ] 🔴 重构 Mask mask layer 管理并且解决修改材质属性导致的冲突问题 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+
+- [ ] 🔴 重构 Mask Layer 管理并且解决修改材质属性导致的冲突问题 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 文本支持字符间的间距 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 Font Atlas 支持动态扩纹理尺寸 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
@@ -161,11 +163,10 @@ Welcome to v1.4 development!
 
 |                                      | 执行人                                                       |
 | ------------------------------------ | ------------------------------------------------------------ |
-| 文档改版（编辑器与脚本）                     | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)                    |
-| 从 XXX 引擎到 Galacean                     | @All                    |
 | 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
-| GUI 文档                             | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
+| GUI 文档(对应上述功能)               | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
+| Spine 新增功能文档                   | [@johanzhu](https://github.com/johanzhu)                     |
 | 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
 | 编辑器中 Rect Tool 的使用            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
 
@@ -201,7 +202,7 @@ Welcome to v1.4 development!
 
 负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
-- [ ] 🔴 ...
+- [ ] 🟡 ...
 
 
 

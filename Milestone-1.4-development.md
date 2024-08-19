@@ -196,35 +196,6 @@ Welcome to v1.4 development!
 
 
 
-
-
-## 领域专项
-
-### 数字人
-
-负责人： [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
-
-- [ ] 🔴 打通灵境平台，并做好多版本兼容 [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
-- [ ] 🟡 探索类似 [Unity Muse](https://unity.com/cn/products/muse) 和 [Spline AI](https://spline.design/ai-generate) 的 AIGC 能力  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
-
-
-
-### 小游戏
-
-负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
-
-- [ ] 🟡 ...
-
-
-
-### XR
-
-负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-
-- [ ] 🔴 ...
-
-
-
 ## 技术文章
 
 以下内容可在内部发起一轮投票，优先分享同学最有热情的内容，另外根据受众人群也有一些会拿到行业会议分享

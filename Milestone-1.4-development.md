@@ -123,7 +123,6 @@ Welcome to v1.4 development!
 #### 模版
 
 - [ ] 🔴 模版工程优化，区分测试，预发，线上环境，做到按环境推进发布  [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-- [ ] 🔴 模版增加功能和游戏 Demo 分类  [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 
 #### VSCode 插件
 
@@ -283,5 +282,4 @@ Welcome to v1.4 development!
 
 
 ### 内容发布
-
-- [ ] ....
+- [ ] 

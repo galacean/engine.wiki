@@ -56,10 +56,10 @@ Welcome to v1.4 development!
 
 #### Spine
 
-- [ ] 🔴 Runtime 完成最终产品化，API、性能（ 30% 以上）、结构优化和代码整洁度 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
+- [ ] 🔴 完成最终产品化，API、性能（ 30% 以上）、结构优化和代码整洁度 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 支持预乘模式  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 编辑器上传支持多骨骼对应相同 Atlas  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
-- [ ] 🟡 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
+- [ ] 🔴 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 Benchmark 补充  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 
 
@@ -93,8 +93,19 @@ Welcome to v1.4 development!
 ### 粒子
 
 - [ ] 🟡 Limit velocitry Over life [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
 - [ ] 🟡 Mesh 发射器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
+
+
+### 其它
+
+- [ ] 🔴 预览架构升级，使用 esm 和 gravity，提升项目和模板预览效率 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
+- [ ] 🔴 项目权限管理对外 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
+- [ ] 🔴 Input 功能增强和易用性优化（已提 PR） [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+
+- [ ] 🟡 背景音（已提 PR）
 
   
 
@@ -127,17 +138,7 @@ Welcome to v1.4 development!
 - [ ] 🔴 UI 单测方案，目标覆盖率 40% [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 - [ ] 🔴 UI 部分拆出编辑器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 
-### 其它
 
-- [ ] 🔴 预览架构升级，使用 esm 和 gravity，提升项目和模板预览效率 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
-- [ ] 🔴 项目权限管理对外 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
-- [ ] 🔴 Input 功能增强和易用性优化（已提 PR） [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-
-- [ ] 🟡 背景音（已提 PR）
-
-  
 
 ### 案例
 
@@ -146,9 +147,16 @@ Welcome to v1.4 development!
 |                                                      | 执行人                                                       | 备注                                       |
 | ---------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------ |
 | 写实数字人结合 TTSA 案例                             | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                            |
-| GUI 模版示例                                         | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |                                            |
-| Spine 新增功能示例                                   | [@johanzhu](https://github.com/johanzhu)                     |                                            |
-| 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) | 超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个 |
+|2D 功能示例：SpriteRenderer|[@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |🟡 中优先级|
+|2D 功能示例：SpriteMask|[@singlecoder](https://github.com/singlecoder) |🟡 中优先级|
+|2D 功能示例：TextRenderer|[@singlecoder](https://github.com/singlecoder) |🟡 中优先级|
+| GUI 功能示例： UIImage| [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |🔴 高优先级|
+| GUI 功能示例： UIButton| [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |🔴 高优先级|
+| GUI 功能示例： UIWidget| [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |🔴 高优先级|
+| GUI 功能示例： UIText| [@singlecoder](https://github.com/singlecoder)   |🔴 高优先级|
+| GUI 功能示例： UIMask| [@singlecoder](https://github.com/singlecoder)   |🔴 高优先级|
+| Spine 功能示例添加动态换肤                                   | [@johanzhu](https://github.com/johanzhu)                     |                      🔴 高优先级                      |
+| 2D 经典游戏示例，结合 Spine + GUI 等做一个经典小游戏 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) | 🔴 高优先级 超级玛丽 Mini 版、坦克大战、蚂蚁森林选一个 |
 | 制作物理小游戏模版                                   | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |                                            |
 |                                                      |                                                              |                                            |
 
@@ -164,8 +172,8 @@ Welcome to v1.4 development!
 | ------------------------------------ | ------------------------------------------------------------ |
 | 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
-| GUI 文档(对应上述功能)               | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
-| Spine 新增功能文档                   | [@johanzhu](https://github.com/johanzhu)                     |
+| GUI 文档(对应上述 GUI 功能)               | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
+| Spine 文档增加动态换肤的使用                   | [@johanzhu](https://github.com/johanzhu)                     |
 | 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
 | 编辑器中 Rect Tool 的使用            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
 
@@ -179,7 +187,12 @@ Welcome to v1.4 development!
 | ----- | ------------------------------------------------------------ |
 | 动画  | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 物理  | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| GUI   | [@singlecoder](https://github.com/singlecoder)  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |
+|UI 组件使用次数 🟡 中优先级|[@singlecoder](https://github.com/singlecoder)|
+|UI 组件创建方式🟡 中优先级|[@singlecoder](https://github.com/singlecoder)|
+|UI 资产上传失败以及原因🟡 中优先级|[@singlecoder](https://github.com/singlecoder)|
+|UI Transform 操作习惯记录🟡 中优先级|[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)|
+|UI 组件批量对齐布局的相关操作🟡 中优先级|[@singlecoder](https://github.com/singlecoder)|
+|UI 属性面板操作🟡 中优先级|[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)|
 | Spine | [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) |
 
 
@@ -226,7 +239,7 @@ Welcome to v1.4 development!
 | 《如何使用 Shader 开发令人惊叹的数字人与仿真（国宝）效果》   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |                                              |
 | 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@luzhuang](https://github.com/luzhuang)                     |                                              |
 | 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@singlecoder](https://github.com/singlecoder)               |                                              |
-| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画》         | [@johanzhu](https://github.com/johanzhu)                     |                                              |
+| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画 》        | [@johanzhu](https://github.com/johanzhu)                     |                                              |
 | 《Galacean Web IDE 产品设计与架构》                          | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |                                              |
 
 
@@ -251,6 +264,6 @@ Welcome to v1.4 development!
 
 
 
-### 发布概要
+### 内容发布
 
 - [ ] ....

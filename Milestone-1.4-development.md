@@ -258,24 +258,26 @@ Welcome to v1.4 development!
 ### 值班视频
 | 发布日期 | 值班人 | 是否完成 |
 | --- | --- | --- |
-| 819  | 尘沫  | 否 |
-| 826  | 烧鹅  | 否 |
-| 902  | 木鳐  | 否 |
-| 909  | 行川  | 否 |
-| 916  | 陆庄  | 否 |
-| 923  | 慎思  | 否 |
-| 930  | 胡松  | 否 |
-| 1007 | 罐子  | 否 |
-| 1014 | 睿祺  | 否 |
-| 1021 | 诚空  | 否 |
-| 1028 | 阿詹  | 否 |
-| 1104 | 尘沫  | 否 |
-| 1111 | 烧鹅  | 否 |
-| 1118 | 木鳐  | 否 |
-| 1125 | 行川  | 否 |
-
-
-
+| 8.19  | [@GuoLei1990](https://github.com/GuoLei1990)  |  |
+| 8.26  | [@eyworldwide](https://github.com/eyworldwide)  |  |
+| 9.2  | [@johanzhu](https://github.com/johanzhu)    |  |
+| 9.9  | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |  |
+| 9.16  | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)  |  |
+| 9.23  | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)  |  |
+| 9.30  | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
+| 10.7 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)   |  |
+| 10.14 | [@SwayYan](https://github.com/Sway007)  |  |
+| 10.21 | [@singlecoder](https://github.com/singlecoder)    |  |
+| 10.28 | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)  |  |
+| 11.4 | [@GuoLei1990](https://github.com/GuoLei1990)  |  |
+| 11.11 | [@eyworldwide](https://github.com/eyworldwide)  |  |
+| 11.18 | [@johanzhu](https://github.com/johanzhu)    |  |
+| 11.25 | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |  |
+| 12.2 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)  |  |
+| 12.9 | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)  |  |
+| 12.16 | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
+| 12.23 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |  |
+| 12.23 | [@SwayYan](https://github.com/Sway007)  |  |
 
 
 

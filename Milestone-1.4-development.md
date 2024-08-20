@@ -126,7 +126,8 @@ Welcome to v1.4 development!
 
 #### VSCode 插件
 
-- [ ] 🟡 ... [@SwayYan](https://github.com/Sway007)
+- [ ] 🟡 基于 ShaderLab 1.3 编译器提供 ShaderLab 语法报错提示、高亮、智能补全的 VSCode 插件 [@SwayYan](https://github.com/Sway007)
+- [ ] 🟡 VSCode 插件实现项目脚本、Shader资产本地编辑、云端同步功能 [@SwayYan](https://github.com/Sway007)
 
 #### 编辑器自动化测试
 

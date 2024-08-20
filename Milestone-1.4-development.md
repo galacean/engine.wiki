@@ -151,6 +151,9 @@ Welcome to v1.4 development!
 | 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
 | 🟡 GUI 功能示例 - UIMask                              | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
+| 🔴 物理功能实例 - 动态&&静态碰撞器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
+| 🔴 物理功能实例 - 关节 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
+| 🔴 物理功能实例 - 角色控制器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 
 
 

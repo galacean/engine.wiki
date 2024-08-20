@@ -31,7 +31,7 @@ Welcome to v1.4 development!
 
 #### Post-processing
 
-- [ ] 🔴 高优先级后处理框架开放 [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
+- [ ] 🔴 后处理框架开放 [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
 - [ ] 🔴 新增 FXAA 抗锯齿 [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
 

@@ -71,15 +71,15 @@ Welcome to v1.4 development!
 
 - [ ] 🔴 Joint功能接入编辑器（Spring, Hinge, Chain） [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 编辑器支持物理材质  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-- [ ] 🔴 编辑器包围盒编辑优化  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [ ] 🟡 编辑器包围盒编辑优化  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 存量问题修复，单测补全及全量功能回归测试  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 
 #### 动画
 
-- [ ] 🔴 Weighted Tangent 支持  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [ ] 🟡 Weighted Tangent 支持  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 AnimationClip 支持引用切换后的属性更新  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 状态机能力优化增强（fixedTime, hasExitTime, setTrigger） [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-- [ ] 🔴 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [ ] 🟡 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 
 
 
@@ -154,7 +154,7 @@ Welcome to v1.4 development!
 | 🔴 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
 | 🔴 物理功能实例 - 动态&&静态碰撞器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 | 🔴 物理功能实例 - 关节 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
-| 🔴 物理功能实例 - 角色控制器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
+| 🟡 物理功能实例 - 角色控制器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 
 
 
@@ -162,6 +162,7 @@ Welcome to v1.4 development!
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 🔴 2D 经典游戏复刻 - 超级 Mario（其中一个关卡） | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
 | 🟡 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
+| 🔴 第三人称角色控制模版                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)|
 
 
@@ -176,8 +177,8 @@ Welcome to v1.4 development!
 
 |                                      | 执行人                                                       |
 | ------------------------------------ | ------------------------------------------------------------ |
-| 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
-| 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
+| 🔴 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
+| 🔴 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | GUI 文档(对应上述 GUI 功能)          | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
 | Spine 文档增加动态换肤的使用         | [@johanzhu](https://github.com/johanzhu)                     |
 | 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
@@ -191,8 +192,8 @@ Welcome to v1.4 development!
 
 |                                              | 执行人                                                       |
 | -------------------------------------------- | ------------------------------------------------------------ |
-| 动画                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| 物理                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
+| 🔴 动画                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
+| 🟡 物理                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🟡 GUI  组件 - UI Transform、Button、Image 等 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |
 | 🟡 2D 基础组件 - Sprite、Text、Mask           | [@singlecoder](https://github.com/singlecoder)  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |
 | 🟡 2D Viewport 编辑 - 对齐和布局、RectTool 等 | [@singlecoder](https://github.com/singlecoder)               |

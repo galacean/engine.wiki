@@ -209,17 +209,17 @@ Welcome to v1.4 development!
 
 以下内容可在内部发起一轮投票，优先分享同学最有热情的内容，另外根据受众人群也有一些会拿到行业会议分享
 
-| **标题**                                                     | **分享人**                                                   | **场子** RichLab、小阔天空、重庆前端交流会等 |
-| :----------------------------------------------------------- | :----------------------------------------------------------- | :------------------------------------------- |
-| 《设计与开发现代化官网》                                     | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |      RichLab 9.13                                        |
-| 《前端编译原理实践 - Galacean ShaderLab》                    | [@SwayYan](https://github.com/Sway007)                       |     RichLab  10.11                                        |
-| 《前端快速开发 Galacean XR 应用实践》                        | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |                    小阔天空 11月专场                         |
-| 《Galacean 后处理如何帮助互动业务提升渲染品质》              | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |    小阔天空 11月专场                                         |
-| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》           | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |      重庆前端交流会 10月                                        |
-| 《如何使用 Galacean 动画系统实现丰富的数字人动画》- 结合最新的动画 Demo | [@luzhuang](https://github.com/luzhuang)                     |    小阔天空 11月专场                                           |
-| 《前端如何使用 Galacean 快速搭建 UI 提效》                   | [@singlecoder](https://github.com/singlecoder)               |     小阔天空 11月专场                                          |
-| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画 》        | [@johanzhu](https://github.com/johanzhu)                     |    小阔天空 11月专场                                           |
-| 《Galacean Web IDE 产品设计与架构》                          | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |    RichLab 10.25                                          |
+| **标题**                                             | **分享人**                                                   | **场子**              | 是否完成 |
+| :--------------------------------------------------- | :----------------------------------------------------------- | :-------------------- | -------- |
+| 《设计与开发现代化官网》                             | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  | RichLab - 9.13        |          |
+| 《前端编译原理实践 - Galacean ShaderLab》            | [@SwayYan](https://github.com/Sway007)                       | RichLab - 10.11       |          |
+| 《Galacean Web IDE 产品设计与架构》                  | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  | RichLab - 10.25       |          |
+| 《前端快速开发 Galacean XR 应用实践》                | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) | 小阔天空 11月专场     |          |
+| 《Galacean 后处理如何帮助互动业务提升渲染品质》      | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) | 小阔天空 11月专场     |          |
+| 《如何使用 Shader 开发令人惊叹的数字人与仿真效果》   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  | 重庆前端交流会 - 10月 |          |
+| 《如何使用 Galacean 动画系统实现丰富的数字人动画》   | [@luzhuang](https://github.com/luzhuang)                     | 小阔天空 11月专场     |          |
+| 《如何使用 Galacean Spine 在前端实现生动的 2D 动画》 | [@johanzhu](https://github.com/johanzhu)                     | 小阔天空 11月专场     |          |
+| 《前端如何使用 Galacean 快速搭建 UI 提效》           | [@singlecoder](https://github.com/singlecoder)               | 小阔天空 11月专场     |          |
 
 
 

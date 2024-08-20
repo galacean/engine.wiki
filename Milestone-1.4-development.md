@@ -158,6 +158,7 @@ Welcome to v1.4 development!
 | 🔴 物理功能实例 - 动态&&静态碰撞器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 | 🔴 物理功能实例 - 关节 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 | 🟡 物理功能实例 - 角色控制器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
+| 🟢 ShaderLab 功能示例        | [@SwayYan](https://github.com/Sway007) |
 
 
 

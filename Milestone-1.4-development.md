@@ -58,7 +58,7 @@ Welcome to v1.4 development!
 - [ ] 🔴 完成最终产品化，API、性能（ 30% 以上）、结构优化和代码整洁度 [#105](https://github.com/galacean/engine-spine/issues/105) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 支持预乘模式 [#106](https://github.com/galacean/engine-spine/issues/106) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 编辑器上传支持多骨骼对应相同 Atlas [#2871](https://github.com/galacean/editor/issues/2871) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
-- [ ] 🔴 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)
+- [ ] 🟡 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)
 - [ ] 🔴 Benchmark 补充 [#108](https://github.com/galacean/engine-spine/issues/108) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 
 
@@ -151,7 +151,10 @@ Welcome to v1.4 development!
 | 🔴 2D 功能示例 - TextRenderer [#2343](https://github.com/galacean/engine/issues/2343)                     | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText [#2344](https://github.com/galacean/engine/issues/2344)| [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
 | 🟡 GUI 功能示例 - UIMask                              | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
+| 🟡 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
+| 🔴 Spine 教学示例添加动画编排                         | [@johanzhu](https://github.com/johanzhu)                     |
+| 🔴 Spine 教学示例添加动画混合                         | [@johanzhu](https://github.com/johanzhu)                     |
+| 🔴 Spine 教学示例添加动画IK                         | [@johanzhu](https://github.com/johanzhu)                     |
 | 🔴 物理功能实例 - 动态&&静态碰撞器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 | 🔴 物理功能实例 - 关节 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
 | 🟡 物理功能实例 - 角色控制器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |

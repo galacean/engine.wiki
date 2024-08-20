@@ -254,3 +254,13 @@ Welcome to v1.4 development!
 | 12.16 | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
 | 12.23 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |  |
 | 12.30 | [@SwayYan](https://github.com/Sway007)  |  |
+
+### 黑客松
+预计启动时间：10月
+举办时间：12月
+
+| 待办事项| 时间 | 是否完成 |
+| --- | --- | --- |
+| 整体规划  | 9.2  |  |
+| 筹办沟通  | 11.28  |  |
+| 承办流程  | 11.4 - 12.23  |  |

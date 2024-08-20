@@ -79,7 +79,7 @@ Welcome to v1.4 development!
 - [ ] 🟡 Weighted Tangent 支持  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 AnimationClip 支持引用切换后的属性更新  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 状态机能力优化增强（fixedTime, hasExitTime, setTrigger） [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-- [ ] 🟡 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [ ] 🟢 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 
 
 

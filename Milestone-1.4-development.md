@@ -2,7 +2,7 @@ Welcome to v1.4 development!
 
 ## Engine
 
-**PM:** [@hhhhkrx]	**Editor 负责人:** [@gz65555] <span style="font-size: 12px;">🔴 高优先级 🟡 中优先级 🟢 低优先级</span>
+**PM:** [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)	**Editor 负责人:** [@gz65555](https://github.com/orgs/galacean/people/gz65555) <span style="font-size: 12px;">🔴 高优先级 🟡 中优先级 🟢 低优先级</span>
 
 ### 渲染小组
 

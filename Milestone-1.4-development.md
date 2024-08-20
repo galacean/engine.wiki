@@ -200,7 +200,7 @@ Welcome to v1.4 development!
 | 🟡 2D Viewport 编辑 - 对齐和布局、RectTool 等 | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 Spine 组件                                 | [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) |
 | 🔴 Shader 资产 - 创建、编辑 等                    | [@SwayYan](https://github.com/Sway007) |
-| 🔴 渲染                                         | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |
+| 🔴 [渲染](https://github.com/galacean/editor/issues/2875)  | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |
 
 
 

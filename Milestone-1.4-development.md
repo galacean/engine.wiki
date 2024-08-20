@@ -182,8 +182,8 @@ Welcome to v1.4 development!
 | 🔴 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342)         | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
 | Spine 文档增加动态换肤的使用         | [@johanzhu](https://github.com/johanzhu)                     |
-| 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
-| 编辑器中 Rect Tool 的使用            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
+| 编辑器中 UI 组件批量对齐和分布的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder)               |
+| 编辑器中 Rect Tool 的使用 [#2342](https://github.com/galacean/engine/issues/2342)            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
 
 
 

@@ -40,18 +40,18 @@ Welcome to v1.4 development!
 
 负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
-- [ ] 🔴 重构 Mask Layer 管理并且解决修改材质属性导致的冲突问题 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [ ] 🔴 重构 Mask Layer 管理并且解决修改材质属性导致的冲突问题 [#2052](https://github.com/galacean/engine/issues/2052) [#2341](https://github.com/galacean/engine/issues/2341) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 文本支持字符间的间距 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 Font Atlas 支持动态扩纹理尺寸 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
 #### GUI
 
-- [ ] 🔴 GUI 基建 - 交互系统  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🔴 UI 组件 - UIImage  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🔴 UI 组件 - UIText [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [ ] 🔴 GUI 基建 - 交互系统 [#2054](https://github.com/galacean/engine/issues/2054) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 UI 组件 - UIImage [#2057](https://github.com/galacean/engine/issues/2057) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 UI 组件 - UIText [#2056](https://github.com/galacean/engine/issues/2056) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 UI 组件 - UIMask [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
-- [ ] 🔴 UI 组件 - UIButton  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🔴 UI 组件 - UIWidget  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 UI 组件 - UIButton [#2058](https://github.com/galacean/engine/issues/2058) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 UI 组件 - UIWidget [#2055](https://github.com/galacean/engine/issues/2055) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 #### Spine
 
@@ -117,8 +117,8 @@ Welcome to v1.4 development!
 - [ ] 🔴 编辑器 Play 播放模式改造 [@gz65555](https://github.com/orgs/galacean/people/gz65555) [@SwayYan](https://github.com/Sway007)
 - [ ] 🔴 Grid 渲染问题，被截断 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 Gizmo 旋转切面模式 bug 修复  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🔴 UI 组件批量对齐和分布 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
-- [ ] 🔴 RectTool 1.4 里程碑先支持基本的操作，位移、缩放和旋转 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 UI 组件批量对齐和分布 [#2874](https://github.com/galacean/editor/issues/2874) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [ ] 🔴 RectTool 1.4 里程碑先支持基本的操作，位移、缩放和旋转 [#2873](https://github.com/galacean/editor/issues/2873) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 #### 模版
 

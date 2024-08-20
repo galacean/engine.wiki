@@ -6,7 +6,7 @@ Welcome to v1.4 development!
 
 ### 渲染小组
 
-负责人： [@zhuxudong]
+负责人： [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
 
 #### Shader
 

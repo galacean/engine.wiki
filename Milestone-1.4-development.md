@@ -14,13 +14,13 @@ Welcome to v1.4 development!
 
 -  [ ] 🔴 `#include` 的引擎内置 Shader 代码段在编辑器 [#2665](https://github.com/galacean/editor/issues/2665)  [@SwayYan](https://github.com/Sway007)
 -  [ ] 🔴 ShaderLab 优化解析库优化，包括性能、结构和代码整洁度等 [@SwayYan](https://github.com/Sway007)
--  [ ] 🔴 引擎所有内置 Shader 迁移到 ShaderLab 版本 [@SwayYan](https://github.com/Sway007)
+-  [ ] 🟡 引擎所有内置 Shader 迁移到 ShaderLab 版本 [@SwayYan](https://github.com/Sway007)
 
 **体验提升**
 
 -  [ ] 🔴 Shader Custom UI，新增自定义 Shader UI 的机制（并支持 Hover Info 和双语）[@SwayYan](https://github.com/Sway007)
+-  [ ] 🔴 Shader 报错[提示优化](https://github.com/galacean/engine/issues/2248) [@SwayYan](https://github.com/Sway007)
 -  [ ] 🟡 Shader 名字分类 [@SwayYan](https://github.com/Sway007)
--  [ ] 🟡 Shader 报错[提示优化](https://github.com/galacean/engine/issues/2248) [@SwayYan](https://github.com/Sway007)
 
 **功能增强**
 
@@ -126,7 +126,7 @@ Welcome to v1.4 development!
 
 #### VSCode 插件
 
-- [ ] 🔴 ... [@SwayYan](https://github.com/Sway007)
+- [ ] 🟡 ... [@SwayYan](https://github.com/Sway007)
 
 #### 编辑器自动化测试
 

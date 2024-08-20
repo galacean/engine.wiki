@@ -197,6 +197,7 @@ Welcome to v1.4 development!
 | 🟡 2D 基础组件 - Sprite、Text、Mask           | [@singlecoder](https://github.com/singlecoder)  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |
 | 🟡 2D Viewport 编辑 - 对齐和布局、RectTool 等 | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 Spine 组件                                 | [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) |
+| 🔴 Shader 资产 - 创建、编辑 等                    | [@SwayYan](https://github.com/Sway007) |
 
 
 ## 技术运营

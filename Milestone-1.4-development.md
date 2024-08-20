@@ -146,10 +146,10 @@ Welcome to v1.4 development!
 
 | 功能                                                 | 执行人                                                       |
 | ---------------------------------------------------- | ------------------------------------------------------------ |
-| 🔴 2D 功能示例 - SpriteRenderer                       | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
-| 🔴 2D 功能示例 - SpriteMask                           | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 2D 功能示例 - TextRenderer                         | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
+| 🔴 2D 功能示例 - SpriteRenderer [#2343](https://github.com/galacean/engine/issues/2343)                      | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
+| 🔴 2D 功能示例 - SpriteMask [#2343](https://github.com/galacean/engine/issues/2343)                        | [@singlecoder](https://github.com/singlecoder)               |
+| 🔴 2D 功能示例 - TextRenderer [#2343](https://github.com/galacean/engine/issues/2343)                     | [@singlecoder](https://github.com/singlecoder)               |
+| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText [#2344](https://github.com/galacean/engine/issues/2344)| [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
 | 🟡 GUI 功能示例 - UIMask                              | [@singlecoder](https://github.com/singlecoder)               |
 | 🔴 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
 | 🔴 物理功能实例 - 动态&&静态碰撞器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
@@ -160,7 +160,7 @@ Welcome to v1.4 development!
 
 | 玩法                                                         | 执行人                                                       |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 🔴 2D 经典游戏复刻 - 超级 Mario（其中一个关卡） | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
+| 🔴 2D 经典游戏复刻 - 待定 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
 | 🟡 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 第三人称角色控制模版                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)|
@@ -180,7 +180,7 @@ Welcome to v1.4 development!
 | ------------------------------------ | ------------------------------------------------------------ |
 | 🔴 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
 | 🔴 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
-| GUI 文档(对应上述 GUI 功能)          | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
+| GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342)         | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
 | Spine 文档增加动态换肤的使用         | [@johanzhu](https://github.com/johanzhu)                     |
 | 编辑器中 UI 组件批量对齐和分布的使用 | [@singlecoder](https://github.com/singlecoder)               |
 | 编辑器中 Rect Tool 的使用            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |

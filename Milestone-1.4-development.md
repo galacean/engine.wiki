@@ -164,6 +164,7 @@ Welcome to v1.4 development!
 | 🟡 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 第三人称角色控制模版                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
 | 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)|
+| 🟢 中大型场景渲染                                        | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)|
 
 
 

@@ -179,6 +179,7 @@ Welcome to v1.4 development!
 |                                                              | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
 | 🔴 官网文档形式改版，新增 Script API                          | [@MrKou47](https://github.com/MrKou47)                      |          |
+| 🔴 优化快速开始文档                                           | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@MrKou47](https://github.com/MrKou47)   |          |
 | 🔴 从 XXX 到 Galacean                                        | @ALL                                                         |          |
 | 🔴 动画文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
 | 🔴 物理文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |

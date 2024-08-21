@@ -144,32 +144,27 @@ Welcome to v1.4 development!
 
 负责人：[@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
-| 功能                                                 | 执行人                                                       |
-| ---------------------------------------------------- | ------------------------------------------------------------ |
-| 🔴 2D 功能示例 - SpriteRenderer [#2343](https://github.com/galacean/engine/issues/2343)                      | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
-| 🔴 2D 功能示例 - SpriteMask [#2343](https://github.com/galacean/engine/issues/2343)                        | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 2D 功能示例 - TextRenderer [#2343](https://github.com/galacean/engine/issues/2343)                     | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText [#2344](https://github.com/galacean/engine/issues/2344)| [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |
-| 🟡 GUI 功能示例 - UIMask                              | [@singlecoder](https://github.com/singlecoder)               |
-| 🟡 Spine 功能示例添加动态换肤                         | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 Spine 教学示例添加动画编排                         | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 Spine 教学示例添加动画混合                         | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 Spine 教学示例添加动画IK                         | [@johanzhu](https://github.com/johanzhu)                     |
-| 🔴 物理功能实例 - 动态&&静态碰撞器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
-| 🔴 物理功能实例 - 关节 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
-| 🟡 物理功能实例 - 角色控制器 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)                   |
-| 🟢 ShaderLab 功能示例        | [@SwayYan](https://github.com/Sway007) |
-| 🔴 高级内置材质集合案例        | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx) |
+| 功能                                                         | 执行人                                                       | 是否完成 |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
+| 🔴 2D 功能示例 - SpriteRenderer [#2343](https://github.com/galacean/engine/issues/2343) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
+| 🔴 2D 功能示例 - SpriteMask [#2343](https://github.com/galacean/engine/issues/2343) | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🔴 2D 功能示例 - TextRenderer [#2343](https://github.com/galacean/engine/issues/2343) | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText [#2344](https://github.com/galacean/engine/issues/2344) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |          |
+| 🟡 GUI 功能示例 - UIMask                                      | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🟡 Spine 功能示例添加动态换肤                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 🔴 Spine 教学示例添加动画编排                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 🔴 Spine 教学示例添加动画混合                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 🔴 Spine 教学示例添加动画IK                                   | [@johanzhu](https://github.com/johanzhu)                     |          |
 
 
 
-| 玩法                                                         | 执行人                                                       |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 🔴 2D 经典游戏复刻 - 待定 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |
-| 🟡 制作物理小游戏模版                                           | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| 🔴 第三人称角色控制模版                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)|
-| 🟢 中大型场景渲染                                        | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)|
+| 玩法                       | 执行人                                                       | 是否完成 |
+| -------------------------- | ------------------------------------------------------------ | -------- |
+| 🔴 2D 经典游戏复刻 - 待定   | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |          |
+| 🟡 制作物理小游戏模版       | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🔴 第三人称角色控制模版     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🔴 写实数字人结合 TTSA 案例 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
+| 🟢 中大型场景渲染           | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
 
 
 
@@ -181,14 +176,14 @@ Welcome to v1.4 development!
 
 要重点改造文档形式，目前仍然有非常大的问题
 
-|                                      | 执行人                                                       |
-| ------------------------------------ | ------------------------------------------------------------ |
-| 🔴 动画文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
-| 🔴 物理文档形式改造                     | [@luzhuang](https://github.com/luzhuang)                     |
-| GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342)         | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |
-| Spine 文档增加动态换肤的使用         | [@johanzhu](https://github.com/johanzhu)                     |
-| 编辑器中 UI 组件批量对齐和分布的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder)               |
-| 编辑器中 Rect Tool 的使用 [#2342](https://github.com/galacean/engine/issues/2342)            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |
+|                                                              | 执行人                                                       | 是否完成 |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
+| 🔴 动画文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
+| 🔴 物理文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
+| GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |          |
+| Spine 文档增加动态换肤的使用                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 编辑器中 UI 组件批量对齐和分布的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder)               |          |
+| 编辑器中 Rect Tool 的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
 
 
 
@@ -198,16 +193,16 @@ Welcome to v1.4 development!
 
 现有埋点 https://log.alipay.com/index_v4.htm#/home/common?processViewType=COL&spma=a3352&tabKey=log
 
-|                                              | 执行人                                                       |
-| -------------------------------------------- | ------------------------------------------------------------ |
-| 🔴 动画                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| 🟡 物理                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |
-| 🟡 GUI  组件 - UI Transform、Button、Image 等 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |
-| 🟡 2D 基础组件 - Sprite、Text、Mask           | [@singlecoder](https://github.com/singlecoder)  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |
-| 🟡 2D Viewport 编辑 - 对齐和布局、RectTool 等 | [@singlecoder](https://github.com/singlecoder)               |
-| 🔴 Spine 组件                                 | [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) |
-| 🔴 Shader 资产 - 创建、编辑 等 [#2876](https://github.com/galacean/editor/issues/2876) | [@SwayYan](https://github.com/Sway007) |
-| 🔴 [渲染](https://github.com/galacean/editor/issues/2875)  | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |
+|                                                              | 执行人                                                       | 是否完成 |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
+| 🔴 动画                                                       | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🟡 物理                                                       | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🟡 GUI  组件 - UI Transform、Button、Image 等                 | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |          |
+| 🟡 2D 基础组件 - Sprite、Text、Mask                           | [@singlecoder](https://github.com/singlecoder)  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |          |
+| 🟡 2D Viewport 编辑 - 对齐和布局、RectTool 等                 | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🔴 Spine 组件                                                 | [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) |          |
+| 🔴 Shader 资产 - 创建、编辑 等 [#2876](https://github.com/galacean/editor/issues/2876) | [@SwayYan](https://github.com/Sway007)                       |          |
+| 🔴 [渲染](https://github.com/galacean/editor/issues/2875)     | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
 
 
 
@@ -241,35 +236,37 @@ Welcome to v1.4 development!
 
 
 ### 值班视频
-| 发布日期 | 值班人 | 是否完成 |
-| --- | --- | --- |
-| 8.19  | [@GuoLei1990](https://github.com/GuoLei1990)  |  |
-| 8.26  | [@eyworldwide](https://github.com/eyworldwide)  |  |
-| 9.2  | [@johanzhu](https://github.com/johanzhu)    |  |
-| 9.9  | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |  |
-| 9.16  | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)  |  |
-| 9.23  | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)  |  |
-| 9.30  | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
-| 10.7 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)   |  |
-| 10.14 | [@SwayYan](https://github.com/Sway007)  |  |
-| 10.21 | [@singlecoder](https://github.com/singlecoder)    |  |
-| 10.28 | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)  |  |
-| 11.4 | [@GuoLei1990](https://github.com/GuoLei1990)  |  |
-| 11.11 | [@eyworldwide](https://github.com/eyworldwide)  |  |
-| 11.18 | [@johanzhu](https://github.com/johanzhu)    |  |
-| 11.25 | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |  |
-| 12.2 | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)  |  |
-| 12.9 | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)  |  |
-| 12.16 | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |  |
-| 12.23 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |  |
-| 12.30 | [@SwayYan](https://github.com/Sway007)  |  |
+
+| 发布日期 | 值班人                                                       | 是否完成 |
+| -------- | ------------------------------------------------------------ | -------- |
+| 8.19     | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
+| 8.26     | [@eyworldwide](https://github.com/eyworldwide)               |          |
+| 9.2      | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 9.9      | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |          |
+| 9.16     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 9.23     | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
+| 9.30     | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |          |
+| 10.7     | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |          |
+| 10.14    | [@SwayYan](https://github.com/Sway007)                       |          |
+| 10.21    | [@singlecoder](https://github.com/singlecoder)               |          |
+| 10.28    | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |          |
+| 11.4     | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
+| 11.11    | [@eyworldwide](https://github.com/eyworldwide)               |          |
+| 11.18    | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 11.25    | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |          |
+| 12.2     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 12.9     | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
+| 12.16    | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |          |
+| 12.23    | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |          |
+| 12.30    | [@SwayYan](https://github.com/Sway007)                       |          |
 
 ### 黑客松
+
 预计启动时间：10月
 举办时间：12月
 
-| 待办事项| 时间 | 是否完成 |
-| --- | --- | --- |
-| 整体规划  | 9.2  |  |
-| 筹办沟通  | 11.28  |  |
-| 承办流程  | 11.4 - 12.23  |  |
+| 待办事项 | 时间         | 是否完成 |
+| -------- | ------------ | -------- |
+| 整体规划 | 9.2          |          |
+| 筹办沟通 | 11.28        |          |
+| 承办流程 | 11.4 - 12.23 |          |

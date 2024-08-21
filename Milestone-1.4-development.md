@@ -196,6 +196,8 @@ Welcome to v1.4 development!
 
 负责人：[@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 
+现有埋点 https://log.alipay.com/index_v4.htm#/home/common?processViewType=COL&spma=a3352&tabKey=log
+
 |                                              | 执行人                                                       |
 | -------------------------------------------- | ------------------------------------------------------------ |
 | 🔴 动画                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |

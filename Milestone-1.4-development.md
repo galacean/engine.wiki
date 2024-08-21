@@ -178,10 +178,18 @@ Welcome to v1.4 development!
 
 |                                                              | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
+| 🔴 官网文档形式改版，新增 Script API                          | [@MrKou47](https://github.com/MrKou47)                      |          |
+| 🔴 从 XXX 到 Galacean                                        | @ALL                                                         |          |
 | 🔴 动画文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
 | 🔴 物理文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
+| 🔴 图形文档形式改造                                           | [@zhuxudong](https://github.com/zhuxudong)                     |          |
+| 🔴 粒子文档形式改造                                           | [@GuoLei1990](https://github.com/GuoLei1990)                     |          |
+| 🔴 XR 文档形式改造                                           |  [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)       |          |
+| 🔴 交互文档形式改造                                           |  [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)      |          |
+| 🔴 小程序小游戏文档增强                                           |  [@singlecoder](https://github.com/singlecoder)       |          |
+| 🔴 文档查漏补缺                                           | @ALL      |          |
+| 🔴 新增功能文档                                           | @ALL      |          |
 | GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |          |
-| Spine 文档增加动态换肤的使用                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 编辑器中 UI 组件批量对齐和分布的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder)               |          |
 | 编辑器中 Rect Tool 的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
 

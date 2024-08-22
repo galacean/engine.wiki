@@ -155,6 +155,11 @@ Welcome to v1.4 development!
 | 🔴 Spine 教学示例添加动画编排                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画混合                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画IK                                   | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 🔴 物理功能实例 - 动态&&静态碰撞器	                             | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |         |
+| 🔴 物理功能实例 - 关节	                                     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |         |
+| 🟡 物理功能实例 - 角色控制器	                             | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |         |
+| 🟢 ShaderLab 功能示例	                                     | [@SwayYan](https://github.com/Sway007)                        |         |
+| 🔴 高级内置材质集合案例	                                     | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)   |         |
 
 
 

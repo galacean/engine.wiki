@@ -248,6 +248,10 @@ Welcome to v1.4 development!
 
 | 发布日期 | 值班人                                                       | 是否完成 |
 | -------- | ------------------------------------------------------------ | -------- |
+| 6.24     | [@gz65555](https://github.com/orgs/galacean/people/gz65555)                 |          |
+| 7.8      | [@SwayYan](https://github.com/Sway007)                 |          |
+| 8.5      | [@singlecoder](https://github.com/singlecoder)                 |          |
+| 8.12     | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)               |          |
 | 8.19     | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
 | 8.26     | [@eyworldwide](https://github.com/eyworldwide)               |          |
 | 9.2      | [@johanzhu](https://github.com/johanzhu)                     |          |

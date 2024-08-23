@@ -177,7 +177,8 @@ Welcome to v1.4 development!
 
 负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
-[1.4 里程碑文档改造计划]（https://yuque.antfin.com/zhanyingwei.zyw/wer5yn/wicgbxm65fpefntk）
+1.4 里程碑文档改造计划：https://yuque.antfin.com/zhanyingwei.zyw/wer5yn/wicgbxm65fpefntk
+1.4 手册目录整理：https://github.com/galacean/engine/issues/2358
 
 |                                                              | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |

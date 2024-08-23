@@ -173,33 +173,23 @@ Welcome to v1.4 development!
 | 🟢 中大型场景渲染                                             | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
 
 
-
-
-
 ### 文档
 
 负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
-要重点改造文档形式，目前仍然有非常大的问题
+[1.4 里程碑文档改造计划]（https://yuque.antfin.com/zhanyingwei.zyw/wer5yn/wicgbxm65fpefntk）
 
 |                                                              | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
-| 🔴 官网文档形式改版，新增 Script API                          | [@MrKou47](https://github.com/MrKou47)                       |          |
-| 🔴 优化快速开始文档                                           | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@MrKou47](https://github.com/MrKou47) |          |
-| 🔴 从 XXX 到 Galacean                                         | @ALL                                                         |          |
-| 🔴 动画文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
-| 🔴 物理文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
-| 🔴 图形文档形式改造                                           | [@zhuxudong](https://github.com/zhuxudong)                   |          |
-| 🔴 粒子文档形式改造                                           | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
-| 🔴 XR 文档形式改造                                            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
-| 🔴 交互文档形式改造                                           | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
-| 🔴 小程序小游戏文档增强                                       | [@singlecoder](https://github.com/singlecoder)               |          |
-| 🔴 文档查漏补缺                                               | @ALL                                                         |          |
-| 🔴 新增功能文档                                               | @ALL                                                         |          |
-| GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |          |
-| 编辑器中 UI 组件批量对齐和分布的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder)               |          |
-| 编辑器中 Rect Tool 的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
-
+| 🔴 新增 Script 文档                         | [@MrKou47](https://github.com/MrKou47)                       |          |
+| 🔴 为 XXX 开发者准备的 Galacean 指南                        | @ALL                                                         |          |
+| 🔴 【手册】动画工作流                                  | [@luzhuang](https://github.com/luzhuang)                     |          |
+| 🔴 【手册】增加物理与交互| [@luzhuang](https://github.com/luzhuang)[@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)     |          |
+| 🔴 【手册】设计渲染效果| [@zhuxudong](https://github.com/zhuxudong)[@SwayYan](https://github.com/Sway007)[@MrKou47](https://github.com/MrKou47)                    |          |
+| 🔴 【手册】开发 XR 项目                                            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |        |
+| 🔴 【手册】小游戏适配                                       | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🔴 后续新增的功能都遵循新版文档                   | @ALL                                                         |          |
+| 🔴 创建 UI 界面 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |          |
 
 
 ### 埋点

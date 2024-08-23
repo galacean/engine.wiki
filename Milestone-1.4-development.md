@@ -178,20 +178,25 @@ Welcome to v1.4 development!
 负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 1.4 里程碑文档改造计划：https://yuque.antfin.com/zhanyingwei.zyw/wer5yn/wicgbxm65fpefntk
+
 1.4 手册目录整理：https://github.com/galacean/engine/issues/2358
 
 |                                                              | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
-| 🔴 新增 Script 文档                         | [@MrKou47](https://github.com/MrKou47)                       |          |
-| 🔴 为 XXX 开发者准备的 Galacean 指南                        | @ALL                                                         |          |
-| 🔴 【手册】动画工作流                                  | [@luzhuang](https://github.com/luzhuang)                     |          |
-| 🔴 【手册】增加物理与交互| [@luzhuang](https://github.com/luzhuang)[@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)     |          |
-| 🔴 【手册】设计渲染效果| [@zhuxudong](https://github.com/zhuxudong)[@SwayYan](https://github.com/Sway007)[@MrKou47](https://github.com/MrKou47)                    |          |
-| 🔴 【手册】开发 XR 项目                                            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |        |
-| 🔴 【手册】小游戏适配                                       | [@singlecoder](https://github.com/singlecoder)               |          |
-| 🔴 后续新增的功能都遵循新版文档                   | @ALL                                                         |          |
-| 🔴 创建 UI 界面 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |          |
-
+| 🔴 【新增】Script 文档                         | [@MrKou47](https://github.com/MrKou47)                       |          |
+| 🔴 【新增】为 XXX 开发者准备的 Galacean 指南                        | @ALL                                                         |          |
+| 🔴 【改造】新内容                        | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)                            |          |
+| 🔴 【改造】了解基础内容                        | @ALL                            |          |
+| 🔴 【改造】模型工作流                       | [@zhuxudong](https://github.com/zhuxudong)    |          |
+| 🔴 【改造】性能优化                       | [@gz65555](https://github.com/orgs/galacean/people/gz65555)    |          |
+| 🔴 【改造】脚本编写                      | [@MrKou47](https://github.com/MrKou47)    |          |
+| 🔴 【改造】开发流程                        | @ALL                          |          |
+| 🔴 【改造】动画工作流                                  | [@luzhuang](https://github.com/luzhuang)                     |          |
+| 🔴 【改造】增加物理与交互| [@luzhuang](https://github.com/luzhuang)[@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)     |          |
+| 🔴 【改造】设计渲染效果| [@zhuxudong](https://github.com/zhuxudong)[@SwayYan](https://github.com/Sway007)[@MrKou47](https://github.com/MrKou47)                    |          |
+| 🔴 【改造】开发 XR 项目                                            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |        |
+| 🔴 【改造】小游戏适配                                       | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🔴 【新增】后续新增的功能都遵循新版文档                   | @ALL                                                         |          |
 
 ### 埋点
 

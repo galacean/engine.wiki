@@ -163,7 +163,7 @@ Welcome to v1.4 development!
 
 
 
-| 玩法                                                         | 执行人                                                       | 是否完成 |
+| 游戏 Demo                                                         | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
 | 🔴 2D 经典游戏复刻 - 角色控制类的游戏，参考：[吸血鬼幸存者](https://play.google.com/store/apps/details?id=com.poncle.vampiresurvivors&hl=zh&pli=1) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |          |
 | 🟡 制作物理小游戏模版                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |

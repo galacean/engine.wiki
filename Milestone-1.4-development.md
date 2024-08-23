@@ -98,10 +98,6 @@ Welcome to v1.4 development!
 
 ### 其它
 
-- [ ] 🔴 预览架构升级，使用 esm 和 gravity，提升项目和模板预览效率 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
-- [ ] 🔴 项目权限管理对外 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-
 - [ ] 🔴 Input 功能增强和易用性优化（已提 PR） [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 - [ ] 🟡 背景音（已提 PR）
@@ -138,7 +134,11 @@ Welcome to v1.4 development!
 - [ ] 🔴 UI 单测方案，目标覆盖率 40% [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 - [ ] 🔴 UI 部分拆出编辑器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 
+#### 其他
 
+- [ ] 🔴 预览架构升级，使用 esm 和 gravity，提升项目和模板预览效率 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+
+- [ ] 🔴 项目权限管理对外 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 
 ### 案例
 
@@ -155,21 +155,21 @@ Welcome to v1.4 development!
 | 🔴 Spine 教学示例添加动画编排                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画混合                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画IK                                   | [@johanzhu](https://github.com/johanzhu)                     |          |
-| 🔴 物理功能实例 - 动态&&静态碰撞器	                             | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |         |
-| 🔴 物理功能实例 - 关节	                                     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |         |
-| 🟡 物理功能实例 - 角色控制器	                             | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |         |
-| 🟢 ShaderLab 功能示例	                                     | [@SwayYan](https://github.com/Sway007)                        |         |
-| 🔴 高级内置材质集合案例	                                     | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)   |         |
+| 🔴 物理功能实例 - 动态&&静态碰撞器                            | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🔴 物理功能实例 - 关节                                        | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🟡 物理功能实例 - 角色控制器                                  | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🟢 ShaderLab 功能示例                                         | [@SwayYan](https://github.com/Sway007)                       |          |
+| 🔴 高级内置材质集合案例                                       | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  |          |
 
 
 
-| 玩法                       | 执行人                                                       | 是否完成 |
-| -------------------------- | ------------------------------------------------------------ | -------- |
-| 🔴 2D 经典游戏复刻 - 角色控制类的游戏，参考：[吸血鬼幸存者](https://play.google.com/store/apps/details?id=com.poncle.vampiresurvivors&hl=zh&pli=1)   | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |          |
-| 🟡 制作物理小游戏模版       | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
-| 🔴 第三人称角色控制模版     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
-| 🔴 写实数字人结合 TTSA 案例 | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
-| 🟢 中大型场景渲染           | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
+| 玩法                                                         | 执行人                                                       | 是否完成 |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
+| 🔴 2D 经典游戏复刻 - 角色控制类的游戏，参考：[吸血鬼幸存者](https://play.google.com/store/apps/details?id=com.poncle.vampiresurvivors&hl=zh&pli=1) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |          |
+| 🟡 制作物理小游戏模版                                         | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🔴 第三人称角色控制模版                                       | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
+| 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
+| 🟢 中大型场景渲染                                             | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
 
 
 
@@ -183,18 +183,18 @@ Welcome to v1.4 development!
 
 |                                                              | 执行人                                                       | 是否完成 |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | -------- |
-| 🔴 官网文档形式改版，新增 Script API                          | [@MrKou47](https://github.com/MrKou47)                      |          |
-| 🔴 优化快速开始文档                                           | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@MrKou47](https://github.com/MrKou47)   |          |
-| 🔴 从 XXX 到 Galacean                                        | @ALL                                                         |          |
+| 🔴 官网文档形式改版，新增 Script API                          | [@MrKou47](https://github.com/MrKou47)                       |          |
+| 🔴 优化快速开始文档                                           | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@MrKou47](https://github.com/MrKou47) |          |
+| 🔴 从 XXX 到 Galacean                                         | @ALL                                                         |          |
 | 🔴 动画文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
 | 🔴 物理文档形式改造                                           | [@luzhuang](https://github.com/luzhuang)                     |          |
-| 🔴 图形文档形式改造                                           | [@zhuxudong](https://github.com/zhuxudong)                     |          |
-| 🔴 粒子文档形式改造                                           | [@GuoLei1990](https://github.com/GuoLei1990)                     |          |
-| 🔴 XR 文档形式改造                                           |  [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)       |          |
-| 🔴 交互文档形式改造                                           |  [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)      |          |
-| 🔴 小程序小游戏文档增强                                           |  [@singlecoder](https://github.com/singlecoder)       |          |
-| 🔴 文档查漏补缺                                           | @ALL      |          |
-| 🔴 新增功能文档                                           | @ALL      |          |
+| 🔴 图形文档形式改造                                           | [@zhuxudong](https://github.com/zhuxudong)                   |          |
+| 🔴 粒子文档形式改造                                           | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
+| 🔴 XR 文档形式改造                                            | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
+| 🔴 交互文档形式改造                                           | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
+| 🔴 小程序小游戏文档增强                                       | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🔴 文档查漏补缺                                               | @ALL                                                         |          |
+| 🔴 新增功能文档                                               | @ALL                                                         |          |
 | GUI 文档(对应上述 GUI 功能) [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) |          |
 | 编辑器中 UI 组件批量对齐和分布的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@singlecoder](https://github.com/singlecoder)               |          |
 | 编辑器中 Rect Tool 的使用 [#2342](https://github.com/galacean/engine/issues/2342) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp)   |          |
@@ -253,10 +253,10 @@ Welcome to v1.4 development!
 
 | 发布日期 | 值班人                                                       | 是否完成 |
 | -------- | ------------------------------------------------------------ | -------- |
-| 6.24     | [@gz65555](https://github.com/orgs/galacean/people/gz65555)                 |          |
-| 7.8      | [@SwayYan](https://github.com/Sway007)                 |          |
-| 8.5      | [@singlecoder](https://github.com/singlecoder)                 |          |
-| 8.12     | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)               |          |
+| 6.24     | [@gz65555](https://github.com/orgs/galacean/people/gz65555)  |          |
+| 7.8      | [@SwayYan](https://github.com/Sway007)                       |          |
+| 8.5      | [@singlecoder](https://github.com/singlecoder)               |          |
+| 8.12     | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |          |
 | 8.19     | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
 | 8.26     | [@eyworldwide](https://github.com/eyworldwide)               |          |
 | 9.2      | [@johanzhu](https://github.com/johanzhu)                     |          |
@@ -290,3 +290,9 @@ Welcome to v1.4 development!
 | 整体规划 | 9.2          |          |
 | 筹办沟通 | 11.28        |          |
 | 承办流程 | 11.4 - 12.23 |          |
+
+|      |      |      |
+| ---- | ---- | ---- |
+|      |      |      |
+|      |      |      |
+|      |      |      |

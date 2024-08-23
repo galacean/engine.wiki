@@ -86,9 +86,9 @@ Welcome to v1.4 development!
 
 ### XR
 
-- [ ] 🔴 编辑器 XR 核心功能入口编辑开放 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-
-
+- [ ] 🔴 编辑器 XR 配置优化 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🟡 XR 能力增强 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🟡 推动集团 XR 基建，提升 XR 底层规范与稳定性，推动支付宝扫一扫开放 H5 无感跳转 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 ### 粒子
 
@@ -114,6 +114,7 @@ Welcome to v1.4 development!
 - [ ] 🔴 编辑器 Play 播放模式改造 [@gz65555](https://github.com/orgs/galacean/people/gz65555) [@SwayYan](https://github.com/Sway007)
 - [ ] 🔴 Grid 渲染问题，被截断 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 Gizmo 旋转切面模式 bug 修复  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 viewport 操作手感优化 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件批量对齐和分布 [#2874](https://github.com/galacean/editor/issues/2874) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🔴 RectTool 1.4 里程碑先支持基本的操作，位移、缩放和旋转 [#2873](https://github.com/galacean/editor/issues/2873) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 

@@ -87,7 +87,7 @@ Welcome to v1.4 development!
 ### XR
 
 - [ ] 🔴 编辑器 XR 配置优化 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🟡 XR 能力增强 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🟡 XR 能力增强，适配更多特性，适配更多后端 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🟡 推动集团 XR 基建，提升 XR 底层规范与稳定性，推动支付宝扫一扫开放 H5 无感跳转 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 ### 粒子

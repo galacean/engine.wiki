@@ -79,7 +79,14 @@ Welcome to v1.4 development!
 
 - [ ] 🟡 Weighted Tangent 支持  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 AnimationClip 支持引用切换后的属性更新  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-- [x] 🔴 状态机能力优化增强（fixedTime, hasExitTime, setTrigger） [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [x] 🔴 状态机能力优化增强 [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+
+     1. AnimatorStateTransition add hasExitTime[2359](https://github.com/galacean/engine/pull/2359)
+
+     2. Support trigger type AnimatorControllerParameter[2374](https://github.com/galacean/engine/pull/2374)
+
+     3. AnimatorStateTransition support fixedDuration[2377]https://github.com/galacean/engine/pull/2377
+
 - [ ] 🟢 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 
 

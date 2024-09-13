@@ -85,7 +85,7 @@ Welcome to v1.4 development!
 
      2. Support trigger type AnimatorControllerParameter[2374](https://github.com/galacean/engine/pull/2374)
 
-     3. AnimatorStateTransition support fixedDuration[2377]https://github.com/galacean/engine/pull/2377
+     3. AnimatorStateTransition support fixedDuration[2377](https://github.com/galacean/engine/pull/2377)
 
 - [ ] 🟢 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 

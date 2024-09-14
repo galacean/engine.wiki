@@ -55,7 +55,7 @@ Welcome to v1.4 development!
 
 #### Spine
 
-- [ ] 🔴 完成最终产品化，API、性能（ 30% 以上）、结构优化和代码整洁度 [#105](https://github.com/galacean/engine-spine/issues/105) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
+- [ ] 🔴 Spine API、性能（ 30% 以上）、结构优化和代码整洁度 [#105](https://github.com/galacean/engine-spine/issues/105) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 支持预乘模式 [#106](https://github.com/galacean/engine-spine/issues/106) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 编辑器上传支持多骨骼对应相同 Atlas [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#2871](https://github.com/galacean/editor/issues/2871) 
 - [ ] 🟡 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)

@@ -262,9 +262,9 @@ Welcome to v1.4 development!
 | 7.8      | [@SwayYan](https://github.com/Sway007)                       |          |
 | 8.5      | [@singlecoder](https://github.com/singlecoder)               |          |
 | 8.12     | [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp) |          |
-| 8.19     | [@GuoLei1990](https://github.com/GuoLei1990)                 |          |
-| 8.26     | [@eyworldwide](https://github.com/eyworldwide)               |          |
-| 9.2      | [@johanzhu](https://github.com/johanzhu)                     |          |
+| 8.19     | [@GuoLei1990](https://github.com/GuoLei1990)                 |     是     |
+| 8.26     | [@eyworldwide](https://github.com/eyworldwide)               |     是   |
+| 9.2      | [@johanzhu](https://github.com/johanzhu)                     |     是     |
 | 9.9      | [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)  |          |
 | 9.16     | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
 | 9.23     | [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |

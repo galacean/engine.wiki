@@ -252,7 +252,7 @@ Welcome to v1.4 development!
 
 | **标题**                      | 编写人                                                       | 是否完成 |
 | :---------------------------- | ------------------------------------------------------------ | -------- |
-| 《Unreal 开发者大会交流回顾》 | [@johanzhu](https://github.com/johanzhu) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx) |          |
+| 《Unreal 开发者大会交流回顾》 | [@johanzhu](https://github.com/johanzhu) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx) |   完成       |  
 
 
 ### 值班视频

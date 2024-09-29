@@ -14,7 +14,7 @@ Welcome to v1.4 development!
 
 -  [ ] 🔴 ShaderLab 优化解析库优化，包括性能、结构和代码整洁度等 [#2354](https://github.com/galacean/engine/issues/2354) [@SwayYan](https://github.com/Sway007)
 -  [ ] 🔴 `#include` 的引擎内置 Shader 代码段在编辑器 [#2665](https://github.com/galacean/editor/issues/2665)  [@SwayYan](https://github.com/Sway007)
-- [ ] 🔴 `MRT` 语法缺失：[#2373](https://github.com/galacean/engine/issues/2373) [@SwayYan](https://github.com/Sway007)
+- [ ] 🔴 `MRT` 语法缺失 [#2373](https://github.com/galacean/engine/issues/2373) [@SwayYan](https://github.com/Sway007)
 -  [ ] 🟢 引擎所有内置 Shader 迁移到 ShaderLab 版本 [#2353](https://github.com/galacean/engine/issues/2353) [@SwayYan](https://github.com/Sway007)
 
 **体验提升**
@@ -25,15 +25,15 @@ Welcome to v1.4 development!
 
 **功能增强**
 
-- [ ] 🔴 薄膜干涉转为内置，并支持相应的 [glTF 插件](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_materials_iridescence) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
-- [ ] 🔴 PBR  Shader 新增 Sheen，并支持相应的 [glTF 插件](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_materials_sheen) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
-- [ ] 🟢 PBR  新增 Volume [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
-- [ ] 🟡 重构 Specular 算法，并支持相应 [glTF 插件](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_materials_specular) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🔴 薄膜干涉转为内置，并支持相应的 glTF 插件 [#2347](https://github.com/galacean/engine/issues/2347) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🔴 PBR  Shader 新增 Sheen，并支持相应的 glTF 插件 [#2348](https://github.com/galacean/engine/issues/2348) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🟢 PBR  新增 Volume ，并支持相应的 glTF 插件 [#2351](https://github.com/galacean/engine/issues/2351) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🟡 重构 Specular 算法，并支持相应 glTF 插件 [#2349](https://github.com/galacean/engine/issues/2349) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
 #### Post-processing
 
-- [ ] 🔴 后处理框架开放 [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
-- [ ] 🔴 新增 FXAA 抗锯齿 [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🔴 后处理框架开放 [#2346](https://github.com/galacean/engine/issues/2346) [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
+- [ ] 🔴 新增 FXAA 抗锯齿 [#2350](https://github.com/galacean/engine/issues/2350) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
 
 

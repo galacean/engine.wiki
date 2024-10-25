@@ -162,7 +162,7 @@ Welcome to v1.4 development!
 | 🔴 2D 功能示例 - SpriteMask [#2343](https://github.com/galacean/engine/issues/2343) | [@singlecoder](https://github.com/singlecoder)               |          |
 | 🔴 2D 功能示例 - TextRenderer [#2343](https://github.com/galacean/engine/issues/2343) | [@singlecoder](https://github.com/singlecoder)               |          |
 | 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText [#2344](https://github.com/galacean/engine/issues/2344) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |          |
-| 🟡 ~~GUI 功能示例 - UIMask ~~                                     | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🟡 ~~GUI 功能示例 - UIMask~~                                     | [@singlecoder](https://github.com/singlecoder)               |          |
 | 🟡 Spine 功能示例添加动态换肤                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画编排                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画混合                                 | [@johanzhu](https://github.com/johanzhu)                     |          |

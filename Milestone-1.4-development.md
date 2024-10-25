@@ -41,7 +41,7 @@ Welcome to v1.4 development!
 
 负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
-- [ ] 🔴 重构 Mask Layer 管理并且解决修改材质属性导致的冲突问题 [#2052](https://github.com/galacean/engine/issues/2052) [#2341](https://github.com/galacean/engine/issues/2341) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [x] 🔴 重构 Mask Layer 管理并且解决修改材质属性导致的冲突问题 [#2052](https://github.com/galacean/engine/issues/2052) [#2341](https://github.com/galacean/engine/issues/2341) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 文本支持字符间的间距 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 Font Atlas 支持动态扩纹理尺寸 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 

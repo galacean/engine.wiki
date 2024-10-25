@@ -42,8 +42,8 @@ Welcome to v1.4 development!
 负责人： [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 
 - [x] 🔴 重构 Mask Layer 管理并且解决修改材质属性导致的冲突问题 [#2052](https://github.com/galacean/engine/issues/2052) [#2341](https://github.com/galacean/engine/issues/2341) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
-- [ ] 🟡 文本支持字符间的间距 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
-- [ ] 🟡 Font Atlas 支持动态扩纹理尺寸 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [ ] 🟡 ~~文本支持字符间的间距 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)~~
+- [ ] 🟡 ~~Font Atlas 支持动态扩纹理尺寸 [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)~~
 
 #### GUI
 
@@ -52,7 +52,7 @@ Welcome to v1.4 development!
 - [ ] 🔴 UI 组件 - UIText [#2056](https://github.com/galacean/engine/issues/2056) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
 - [ ] 🟡 ~~UI 组件 - UIMask [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)~~
 - [ ] 🔴 UI 组件 - UIButton [#2058](https://github.com/galacean/engine/issues/2058) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
-- [ ] 🔴 UI 组件 - UIWidget [#2055](https://github.com/galacean/engine/issues/2055) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 ~~UI 组件 - UIWidget [#2055](https://github.com/galacean/engine/issues/2055) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)~~
 
 #### Spine
 
@@ -162,7 +162,7 @@ Welcome to v1.4 development!
 | 🔴 2D 功能示例 - SpriteMask [#2343](https://github.com/galacean/engine/issues/2343) | [@singlecoder](https://github.com/singlecoder)               |          |
 | 🔴 2D 功能示例 - TextRenderer [#2343](https://github.com/galacean/engine/issues/2343) | [@singlecoder](https://github.com/singlecoder)               |          |
 | 🔴 GUI 功能示例 - UIImage、UIButton、UIWidget、UIText [#2344](https://github.com/galacean/engine/issues/2344) | [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@singlecoder](https://github.com/singlecoder) |          |
-| 🟡 GUI 功能示例 - UIMask                                      | [@singlecoder](https://github.com/singlecoder)               |          |
+| 🟡 ~~GUI 功能示例 - UIMask ~~                                     | [@singlecoder](https://github.com/singlecoder)               |          |
 | 🟡 Spine 功能示例添加动态换肤                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画编排                                 | [@johanzhu](https://github.com/johanzhu)                     |          |
 | 🔴 Spine 教学示例添加动画混合                                 | [@johanzhu](https://github.com/johanzhu)                     |          |

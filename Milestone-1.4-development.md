@@ -60,7 +60,7 @@ Welcome to v1.4 development!
 - [ ] 🔴 支持预乘模式 [#106](https://github.com/galacean/engine-spine/issues/106) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 - [ ] 🔴 编辑器上传支持多骨骼对应相同 Atlas [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#2871](https://github.com/galacean/editor/issues/2871) 
 - [ ] 🟡 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)
-- [ ] 🟡 支持单独上传 Atlas 文件 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#2883](https://github.com/galacean/editor/issues/2883)
+- [ ] 🔴 支持单独上传 Atlas 文件 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#2883](https://github.com/galacean/editor/issues/2883)
 - [ ] 🔴 Benchmark 补充 [#108](https://github.com/galacean/engine-spine/issues/108) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
 
 

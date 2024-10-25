@@ -62,8 +62,8 @@ Welcome to v1.4 development!
 - [ ] 🔴 支持单独上传 Atlas 文件 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#2883]
 (https://github.com/galacean/editor/issues/2883)
 - [ ] 🔴 Benchmark 补充 [#108](https://github.com/galacean/engine-spine/issues/108) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
-- [ ] 🟢 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)
-- [ ] 🟢 spine 性能优化（ 30% 以上）、结构优化和代码整洁度 [#105](https://github.com/galacean/engine-spine/issues/105)
+- [ ] ~~🟢 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)~~
+- [ ] ~~🟢 spine 性能优化（ 30% 以上）、结构优化和代码整洁度 [#105](https://github.com/galacean/engine-spine/issues/105)~~
 
 
 
@@ -182,7 +182,7 @@ Welcome to v1.4 development!
 | 🔴 第三人称角色控制模版                                       | [@luzhuang](https://github.com/orgs/galacean/people/luzhuang) |          |
 | 🔴 写实数字人结合 TTSA 案例                                   | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
 | 🟢 中大型场景渲染                                             | [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)  [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong) |          |
-| 🟢 2D 经典游戏复刻 - 角色控制类的游戏，参考：[吸血鬼幸存者](https://play.google.com/store/apps/details?id=com.poncle.vampiresurvivors&hl=zh&pli=1) | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |          |
+| ~~🟢 2D 经典游戏复刻 - 角色控制类的游戏，参考：[吸血鬼幸存者](https://play.google.com/store/apps/details?id=com.poncle.vampiresurvivors&hl=zh&pli=1)~~ | [@singlecoder](https://github.com/singlecoder) [@cptbtptpbcptdtptp](https://github.com/cptbtptpbcptdtptp) [@johanzhu](https://github.com/johanzhu) |          |
 
 ### 文档
 

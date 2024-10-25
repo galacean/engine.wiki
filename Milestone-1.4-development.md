@@ -50,7 +50,7 @@ Welcome to v1.4 development!
 - [ ] 🔴 GUI 基建 - 交互系统 [#2054](https://github.com/galacean/engine/issues/2054) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件 - UIImage [#2057](https://github.com/galacean/engine/issues/2057) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件 - UIText [#2056](https://github.com/galacean/engine/issues/2056) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
-- [ ] 🟡 UI 组件 - UIMask [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
+- [ ] 🟡 ~~UI 组件 - UIMask [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)~~
 - [ ] 🔴 UI 组件 - UIButton [#2058](https://github.com/galacean/engine/issues/2058) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件 - UIWidget [#2055](https://github.com/galacean/engine/issues/2055) [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 

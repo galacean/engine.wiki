@@ -111,7 +111,7 @@ Welcome to v1.4 development!
 
 - [ ] 🔴 Input 功能增强和易用性优化（已提 PR） [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
-- [ ] 🟡 背景音（已提 PR）
+- [x] 🟡 背景音（已提 PR）
 
   
 

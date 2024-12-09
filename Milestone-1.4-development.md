@@ -102,8 +102,8 @@ Welcome to v1.4 development!
 
 ### 粒子
 
-- [ ] 🟢 Limit velocitry Over life [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-- [ ] 🟢 Mesh 发射器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+- [ ] ~~🟢 Limit velocitry Over life [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)~~
+- [ ] ~~🟢 Mesh 发射器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)~~
 
 
 

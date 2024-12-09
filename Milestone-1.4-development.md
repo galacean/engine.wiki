@@ -33,7 +33,7 @@ Welcome to v1.4 development!
 #### Post-processing
 
 - [ ] 🔴 后处理框架开放 [#2346](https://github.com/galacean/engine/issues/2346) [@zhuxudong](https://github.com/orgs/galacean/people/zhuxudong)
-- [ ] 🔴 新增 FXAA 抗锯齿 [#2350](https://github.com/galacean/engine/issues/2350) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🔴 ～～新增 FXAA 抗锯齿 [#2350](https://github.com/galacean/engine/issues/2350) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)～～
 
 
 

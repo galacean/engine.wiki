@@ -133,14 +133,14 @@ Welcome to v1.4 development!
 
 #### VSCode 插件
 
-- [ ] 🟡 基于 ShaderLab 1.3 编译器提供 ShaderLab 语法报错提示、高亮、智能补全的 VSCode 插件 [@SwayYan](https://github.com/Sway007)
-- [ ] 🟡 VSCode 插件实现项目脚本、Shader资产本地编辑、云端同步功能 [@SwayYan](https://github.com/Sway007)
+- [ ] 🟡 ~~基于 ShaderLab 1.3 编译器提供 ShaderLab 语法报错提示、高亮、智能补全的 VSCode 插件 [@SwayYan](https://github.com/Sway007)~~
+- [ ] 🟡 ~~VSCode 插件实现项目脚本、Shader资产本地编辑、云端同步功能 [@SwayYan](https://github.com/Sway007)~~
 
 #### 编辑器自动化测试
 
-负责人： [@gz65555](https://github.com/orgs/galacean/people/gz65555) [@jtabibito](https://github.com/orgs/galacean/people/jtabibito)
+负责人： [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 
-- [ ] 🔴 项目构建，资产构建，预览流程 e2e  [@gz65555](https://github.com/orgs/galacean/people/gz65555)
+- [ ] 🔴 项目构建，资产构建，预览流程 e2e  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 后端单测方案，目标覆盖率 40% [@SwayYan](https://github.com/Sway007)
 - [ ] 🔴 UI 单测方案，目标覆盖率 40% [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 - [ ] 🔴 UI 部分拆出编辑器 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)

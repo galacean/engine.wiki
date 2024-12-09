@@ -91,8 +91,6 @@ Welcome to v1.4 development!
 
      3. AnimatorStateTransition support fixedDuration[2377](https://github.com/galacean/engine/pull/2377)
 
-- [ ] 🟢 动画物理结合调研  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-
 
 
 ### XR

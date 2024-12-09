@@ -73,14 +73,15 @@ Welcome to v1.4 development!
 
 #### 物理
 
+- [x] 🔴 物理功能强化 [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 Joint功能接入编辑器（Spring, Hinge, Chain） [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 编辑器支持物理材质  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-- [ ] 🟡 编辑器包围盒编辑优化  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
-- [ ] 🔴 存量问题修复，单测补全及全量功能回归测试  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [ ] 🟡 ~~编辑器包围盒编辑优化  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)~~
+- [x] 🔴 存量问题修复，单测补全及全量功能回归测试  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 
 #### 动画
 
-- [ ] 🟡 Weighted Tangent 支持  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
+- [ ] 🟡 ~~Weighted Tangent 支持~~  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [ ] 🔴 AnimationClip 支持引用切换后的属性更新  [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 - [x] 🔴 状态机能力优化增强 [@luzhuang](https://github.com/orgs/galacean/people/luzhuang)
 

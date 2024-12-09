@@ -120,7 +120,7 @@ Welcome to v1.4 development!
 
 负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
-- [ ] 🔴 编辑器 Play 播放模式改造 [@gz65555](https://github.com/orgs/galacean/people/gz65555) [@SwayYan](https://github.com/Sway007)
+- [ ] 🔴 编辑器 Play 播放模式改造 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
 - [ ] 🔴 Grid 渲染问题，被截断 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 Gizmo 旋转切面模式 bug 修复  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 viewport 操作手感优化 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)

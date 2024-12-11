@@ -21,7 +21,7 @@ Welcome to v1.4 development!
 
 -  [x] 🔴 Shader Custom UI，新增自定义 Shader UI 的机制（并支持 Hover Info 和双语）[#2877](https://github.com/galacean/editor/issues/2877) [@SwayYan](https://github.com/Sway007)
 -  [x] 🔴 Shader 报错提示优化 [#2248](https://github.com/galacean/engine/issues/2248) [@SwayYan](https://github.com/Sway007)
--  [ ] 🟡 Shader 名字分类 [#2878](https://github.com/galacean/editor/issues/2878) [@SwayYan](https://github.com/Sway007)
+-  [ ] 🟡 ~~Shader 名字分类~~ [#2878](https://github.com/galacean/editor/issues/2878) [@SwayYan](https://github.com/Sway007)
 
 **功能增强**
 

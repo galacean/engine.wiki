@@ -121,7 +121,7 @@ Welcome to v1.4 development!
 负责人：[@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 
 - [ ] 🔴 编辑器 Play 播放模式改造 [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
-- [ ] 🔴 Grid 渲染问题，被截断 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
+- [ ] 🔴 Grid 渲染问题，被截断 [@feyabibi](https://github.com/feyabibi)
 - [ ] 🔴 Gizmo 旋转切面模式 bug 修复  [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 viewport 操作手感优化 [@cptbtptpbcptdtptp](https://github.com/orgs/galacean/people/cptbtptpbcptdtptp)
 - [ ] 🔴 UI 组件批量对齐和分布 [#2874](https://github.com/galacean/editor/issues/2874) [@singlecoder](https://github.com/orgs/galacean/people/singlecoder)
@@ -129,7 +129,7 @@ Welcome to v1.4 development!
 
 #### 模版
 
-- [ ] 🔴 模版工程优化，区分测试，预发，线上环境，做到按环境推进发布  [@MrKou47](https://github.com/orgs/galacean/people/MrKou47)
+- [ ] 🔴 模版工程优化，区分测试，预发，线上环境，做到按环境推进发布  [@feyabibi](https://github.com/feyabibi)
 
 #### VSCode 插件
 

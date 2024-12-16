@@ -28,7 +28,7 @@ Welcome to v1.4 development!
 - [x] 🔴 薄膜干涉转为内置，并支持相应的 glTF 插件 [#2347](https://github.com/galacean/engine/issues/2347) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 - [x] 🔴 PBR  Shader 新增 Sheen，并支持相应的 glTF 插件 [#2348](https://github.com/galacean/engine/issues/2348) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 - [ ] 🟢 PBR  新增 Volume ，并支持相应的 glTF 插件 [#2351](https://github.com/galacean/engine/issues/2351) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
-- [ ] 🟡 重构 Specular 算法，并支持相应 glTF 插件 [#2349](https://github.com/galacean/engine/issues/2349) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
+- [ ] 🟡 ~~重构 Specular 算法，并支持相应 glTF 插件~~ [#2349](https://github.com/galacean/engine/issues/2349) [@hhhhkrx](https://github.com/orgs/galacean/people/hhhhkrx)
 
 #### Post-processing
 

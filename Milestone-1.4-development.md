@@ -62,7 +62,7 @@ Welcome to v1.4 development!
 - [x] 🔴 支持单独上传 Atlas 文件 [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#2883]
 (https://github.com/galacean/editor/issues/2883)
 - [ ] 🔴 Benchmark 补充 [#108](https://github.com/galacean/engine-spine/issues/108) [@johanzhu](https://github.com/orgs/galacean/people/johanzhu)
-- [ ]  🔴 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)
+- [x]  🔴 动态换肤  [@johanzhu](https://github.com/orgs/galacean/people/johanzhu) [#107](https://github.com/galacean/engine-spine/issues/107)
 - [ ] ~~🟢 spine 性能优化（ 30% 以上）、结构优化和代码整洁度 [#105](https://github.com/galacean/engine-spine/issues/105)~~
 
 

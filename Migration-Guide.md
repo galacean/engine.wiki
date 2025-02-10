@@ -1,5 +1,5 @@
 ### 1.3.0 → 1.4.0
-* The parameters carried by the `onPointerXXX` callback are changed from `Pointer` to `PointerEventData` containing more content.
+* The parameters carried by the `Script.onPointerXXX` callback are changed from `Pointer` to `PointerEventData` containing more content.
 
 ### 1.1.0 → 1.2.0
 * The problem of Camera's renderTarget using Y-axis flipping as a texture has been fixed, and the related Shader needs to remove the Y-axis flipping specialization logic

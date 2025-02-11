@@ -2,6 +2,16 @@
 * The parameters carried by the `Script.onPointerXXX` callback are changed from `Pointer` to `PointerEventData` containing more content.
 * The package name of `ShaderLab` is renamed from `@galacean/engine-shader-lab` to `@galacean/engine-shaderlab`.
 
+Spine runtime API Breaking Changes:
+* Deprecated manual creation via addComponent(SpineAnimationRenderer) + set SpineResource.
+➔ Use new SpineResource.instantiate() method to create Spine entities directly.
+* Renamed parameter:
+defaultState → defaultConfig (improved clarity for animation configuration)
+* Removed default scale configuration in Spine animation.
+➔ Adjust animation size via Entity's scale property instead.
+* Added premultipliedAlpha parameter
+➔ Enable when using pre-multiplied textures exported from Spine Editor.
+
 ### 1.1.0 → 1.2.0
 * The problem of Camera's renderTarget using Y-axis flipping as a texture has been fixed, and the related Shader needs to remove the Y-axis flipping specialization logic
 

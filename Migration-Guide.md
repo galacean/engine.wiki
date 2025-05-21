@@ -1,3 +1,7 @@
+### 1.4.0 → 1.5.0
+* We delete `intensity` property in `Light` component, you can directly premultiply the intensity into the `color`.
+* We have restructured the color management system, so that all colors will be treated as linear values.
+
 ### 1.3.0 → 1.4.0
 * The parameters carried by the `Script.onPointerXXX` callback are changed from `Pointer` to `PointerEventData` containing more content.
 * The package name of `ShaderLab` is renamed from `@galacean/engine-shader-lab` to `@galacean/engine-shaderlab`.

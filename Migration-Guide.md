@@ -1,6 +1,6 @@
 ### 1.4.0 → 1.5.0
 * We delete `intensity` property in `Light` component, you can directly premultiply the intensity into the `color`.
-* We have restructured the color management system, so that all colors will be treated as linear values.
+* We have reorganized the color management system so that all colors will be treated as linear values, so if you are not upgrading your project through the editor, you will need to manually convert the colors to linear using `Color#toLinear`
 
 ### 1.3.0 → 1.4.0
 * The parameters carried by the `Script.onPointerXXX` callback are changed from `Pointer` to `PointerEventData` containing more content.
